@@ -1,43 +1,67 @@
 Proxy,Protocol,Country,Country Code,Flag,Fraud Score,Risk,VPN,ISP,Latency (ms),Iran Reachable,Iran Latency (ms),Iran Nodes OK
-16.28.101.55:24130,HTTP,South Africa,ZA,🇿🇦,0,low,No,Amazon.com,2725,No,,0/8
-16.28.101.55:58865,HTTP,South Africa,ZA,🇿🇦,0,low,No,Amazon.com,1422,No,,0/8
-16.28.101.55:11395,HTTP,South Africa,ZA,🇿🇦,0,low,No,Amazon.com,1412,No,,0/8
-16.28.101.55:5000,HTTP,South Africa,ZA,🇿🇦,0,low,No,Amazon.com,1407,No,,0/8
-16.28.101.55:9682,HTTP,South Africa,ZA,🇿🇦,0,low,No,Amazon.com,1416,No,,0/8
-16.28.101.55:50672,HTTP,South Africa,ZA,🇿🇦,0,low,No,Amazon.com,1407,No,,0/8
-16.28.101.55:39177,HTTP,South Africa,ZA,🇿🇦,0,low,No,Amazon.com,2052,No,,0/8
-16.28.101.55:45979,HTTP,South Africa,ZA,🇿🇦,0,low,No,Amazon.com,2090,No,,0/8
-16.28.101.55:16574,HTTP,South Africa,ZA,🇿🇦,0,low,No,Amazon.com,2104,No,,0/8
-16.28.101.55:8800,HTTP,South Africa,ZA,🇿🇦,0,low,No,Amazon.com,1404,No,,0/8
-16.28.101.55:28500,HTTP,South Africa,ZA,🇿🇦,0,low,No,Amazon.com,1400,No,,0/8
-16.28.101.55:42612,HTTP,South Africa,ZA,🇿🇦,0,low,No,Amazon.com,1388,No,,0/8
-20.33.10.79:9400,HTTP,South Africa,ZA,🇿🇦,0,low,No,Microsoft Corporation,9754,Not Checked,,
-196.251.212.52:8081,HTTP,South Africa,ZA,🇿🇦,0,low,No,Info-Gro (PTY) Ltd,6873,Not Checked,,
-13.245.183.150:3129,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",2352,Not Checked,,
-13.245.183.150:9229,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",3532,Not Checked,,
-13.245.161.189:5712,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",3487,Not Checked,,
-13.245.183.150:45478,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",1419,Not Checked,,
-13.245.183.150:9133,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",1418,Not Checked,,
-13.245.161.189:22691,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",1441,Not Checked,,
-13.245.161.189:8095,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",1410,Not Checked,,
-13.245.161.189:8015,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",1406,Not Checked,,
-13.245.183.150:3236,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",1436,Not Checked,,
-13.245.161.189:46835,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",1426,Not Checked,,
-13.245.161.189:8031,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",1404,Not Checked,,
-13.245.183.150:15473,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",2075,Not Checked,,
-13.245.183.150:31346,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",2090,Not Checked,,
-13.245.183.150:42598,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",2058,Not Checked,,
-13.245.161.189:15480,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",2860,Not Checked,,
-13.245.161.189:47525,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",1489,Not Checked,,
-13.245.161.189:2450,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",1414,Not Checked,,
-13.245.183.150:55295,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",1920,Not Checked,,
-13.245.183.150:8182,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",2116,Not Checked,,
-13.245.183.150:4839,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",1410,Not Checked,,
-13.245.161.189:54261,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",1440,Not Checked,,
-13.245.183.150:41879,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",1473,Not Checked,,
-13.245.183.150:14537,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",1404,Not Checked,,
-13.245.183.150:48138,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",1463,Not Checked,,
-13.245.183.150:43669,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",2167,Not Checked,,
-13.245.183.150:1246,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",1437,Not Checked,,
-13.245.183.150:47440,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",1438,Not Checked,,
-13.245.183.150:1614,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",1464,Not Checked,,
+16.28.101.55:24130,HTTP,South Africa,ZA,🇿🇦,0,low,No,Amazon.com,2021,No,,0/8
+16.28.101.55:45979,HTTP,South Africa,ZA,🇿🇦,0,low,No,Amazon.com,2697,No,,0/8
+16.28.101.55:58865,HTTP,South Africa,ZA,🇿🇦,0,low,No,Amazon.com,2663,No,,0/8
+16.28.101.55:16574,HTTP,South Africa,ZA,🇿🇦,0,low,No,Amazon.com,2501,No,,0/8
+16.28.101.55:11395,HTTP,South Africa,ZA,🇿🇦,0,low,No,Amazon.com,2408,No,,0/8
+16.28.101.55:9682,HTTP,South Africa,ZA,🇿🇦,0,low,No,Amazon.com,2122,No,,0/8
+16.28.101.55:5000,HTTP,South Africa,ZA,🇿🇦,0,low,No,Amazon.com,2164,No,,0/8
+16.28.101.55:28500,HTTP,South Africa,ZA,🇿🇦,0,low,No,Amazon.com,1611,No,,0/8
+16.28.101.55:8800,HTTP,South Africa,ZA,🇿🇦,0,low,No,Amazon.com,1624,No,,0/8
+16.28.101.55:50672,HTTP,South Africa,ZA,🇿🇦,0,low,No,Amazon.com,2256,No,,0/8
+16.28.101.55:42612,HTTP,South Africa,ZA,🇿🇦,0,low,No,Amazon.com,1999,No,,0/8
+16.28.101.55:7218,HTTP,South Africa,ZA,🇿🇦,0,low,No,Amazon.com,1900,No,,0/8
+16.28.101.55:51485,HTTP,South Africa,ZA,🇿🇦,0,low,No,Amazon.com,1929,No,,0/8
+16.28.101.55:58541,HTTP,South Africa,ZA,🇿🇦,0,low,No,Amazon.com,1255,No,,0/8
+16.28.101.55:17203,HTTP,South Africa,ZA,🇿🇦,0,low,No,Amazon.com,1270,No,,0/8
+16.28.101.55:6125,HTTP,South Africa,ZA,🇿🇦,0,low,No,Amazon.com,1256,No,,0/8
+16.28.101.55:2020,HTTP,South Africa,ZA,🇿🇦,0,low,No,Amazon.com,1279,No,,0/8
+16.28.101.55:26496,HTTP,South Africa,ZA,🇿🇦,0,low,No,Amazon.com,1267,No,,0/8
+16.28.101.55:32506,HTTP,South Africa,ZA,🇿🇦,0,low,No,Amazon.com,1815,No,,0/8
+16.28.101.55:32162,HTTP,South Africa,ZA,🇿🇦,0,low,No,Amazon.com,1904,No,,0/8
+16.28.101.55:8411,HTTP,South Africa,ZA,🇿🇦,0,low,No,Amazon.com,2342,No,,0/8
+16.28.101.55:50384,HTTP,South Africa,ZA,🇿🇦,0,low,No,Amazon.com,2194,No,,0/8
+16.28.101.55:39177,HTTP,South Africa,ZA,🇿🇦,0,low,No,Amazon.com,3648,Not Checked,,
+169.239.85.121:8080,HTTP,South Africa,ZA,🇿🇦,0,low,No,Mezobyte (Pty) LTD,8868,Not Checked,,
+20.33.10.132:443,HTTP,South Africa,ZA,🇿🇦,0,low,No,Microsoft Corporation,12368,Not Checked,,
+13.245.183.150:3129,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",1263,Not Checked,,
+13.245.183.150:9229,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",1263,Not Checked,,
+13.245.161.189:5712,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",3600,Not Checked,,
+13.245.183.150:31346,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",1280,Not Checked,,
+13.245.161.189:15480,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",1270,Not Checked,,
+13.245.183.150:9133,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",1282,Not Checked,,
+13.245.183.150:45478,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",1284,Not Checked,,
+13.245.161.189:8095,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",1289,Not Checked,,
+13.245.183.150:3236,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",1250,Not Checked,,
+13.245.161.189:46835,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",1252,Not Checked,,
+13.245.183.150:15473,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",1950,Not Checked,,
+13.245.161.189:8031,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",1294,Not Checked,,
+13.245.183.150:42598,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",1251,Not Checked,,
+13.245.161.189:22691,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",2085,Not Checked,,
+13.245.183.150:55295,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",1252,Not Checked,,
+13.245.161.189:8015,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",2966,Not Checked,,
+13.245.183.150:8182,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",1929,Not Checked,,
+13.245.161.189:2450,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",2326,Not Checked,,
+13.245.161.189:47525,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",2403,Not Checked,,
+13.245.183.150:1912,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",1253,Not Checked,,
+13.245.161.189:47572,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",5864,Not Checked,,
+13.245.161.189:54261,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",7384,Not Checked,,
+13.245.183.150:41879,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",1250,Not Checked,,
+13.245.183.150:14537,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",1283,Not Checked,,
+13.245.183.150:48138,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",1251,Not Checked,,
+13.245.183.150:43669,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",1262,Not Checked,,
+13.245.183.150:1246,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",1250,Not Checked,,
+13.245.183.150:47440,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",1251,Not Checked,,
+13.245.183.150:1614,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",1316,Not Checked,,
+13.245.161.189:39922,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",4026,Not Checked,,
+13.245.161.189:13923,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",3014,Not Checked,,
+13.245.161.189:8978,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",2596,Not Checked,,
+13.245.161.189:45901,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",3366,Not Checked,,
+13.245.161.189:54241,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",4390,Not Checked,,
+13.245.161.189:45108,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",3342,Not Checked,,
+13.245.161.189:9266,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",1344,Not Checked,,
+13.245.183.150:35783,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",1253,Not Checked,,
+13.245.161.189:58114,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",1987,Not Checked,,
+13.245.161.189:19754,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",1490,Not Checked,,
+13.245.161.189:50873,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",1303,Not Checked,,
+13.245.161.189:41857,HTTP,South Africa,ZA,🇿🇦,2,low,No,"Amazon.com, Inc.",1871,Not Checked,,
