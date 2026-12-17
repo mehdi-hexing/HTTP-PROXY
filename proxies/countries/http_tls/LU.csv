@@ -1,4 +1,11 @@
 Proxy,Protocol,Country,Country Code,Flag,Fraud Score,Risk,VPN,ISP,Latency (ms),Iran Reachable,Iran Latency (ms),Iran Nodes OK
-188.42.46.2:443,HTTP_TLS,Luxembourg,LU,🇱🇺,0,low,No,"Servers.com, Inc.",961,Yes,89.9,6/6
-185.221.132.226:443,HTTP_TLS,Luxembourg,LU,🇱🇺,36,medium,Yes,Realcloud OU,888,Not Checked,,
-185.221.132.226:9443,HTTP_TLS,Luxembourg,LU,🇱🇺,36,medium,Yes,Realcloud OU,891,Not Checked,,
+188.42.46.2:443,HTTP_TLS,Luxembourg,LU,🇱🇺,0,low,No,"Servers.com, Inc.",1244,Not Checked,,
+188.42.46.2:443,HTTP_TLS,Luxembourg,LU,🇱🇺,0,low,No,"Servers.com, Inc.",1233,Not Checked,,
+185.221.132.242:9443,HTTP_TLS,Luxembourg,LU,🇱🇺,51,medium,Yes,Realcloud OU,1303,Not Checked,,
+185.221.132.242:443,HTTP_TLS,Luxembourg,LU,🇱🇺,51,medium,Yes,Realcloud OU,1341,Not Checked,,
+185.221.132.242:9443,HTTP_TLS,Luxembourg,LU,🇱🇺,51,medium,Yes,Realcloud OU,1239,Not Checked,,
+185.221.132.242:443,HTTP_TLS,Luxembourg,LU,🇱🇺,51,medium,Yes,Realcloud OU,1245,Not Checked,,
+185.221.132.226:9443,HTTP_TLS,Luxembourg,LU,🇱🇺,51,medium,Yes,Realcloud OU,1144,Not Checked,,
+185.221.132.226:443,HTTP_TLS,Luxembourg,LU,🇱🇺,51,medium,Yes,Realcloud OU,1233,Not Checked,,
+185.221.132.226:443,HTTP_TLS,Luxembourg,LU,🇱🇺,51,medium,Yes,Realcloud OU,1122,Not Checked,,
+185.221.132.226:9443,HTTP_TLS,Luxembourg,LU,🇱🇺,51,medium,Yes,Realcloud OU,1132,Not Checked,,

@@ -1,3 +1,9 @@
 Proxy,Protocol,Country,Country Code,Flag,Fraud Score,Risk,VPN,ISP,Latency (ms),Iran Reachable,Iran Latency (ms),Iran Nodes OK
-193.136.192.57:443,HTTP_TLS,Portugal,PT,🇵🇹,0,low,No,"Fundacao para a Ciencia e a Tecnologia, I.P.",1104,No,,0/6
-195.22.25.125:443,HTTP_TLS,Portugal,PT,🇵🇹,0,low,No,Claranet Portugal S.A,1095,No,,0/6
+195.22.25.125:443,HTTP_TLS,Portugal,PT,🇵🇹,0,low,No,Claranet Portugal S.A,1454,Not Checked,,
+195.22.25.125:443,HTTP_TLS,Portugal,PT,🇵🇹,0,low,No,Claranet Portugal S.A,1388,Not Checked,,
+193.137.38.135:443,HTTP_TLS,Portugal,PT,🇵🇹,0,low,No,"Fundacao para a Ciencia e a Tecnologia, I.P.",1547,Not Checked,,
+193.137.38.135:443,HTTP_TLS,Portugal,PT,🇵🇹,0,low,No,"Fundacao para a Ciencia e a Tecnologia, I.P.",1569,Not Checked,,
+149.22.86.1:9443,HTTP_TLS,Portugal,PT,🇵🇹,47,medium,Yes,Datacamp Limited,1766,Not Checked,,
+149.22.86.14:9443,HTTP_TLS,Portugal,PT,🇵🇹,47,medium,Yes,Datacamp Limited,1956,Not Checked,,
+149.22.86.14:9443,HTTP_TLS,Portugal,PT,🇵🇹,47,medium,Yes,Datacamp Limited,1765,Not Checked,,
+149.22.86.1:9443,HTTP_TLS,Portugal,PT,🇵🇹,47,medium,Yes,Datacamp Limited,1715,Not Checked,,
