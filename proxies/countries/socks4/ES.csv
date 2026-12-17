@@ -1,6 +1,14 @@
 Proxy,Protocol,Country,Country Code,Flag,Fraud Score,Risk,VPN,ISP,Latency (ms),Iran Reachable,Iran Latency (ms),Iran Nodes OK
-84.236.185.247:61710,SOCKS4,Spain,ES,🇪🇸,0,low,No,Aire Networks Del Mediterraneo SL Unipersonal,4884,Not Checked,,
-185.130.219.12:4153,SOCKS4,Spain,ES,🇪🇸,0,low,No,customers4,7996,Not Checked,,
-15.217.107.97:8118,SOCKS4,Spain,ES,🇪🇸,2,low,No,"Amazon.com, Inc.",4920,Not Checked,,
-15.217.107.97:8030,SOCKS4,Spain,ES,🇪🇸,2,low,No,"Amazon.com, Inc.",1260,Not Checked,,
-35.43.85.195:2080,SOCKS4,Spain,ES,🇪🇸,2,low,No,"Amazon.com, Inc.",1121,Not Checked,,
+31.14.207.2:1080,SOCKS4,Spain,ES,🇪🇸,0,low,No,Wikiker,663,Yes,135.0,8/8
+31.14.207.2:1080,SOCKS4,Spain,ES,🇪🇸,0,low,No,Wikiker,691,Yes,135.0,8/8
+185.130.219.11:4153,SOCKS4,Spain,ES,🇪🇸,0,low,No,customers4,610,No,,0/8
+185.130.219.10:4153,SOCKS4,Spain,ES,🇪🇸,0,low,No,customers4,4750,Not Checked,,
+185.130.219.10:4153,SOCKS4,Spain,ES,🇪🇸,0,low,No,customers4,4670,Not Checked,,
+84.236.185.247:61710,SOCKS4,Spain,ES,🇪🇸,0,low,No,Aire Networks Del Mediterraneo SL Unipersonal,3632,Not Checked,,
+185.130.219.12:4153,SOCKS4,Spain,ES,🇪🇸,0,low,No,customers4,1819,Not Checked,,
+83.56.15.57:5678,SOCKS4,Spain,ES,🇪🇸,1,low,No,Telefonica de Espana SAU,3716,Not Checked,,
+35.43.85.195:27951,SOCKS4,Spain,ES,🇪🇸,2,low,No,"Amazon.com, Inc.",397,Not Checked,,
+15.217.214.40:12620,SOCKS4,Spain,ES,🇪🇸,2,low,No,"Amazon.com, Inc.",409,Not Checked,,
+35.43.85.195:2080,SOCKS4,Spain,ES,🇪🇸,2,low,No,"Amazon.com, Inc.",400,Not Checked,,
+35.43.85.195:14078,SOCKS4,Spain,ES,🇪🇸,2,low,No,"Amazon.com, Inc.",394,Not Checked,,
+15.217.214.40:2648,SOCKS4,Spain,ES,🇪🇸,2,low,No,"Amazon.com, Inc.",395,Not Checked,,
