@@ -1,40 +1,96 @@
 Proxy,Protocol,Country,Country Code,Flag,Fraud Score,Risk,VPN,ISP,Latency (ms),Iran Reachable,Iran Latency (ms),Iran Nodes OK
-154.201.126.245:8080,HTTP,India,IN,🇮🇳,0,low,No,CtrlS,1659,Yes,226.1,6/6
-160.19.41.36:80,HTTP,India,IN,🇮🇳,0,low,No,ATC INFOCOM SOLUTIONS PVT LTD,2702,Yes,299.2,6/6
-103.48.71.58:84,HTTP,India,IN,🇮🇳,0,low,No,Country Online Services PVT LTD,3260,Yes,246.4,6/6
-160.19.41.48:80,HTTP,India,IN,🇮🇳,0,low,No,ATC INFOCOM SOLUTIONS PVT LTD,3552,Yes,271.7,6/6
-45.195.105.20:8080,HTTP,India,IN,🇮🇳,0,low,No,Real Time Data Services Private Limited,1539,Yes,235.2,6/6
-45.194.41.16:8080,HTTP,India,IN,🇮🇳,0,low,No,Real Time Data Services Private Limited,1464,Yes,234.0,6/6
-160.19.41.34:80,HTTP,India,IN,🇮🇳,0,low,No,ATC INFOCOM SOLUTIONS PVT LTD,1892,Yes,311.9,6/6
-45.194.90.225:8080,HTTP,India,IN,🇮🇳,0,low,Yes,Shanxi Liyun Breeding Co,1615,Yes,231.4,6/6
-45.194.46.57:8080,HTTP,India,IN,🇮🇳,0,low,No,CtrlS,1867,Yes,233.2,6/6
-160.19.41.36:80,HTTP,India,IN,🇮🇳,0,low,No,ATC INFOCOM SOLUTIONS PVT LTD,2724,Yes,299.2,6/6
-210.16.85.42:8080,HTTP,India,IN,🇮🇳,0,low,No,Sri Vari Network Private Limited,2710,Yes,252.6,6/6
-45.194.41.70:8080,HTTP,India,IN,🇮🇳,0,low,No,Real Time Data Services Private Limited,1364,Yes,240.8,6/6
-45.194.41.155:8080,HTTP,India,IN,🇮🇳,0,low,No,Real Time Data Services Private Limited,1423,Yes,243.4,6/6
-160.30.83.10:83,HTTP,India,IN,🇮🇳,0,low,No,Virtel Communications Private Limited,5601,Not Checked,,
-103.230.150.58:8080,HTTP,India,IN,🇮🇳,0,low,No,Zess Networks Private Limited,6869,Not Checked,,
-103.168.210.122:80,HTTP,India,IN,🇮🇳,0,low,No,ATC INFOCOM SOLUTIONS,12580,Not Checked,,
-103.137.218.113:83,HTTP,India,IN,🇮🇳,0,low,No,Nandbalaji Connecting Zone Pvt. Ltd,4924,Not Checked,,
-160.19.41.43:80,HTTP,India,IN,🇮🇳,0,low,No,ATC INFOCOM SOLUTIONS PVT LTD,5850,Not Checked,,
-160.19.41.50:80,HTTP,India,IN,🇮🇳,0,low,No,ATC INFOCOM SOLUTIONS PVT LTD,7844,Not Checked,,
-160.19.41.48:80,HTTP,India,IN,🇮🇳,0,low,No,ATC INFOCOM SOLUTIONS PVT LTD,7628,Not Checked,,
-103.168.210.122:80,HTTP,India,IN,🇮🇳,0,low,No,ATC INFOCOM SOLUTIONS,8093,Not Checked,,
-45.118.35.169:8080,HTTP,India,IN,🇮🇳,0,low,No,Infonet Comm Enterprises,5073,Not Checked,,
-43.249.227.186:83,HTTP,India,IN,🇮🇳,0,low,No,Pioneer Elabs Ltd.,11156,Not Checked,,
-160.19.41.37:80,HTTP,India,IN,🇮🇳,0,low,No,ATC INFOCOM SOLUTIONS PVT LTD,8316,Not Checked,,
-103.48.71.114:83,HTTP,India,IN,🇮🇳,0,low,No,Country Online Services PVT LTD,10654,Not Checked,,
-125.99.248.210:8080,HTTP,India,IN,🇮🇳,0,low,No,Hathway IP over Cable Internet Access,7217,Not Checked,,
-203.115.123.163:1256,HTTP,India,IN,🇮🇳,0,low,No,PRIMENET,9105,Not Checked,,
-160.19.41.50:80,HTTP,India,IN,🇮🇳,0,low,No,ATC INFOCOM SOLUTIONS PVT LTD,6165,Not Checked,,
-160.19.41.55:80,HTTP,India,IN,🇮🇳,0,low,No,ATC INFOCOM SOLUTIONS PVT LTD,7362,Not Checked,,
-103.23.236.9:8080,HTTP,India,IN,🇮🇳,0,low,No,Kappa Internet Services Private Limited,6002,Not Checked,,
-160.19.41.49:80,HTTP,India,IN,🇮🇳,0,low,No,ATC INFOCOM SOLUTIONS PVT LTD,4380,Not Checked,,
-182.95.79.172:3128,HTTP,India,IN,🇮🇳,1,low,No,Bharti Airtel Limited,7354,Not Checked,,
-182.95.79.172:3128,HTTP,India,IN,🇮🇳,1,low,No,Bharti Airtel Limited,2210,Not Checked,,
-80.225.231.172:9090,HTTP,India,IN,🇮🇳,2,low,No,Oracle Corporation,2712,Not Checked,,
-13.126.183.60:44018,HTTP,India,IN,🇮🇳,3,low,No,"Amazon.com, Inc.",1817,Not Checked,,
-152.67.191.232:6800,HTTP,India,IN,🇮🇳,3,low,No,Oracle Corporation,2794,Not Checked,,
-139.59.1.14:8080,HTTP,India,IN,🇮🇳,40,medium,No,DIGITALOCEAN,1557,Not Checked,,
-139.59.0.200:3128,HTTP,India,IN,🇮🇳,40,medium,No,DIGITALOCEAN,13645,Not Checked,,
-139.59.1.14:3128,HTTP,India,IN,🇮🇳,40,medium,No,DIGITALOCEAN,1589,Not Checked,,
+103.135.189.2:82,HTTP,India,IN,🇮🇳,0,low,No,Swibi Airnet Broadband Services Pvt Ltd,1897,Yes,261.2,8/8
+45.194.2.104:8080,HTTP,India,IN,🇮🇳,0,low,No,Infinivan Inc,2641,Yes,242.2,8/8
+20.235.56.94:8080,HTTP,India,IN,🇮🇳,0,low,Yes,Microsoft Corporation,1694,Yes,256.2,7/8
+13.203.208.22:46821,HTTP,India,IN,🇮🇳,0,low,No,Amazon Technologies Inc.,2524,No,,0/8
+13.203.226.116:9829,HTTP,India,IN,🇮🇳,0,low,No,Amazon Technologies Inc.,1498,No,,0/8
+13.203.226.116:16171,HTTP,India,IN,🇮🇳,0,low,No,Amazon Technologies Inc.,1477,No,,0/8
+13.203.226.116:26681,HTTP,India,IN,🇮🇳,0,low,No,Amazon Technologies Inc.,1548,No,,0/8
+13.203.226.116:16062,HTTP,India,IN,🇮🇳,0,low,No,Amazon Technologies Inc.,1438,No,,0/8
+13.203.226.116:25073,HTTP,India,IN,🇮🇳,0,low,No,Amazon Technologies Inc.,1618,No,,0/8
+13.203.226.116:10101,HTTP,India,IN,🇮🇳,0,low,No,Amazon Technologies Inc.,1482,No,,0/8
+13.203.226.116:52325,HTTP,India,IN,🇮🇳,0,low,No,Amazon Technologies Inc.,1465,No,,0/8
+13.203.226.116:43806,HTTP,India,IN,🇮🇳,0,low,No,Amazon Technologies Inc.,1473,No,,0/8
+13.203.226.116:15675,HTTP,India,IN,🇮🇳,0,low,No,Amazon Technologies Inc.,1976,No,,0/8
+13.203.208.22:48172,HTTP,India,IN,🇮🇳,0,low,No,Amazon Technologies Inc.,2029,No,,0/8
+13.203.226.116:7554,HTTP,India,IN,🇮🇳,0,low,No,Amazon Technologies Inc.,1511,No,,0/8
+13.203.208.22:29749,HTTP,India,IN,🇮🇳,0,low,No,Amazon Technologies Inc.,2099,No,,0/8
+13.203.208.22:4145,HTTP,India,IN,🇮🇳,0,low,No,Amazon Technologies Inc.,2121,No,,0/8
+13.203.208.22:41345,HTTP,India,IN,🇮🇳,0,low,No,Amazon Technologies Inc.,2176,No,,0/8
+13.203.208.22:4070,HTTP,India,IN,🇮🇳,0,low,No,Amazon Technologies Inc.,2187,No,,0/8
+13.203.226.116:33919,HTTP,India,IN,🇮🇳,0,low,No,Amazon Technologies Inc.,1494,No,,0/8
+13.203.208.22:23496,HTTP,India,IN,🇮🇳,0,low,No,Amazon Technologies Inc.,3014,No,,0/8
+13.203.208.22:18362,HTTP,India,IN,🇮🇳,0,low,No,Amazon Technologies Inc.,2927,No,,0/8
+13.203.208.22:39041,HTTP,India,IN,🇮🇳,0,low,No,Amazon Technologies Inc.,2924,No,,0/8
+13.203.208.22:2596,HTTP,India,IN,🇮🇳,0,low,No,Amazon Technologies Inc.,3154,No,,0/8
+13.203.208.22:39055,HTTP,India,IN,🇮🇳,0,low,No,Amazon Technologies Inc.,3059,No,,0/8
+13.203.208.22:20517,HTTP,India,IN,🇮🇳,0,low,No,Amazon Technologies Inc.,1508,No,,0/8
+13.203.226.116:49087,HTTP,India,IN,🇮🇳,0,low,No,Amazon Technologies Inc.,1564,No,,0/8
+13.203.208.22:10618,HTTP,India,IN,🇮🇳,0,low,No,Amazon Technologies Inc.,1526,No,,0/8
+13.203.208.22:20521,HTTP,India,IN,🇮🇳,0,low,No,Amazon Technologies Inc.,1407,No,,0/8
+13.203.226.116:25014,HTTP,India,IN,🇮🇳,0,low,No,Amazon Technologies Inc.,2743,No,,0/8
+13.203.226.116:13894,HTTP,India,IN,🇮🇳,0,low,No,Amazon Technologies Inc.,2516,No,,0/8
+13.203.208.22:57555,HTTP,India,IN,🇮🇳,0,low,No,Amazon Technologies Inc.,1624,No,,0/8
+13.203.208.22:45040,HTTP,India,IN,🇮🇳,0,low,No,Amazon Technologies Inc.,1472,No,,0/8
+13.203.208.22:56923,HTTP,India,IN,🇮🇳,0,low,No,Amazon Technologies Inc.,1489,No,,0/8
+13.203.226.116:20224,HTTP,India,IN,🇮🇳,0,low,No,Amazon Technologies Inc.,1453,No,,0/8
+13.203.208.22:44549,HTTP,India,IN,🇮🇳,0,low,No,Amazon Technologies Inc.,1582,No,,0/8
+13.203.226.116:22950,HTTP,India,IN,🇮🇳,0,low,No,Amazon Technologies Inc.,1397,No,,0/8
+13.203.208.22:23573,HTTP,India,IN,🇮🇳,0,low,No,Amazon Technologies Inc.,1518,No,,0/8
+13.203.208.22:21919,HTTP,India,IN,🇮🇳,0,low,No,Amazon Technologies Inc.,1420,No,,0/8
+13.203.208.22:37684,HTTP,India,IN,🇮🇳,0,low,No,Amazon Technologies Inc.,1482,No,,0/8
+13.203.226.116:10742,HTTP,India,IN,🇮🇳,0,low,No,Amazon Technologies Inc.,2523,No,,0/8
+13.203.226.116:20206,HTTP,India,IN,🇮🇳,0,low,No,Amazon Technologies Inc.,2543,No,,0/8
+13.203.226.116:22798,HTTP,India,IN,🇮🇳,0,low,No,Amazon Technologies Inc.,2459,No,,0/8
+13.203.226.116:57853,HTTP,India,IN,🇮🇳,0,low,No,Amazon Technologies Inc.,2160,No,,0/8
+13.203.226.116:54572,HTTP,India,IN,🇮🇳,0,low,No,Amazon Technologies Inc.,2382,No,,0/8
+13.203.226.116:30103,HTTP,India,IN,🇮🇳,0,low,No,Amazon Technologies Inc.,1450,No,,0/8
+13.233.81.236:8088,HTTP,India,IN,🇮🇳,0,low,No,Amazon Technologies Inc.,1376,No,,0/8
+13.203.208.22:46821,HTTP,India,IN,🇮🇳,0,low,No,Amazon Technologies Inc.,4351,Not Checked,,
+13.233.172.115:34889,HTTP,India,IN,🇮🇳,0,low,No,Amazon Technologies Inc.,8747,Not Checked,,
+13.233.172.115:18433,HTTP,India,IN,🇮🇳,0,low,No,Amazon Technologies Inc.,9802,Not Checked,,
+13.233.172.115:54453,HTTP,India,IN,🇮🇳,0,low,No,Amazon Technologies Inc.,9259,Not Checked,,
+13.233.172.115:15232,HTTP,India,IN,🇮🇳,0,low,No,Amazon Technologies Inc.,10014,Not Checked,,
+13.233.172.115:3499,HTTP,India,IN,🇮🇳,0,low,No,Amazon Technologies Inc.,9880,Not Checked,,
+13.233.172.115:36097,HTTP,India,IN,🇮🇳,0,low,No,Amazon Technologies Inc.,10023,Not Checked,,
+13.233.172.115:16911,HTTP,India,IN,🇮🇳,0,low,No,Amazon Technologies Inc.,10050,Not Checked,,
+13.233.172.115:46263,HTTP,India,IN,🇮🇳,0,low,No,Amazon Technologies Inc.,10523,Not Checked,,
+13.233.172.115:30361,HTTP,India,IN,🇮🇳,0,low,No,Amazon Technologies Inc.,10243,Not Checked,,
+13.233.172.115:8091,HTTP,India,IN,🇮🇳,0,low,No,Amazon Technologies Inc.,9870,Not Checked,,
+20.235.56.94:8080,HTTP,India,IN,🇮🇳,0,low,Yes,Microsoft Corporation,5029,Not Checked,,
+103.135.189.173:83,HTTP,India,IN,🇮🇳,0,low,No,Swibi Airnet Broadband Services Pvt Ltd,10530,Not Checked,,
+13.233.172.115:58469,HTTP,India,IN,🇮🇳,0,low,No,Amazon Technologies Inc.,8750,Not Checked,,
+13.233.172.115:1699,HTTP,India,IN,🇮🇳,0,low,No,Amazon Technologies Inc.,12293,Not Checked,,
+13.233.172.115:59982,HTTP,India,IN,🇮🇳,0,low,No,Amazon Technologies Inc.,11566,Not Checked,,
+13.233.172.115:46229,HTTP,India,IN,🇮🇳,0,low,No,Amazon Technologies Inc.,6268,Not Checked,,
+13.233.172.115:42444,HTTP,India,IN,🇮🇳,0,low,No,Amazon Technologies Inc.,6574,Not Checked,,
+13.233.172.115:33665,HTTP,India,IN,🇮🇳,0,low,No,Amazon Technologies Inc.,6572,Not Checked,,
+136.233.136.41:48976,HTTP,India,IN,🇮🇳,1,low,No,Reliance Jio Infocomm Limited,8592,Not Checked,,
+40.192.70.191:15862,HTTP,India,IN,🇮🇳,2,low,No,"Amazon.com, Inc.",1607,Not Checked,,
+40.192.70.191:3125,HTTP,India,IN,🇮🇳,2,low,No,"Amazon.com, Inc.",1545,Not Checked,,
+40.192.70.191:17825,HTTP,India,IN,🇮🇳,2,low,No,"Amazon.com, Inc.",2049,Not Checked,,
+40.192.70.191:6060,HTTP,India,IN,🇮🇳,2,low,No,"Amazon.com, Inc.",2517,Not Checked,,
+40.192.70.191:53511,HTTP,India,IN,🇮🇳,2,low,No,"Amazon.com, Inc.",2624,Not Checked,,
+40.192.70.191:24217,HTTP,India,IN,🇮🇳,2,low,No,"Amazon.com, Inc.",3812,Not Checked,,
+40.192.70.191:6317,HTTP,India,IN,🇮🇳,2,low,No,"Amazon.com, Inc.",3888,Not Checked,,
+40.192.70.191:10808,HTTP,India,IN,🇮🇳,2,low,No,"Amazon.com, Inc.",3688,Not Checked,,
+40.192.70.191:26987,HTTP,India,IN,🇮🇳,2,low,No,"Amazon.com, Inc.",2873,Not Checked,,
+40.192.70.191:14497,HTTP,India,IN,🇮🇳,2,low,No,"Amazon.com, Inc.",3941,Not Checked,,
+40.192.70.191:727,HTTP,India,IN,🇮🇳,2,low,No,"Amazon.com, Inc.",3832,Not Checked,,
+40.192.70.191:35113,HTTP,India,IN,🇮🇳,2,low,No,"Amazon.com, Inc.",3546,Not Checked,,
+40.192.70.191:19533,HTTP,India,IN,🇮🇳,2,low,No,"Amazon.com, Inc.",1666,Not Checked,,
+40.192.70.191:42311,HTTP,India,IN,🇮🇳,2,low,No,"Amazon.com, Inc.",1808,Not Checked,,
+40.192.70.191:4489,HTTP,India,IN,🇮🇳,2,low,No,"Amazon.com, Inc.",2229,Not Checked,,
+40.192.70.191:20233,HTTP,India,IN,🇮🇳,2,low,No,"Amazon.com, Inc.",3029,Not Checked,,
+40.192.70.191:34734,HTTP,India,IN,🇮🇳,2,low,No,"Amazon.com, Inc.",1518,Not Checked,,
+40.192.70.191:7318,HTTP,India,IN,🇮🇳,2,low,No,"Amazon.com, Inc.",2449,Not Checked,,
+40.192.70.191:2289,HTTP,India,IN,🇮🇳,2,low,No,"Amazon.com, Inc.",1503,Not Checked,,
+40.192.70.191:11223,HTTP,India,IN,🇮🇳,2,low,No,"Amazon.com, Inc.",1534,Not Checked,,
+40.192.70.191:11683,HTTP,India,IN,🇮🇳,2,low,No,"Amazon.com, Inc.",1522,Not Checked,,
+40.192.70.191:15858,HTTP,India,IN,🇮🇳,2,low,No,"Amazon.com, Inc.",1522,Not Checked,,
+40.192.70.191:20328,HTTP,India,IN,🇮🇳,2,low,No,"Amazon.com, Inc.",2265,Not Checked,,
+40.192.70.191:13889,HTTP,India,IN,🇮🇳,2,low,No,"Amazon.com, Inc.",2239,Not Checked,,
+80.225.250.95:8888,HTTP,India,IN,🇮🇳,2,low,No,Oracle Corporation,10124,Not Checked,,
+18.61.230.250:24185,HTTP,India,IN,🇮🇳,2,low,No,"Amazon.com, Inc.",4188,Not Checked,,
+139.59.1.14:8080,HTTP,India,IN,🇮🇳,39,medium,No,DIGITALOCEAN,1750,Not Checked,,
+139.59.1.14:80,HTTP,India,IN,🇮🇳,39,medium,No,DIGITALOCEAN,1800,Not Checked,,
