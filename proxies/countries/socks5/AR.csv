@@ -1,3 +1,4 @@
 Proxy,Protocol,Country,Country Code,Flag,Fraud Score,Risk,VPN,ISP,Latency (ms),Iran Reachable,Iran Latency (ms),Iran Nodes OK
-190.210.147.12:1080,SOCKS5,Argentina,AR,🇦🇷,0,low,No,NSS S.A.,1959,No,,0/8
-192.141.22.14:1080,SOCKS5,Argentina,AR,🇦🇷,0,low,No,Telecomunicaciones S.A.,2222,Unknown,,
+190.210.147.12:1080,SOCKS5,Argentina,AR,🇦🇷,0,low,No,NSS S.A.,901,Yes,306.6,8/8
+192.141.22.14:1080,SOCKS5,Argentina,AR,🇦🇷,0,low,No,Telecomunicaciones S.A.,2014,Yes,315.4,8/8
+200.89.132.250:1080,SOCKS5,Argentina,AR,🇦🇷,1,low,No,Telecom Argentina S.A,3035,Not Checked,,
