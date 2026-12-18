@@ -1,31 +1,42 @@
 Proxy,Protocol,Country,Country Code,Flag,Fraud Score,Risk,VPN,ISP,Latency (ms),Iran Reachable,Iran Latency (ms),Iran Nodes OK
-2.27.154.28:3128,HTTP,Netherlands,NL,🇳🇱,0,low,No,Samuel Dierich,546,Yes,83.6,8/8
-2.27.154.28:80,HTTP,Netherlands,NL,🇳🇱,0,low,No,Samuel Dierich,545,Yes,83.8,8/8
-147.45.234.29:3128,HTTP,Netherlands,NL,🇳🇱,0,low,No,"Timeweb, LLP",1249,Yes,89.2,8/8
-145.220.227.13:8080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,638,Yes,91.2,8/8
-145.220.227.18:1080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,591,Yes,89.0,8/8
-2.27.154.28:8888,HTTP,Netherlands,NL,🇳🇱,0,low,No,Samuel Dierich,545,Yes,84.0,8/8
-145.220.227.23:1081,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,597,Yes,90.8,8/8
-145.220.227.34:3128,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,644,Yes,89.7,8/8
-145.220.227.38:3128,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,677,Yes,92.3,8/8
-145.220.227.23:8080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,1663,Yes,93.3,7/8
-145.220.227.24:8080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,1645,Yes,90.2,7/8
-145.220.227.18:1080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,1597,Yes,89.8,5/8
-145.220.227.13:1081,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,1673,Yes,89.8,4/8
-145.220.227.18:1081,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,1647,Yes,86.5,4/8
-145.220.227.18:1081,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,1650,Yes,83.9,2/8
-145.220.227.38:3128,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,2697,Not Checked,,
-145.220.227.13:1080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,5069,Not Checked,,
-145.220.227.13:1081,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,3101,Not Checked,,
-145.220.227.38:1081,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,5468,Not Checked,,
-145.220.227.13:3128,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,3165,Not Checked,,
-145.220.227.18:8080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,5868,Not Checked,,
-145.220.227.38:8080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,3192,Not Checked,,
-145.220.227.14:3128,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,3262,Not Checked,,
-145.220.227.27:1080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,3701,Not Checked,,
-145.220.227.38:1080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,3718,Not Checked,,
-145.220.227.23:3128,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,4753,Not Checked,,
-145.220.227.23:1080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,4713,Not Checked,,
-145.220.227.36:1080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,4717,Not Checked,,
-134.209.92.170:2244,HTTP,Netherlands,NL,🇳🇱,46,medium,No,"DigitalOcean, LLC",774,Not Checked,,
-134.209.92.170:2244,HTTP,Netherlands,NL,🇳🇱,46,medium,No,"DigitalOcean, LLC",593,Not Checked,,
+145.220.227.38:8080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,930,Unknown,,
+145.220.227.38:1080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,937,Unknown,,
+145.220.227.13:1081,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,943,Unknown,,
+145.220.227.14:3128,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,949,Unknown,,
+145.220.227.13:3128,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,952,Unknown,,
+145.220.227.25:1080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,962,Unknown,,
+145.220.227.18:8080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,971,Unknown,,
+145.220.227.38:1081,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,978,Unknown,,
+145.220.227.13:1080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,976,Unknown,,
+145.220.227.27:1080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,976,Unknown,,
+145.220.227.18:3128,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,1028,Unknown,,
+145.220.227.23:3128,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,961,Unknown,,
+145.220.227.23:1080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,982,Unknown,,
+145.220.227.23:1081,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,931,Unknown,,
+145.220.227.23:8080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,975,Unknown,,
+145.220.227.34:3128,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,996,Unknown,,
+145.220.227.36:1080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,942,Unknown,,
+145.220.227.38:3128,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,961,Unknown,,
+145.220.227.18:1081,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,940,Unknown,,
+145.220.227.18:1080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,954,Unknown,,
+145.220.227.34:3128,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,962,Unknown,,
+145.220.227.23:1080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,981,Unknown,,
+145.220.227.36:1080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,949,Unknown,,
+145.220.227.23:8080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,952,Unknown,,
+145.220.227.24:8080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,981,Unknown,,
+145.220.227.14:3128,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,963,Unknown,,
+145.220.227.18:3128,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,1040,Unknown,,
+145.220.227.13:1080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,958,Unknown,,
+145.220.227.13:3128,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,941,Unknown,,
+145.220.227.38:8080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,953,Unknown,,
+145.220.227.27:1080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,988,Unknown,,
+145.220.227.38:1080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,981,Unknown,,
+2.27.154.28:8080,HTTP,Netherlands,NL,🇳🇱,0,low,No,Samuel Dierich,912,Unknown,,
+5.129.219.69:3128,HTTP,Netherlands,NL,🇳🇱,0,low,No,"Timeweb, LLP",7434,Not Checked,,
+5.255.104.109:8082,HTTP,Netherlands,NL,🇳🇱,7,low,No,The Infrastructure Group B.V.,1576,Not Checked,,
+5.255.104.109:8082,HTTP,Netherlands,NL,🇳🇱,7,low,No,The Infrastructure Group B.V.,1563,Not Checked,,
+2.26.76.106:3128,HTTP,Netherlands,NL,🇳🇱,8,low,Yes,Senko Digital LLC,6971,Not Checked,,
+2.26.76.106:3128,HTTP,Netherlands,NL,🇳🇱,8,low,Yes,Senko Digital LLC,13046,Not Checked,,
+134.209.92.170:2244,HTTP,Netherlands,NL,🇳🇱,46,medium,No,"DigitalOcean, LLC",1486,Not Checked,,
+134.209.92.170:2244,HTTP,Netherlands,NL,🇳🇱,46,medium,No,"DigitalOcean, LLC",1483,Not Checked,,
+191.44.71.200:8080,HTTP,Netherlands,NL,🇳🇱,50,medium,No,High Speed For Internet Services L.L.C,10956,Not Checked,,
