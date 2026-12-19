@@ -1,9 +1,7 @@
 Proxy,Protocol,Country,Country Code,Flag,Fraud Score,Risk,VPN,ISP,Latency (ms),Iran Reachable,Iran Latency (ms),Iran Nodes OK
-190.113.112.147:4443,HTTP_TLS,Costa Rica,CR,🇨🇷,0,low,No,Telecable Economico S.A.,792,Yes,235.9,8/8
-190.113.112.147:443,HTTP_TLS,Costa Rica,CR,🇨🇷,0,low,No,Telecable Economico S.A.,823,Yes,235.9,8/8
-190.211.102.2:443,HTTP_TLS,Costa Rica,CR,🇨🇷,0,low,No,Cooperativa de Electrificación Rural de San Carlos R.L. (Coopelesca R.L.),831,No,,0/8
-190.211.102.2:443,HTTP_TLS,Costa Rica,CR,🇨🇷,0,low,No,Cooperativa de Electrificación Rural de San Carlos R.L. (Coopelesca R.L.),983,No,,0/8
-190.113.112.147:443,HTTP_TLS,Costa Rica,CR,🇨🇷,0,low,No,Telecable Economico S.A.,13170,Not Checked,,
-190.113.112.147:4443,HTTP_TLS,Costa Rica,CR,🇨🇷,0,low,No,Telecable Economico S.A.,13577,Not Checked,,
-138.118.81.189:443,HTTP_TLS,Costa Rica,CR,🇨🇷,1,low,No,Telecable Economico S.A.,1054,Not Checked,,
-138.118.81.189:443,HTTP_TLS,Costa Rica,CR,🇨🇷,1,low,No,Telecable Economico S.A.,1008,Not Checked,,
+190.113.112.147:443,HTTP_TLS,Costa Rica,CR,🇨🇷,0,low,No,Telecable Economico S.A.,1400,Yes,234.3,8/8
+190.113.112.147:4443,HTTP_TLS,Costa Rica,CR,🇨🇷,0,low,No,Telecable Economico S.A.,1264,Yes,234.3,8/8
+190.113.112.147:443,HTTP_TLS,Costa Rica,CR,🇨🇷,0,low,No,Telecable Economico S.A.,1263,Yes,234.4,8/8
+190.211.102.2:443,HTTP_TLS,Costa Rica,CR,🇨🇷,0,low,No,Cooperativa de Electrificación Rural de San Carlos R.L. (Coopelesca R.L.),1439,No,,0/8
+190.211.102.2:443,HTTP_TLS,Costa Rica,CR,🇨🇷,0,low,No,Cooperativa de Electrificación Rural de San Carlos R.L. (Coopelesca R.L.),1603,Not Checked,,
+138.118.81.189:443,HTTP_TLS,Costa Rica,CR,🇨🇷,1,low,No,Telecable Economico S.A.,1632,Not Checked,,
