@@ -1,11 +1,13 @@
 Proxy,Protocol,Country,Country Code,Flag,Fraud Score,Risk,VPN,ISP,Latency (ms),Iran Reachable,Iran Latency (ms),Iran Nodes OK
-66.70.143.16:443,HTTP_TLS,Brazil,BR,🇧🇷,0,low,No,OVH SAS,715,Unknown,,
-66.70.143.16:443,HTTP_TLS,Brazil,BR,🇧🇷,0,low,No,OVH SAS,642,Unknown,,
-168.205.255.238:443,HTTP_TLS,Brazil,BR,🇧🇷,0,low,No,Gente Telecom do Brasil Eireli ME,2212,Not Checked,,
-168.205.255.238:443,HTTP_TLS,Brazil,BR,🇧🇷,0,low,No,Gente Telecom do Brasil Eireli ME,2436,Not Checked,,
-129.151.38.112:443,HTTP_TLS,Brazil,BR,🇧🇷,2,low,No,Oracle Corporation,1747,Not Checked,,
-129.151.38.112:443,HTTP_TLS,Brazil,BR,🇧🇷,2,low,No,Oracle Corporation,1799,Not Checked,,
-149.102.251.206:9443,HTTP_TLS,Brazil,BR,🇧🇷,47,medium,Yes,Datacamp Limited,1608,Not Checked,,
-149.102.251.206:443,HTTP_TLS,Brazil,BR,🇧🇷,47,medium,Yes,Datacamp Limited,1583,Not Checked,,
-149.102.251.206:9443,HTTP_TLS,Brazil,BR,🇧🇷,47,medium,Yes,Datacamp Limited,1609,Not Checked,,
-149.102.251.206:443,HTTP_TLS,Brazil,BR,🇧🇷,47,medium,Yes,Datacamp Limited,1622,Not Checked,,
+66.70.143.16:443,HTTP_TLS,Brazil,BR,🇧🇷,0,low,No,OVH SAS,795,Yes,183.9,8/8
+66.70.143.16:443,HTTP_TLS,Brazil,BR,🇧🇷,0,low,No,OVH SAS,758,Yes,183.9,8/8
+168.205.255.238:443,HTTP_TLS,Brazil,BR,🇧🇷,0,low,No,Gente Telecom do Brasil Eireli ME,1989,Not Checked,,
+168.205.255.238:443,HTTP_TLS,Brazil,BR,🇧🇷,0,low,No,Gente Telecom do Brasil Eireli ME,2022,Not Checked,,
+129.151.38.112:443,HTTP_TLS,Brazil,BR,🇧🇷,2,low,No,Oracle Corporation,1648,Not Checked,,
+129.151.38.112:443,HTTP_TLS,Brazil,BR,🇧🇷,2,low,No,Oracle Corporation,1631,Not Checked,,
+149.102.251.206:9443,HTTP_TLS,Brazil,BR,🇧🇷,47,medium,Yes,Datacamp Limited,1675,Not Checked,,
+149.102.251.206:443,HTTP_TLS,Brazil,BR,🇧🇷,47,medium,Yes,Datacamp Limited,1496,Not Checked,,
+149.102.251.206:9443,HTTP_TLS,Brazil,BR,🇧🇷,47,medium,Yes,Datacamp Limited,1480,Not Checked,,
+149.102.251.206:443,HTTP_TLS,Brazil,BR,🇧🇷,47,medium,Yes,Datacamp Limited,1501,Not Checked,,
+149.102.251.193:9443,HTTP_TLS,Brazil,BR,🇧🇷,47,medium,Yes,Datacamp Limited,1517,Not Checked,,
+149.102.251.193:9443,HTTP_TLS,Brazil,BR,🇧🇷,47,medium,Yes,Datacamp Limited,1448,Not Checked,,
