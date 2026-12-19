@@ -1,10 +1,40 @@
 Proxy,Protocol,Country,Country Code,Flag,Fraud Score,Risk,VPN,ISP,Latency (ms),Iran Reachable,Iran Latency (ms),Iran Nodes OK
-37.49.224.167:1080,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,ESTOXY OU,7557,Not Checked,,
-144.124.254.61:1080,SOCKS5,Netherlands,NL,🇳🇱,4,low,No,Servers Tech Fzco,5436,Not Checked,,
-5.255.97.22:1080,SOCKS5,Netherlands,NL,🇳🇱,7,low,No,The Infrastructure Group B.V.,1753,Not Checked,,
-5.255.117.250:1080,SOCKS5,Netherlands,NL,🇳🇱,7,low,No,The Infrastructure Group B.V.,4009,Not Checked,,
-5.255.109.35:1080,SOCKS5,Netherlands,NL,🇳🇱,7,low,No,The Infrastructure Group B.V.,6099,Not Checked,,
-5.255.97.22:1080,SOCKS5,Netherlands,NL,🇳🇱,7,low,No,The Infrastructure Group B.V.,2726,Not Checked,,
-5.255.109.35:1080,SOCKS5,Netherlands,NL,🇳🇱,7,low,No,The Infrastructure Group B.V.,1127,Not Checked,,
-45.150.33.190:11078,SOCKS5,Netherlands,NL,🇳🇱,9,low,No,Aeza Group LLC,2797,Not Checked,,
-217.12.209.4:1080,SOCKS5,Netherlands,NL,🇳🇱,51,medium,No,Route 95 LLC,1036,Not Checked,,
+145.220.227.18:1080,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,721,Yes,102.2,8/8
+145.220.227.25:1080,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,722,Yes,101.7,8/8
+145.220.227.34:3128,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,726,Yes,102.5,8/8
+145.220.227.38:8080,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,725,Yes,104.9,8/8
+145.220.227.23:8080,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,727,Yes,102.4,8/8
+145.220.227.13:8080,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,726,Yes,98.3,8/8
+145.220.227.18:3128,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,726,Yes,102.2,8/8
+145.220.227.18:8080,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,727,Yes,102.2,8/8
+145.220.227.38:3128,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,732,Yes,105.6,8/8
+145.220.227.14:3128,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,730,Yes,95.5,8/8
+145.220.227.36:1080,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,732,Yes,97.4,8/8
+145.220.227.38:1080,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,732,Yes,105.6,8/8
+145.220.227.13:1080,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,1128,Yes,98.3,8/8
+145.220.227.23:1080,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,1138,Yes,102.4,8/8
+145.220.227.23:3128,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,1160,Yes,102.4,8/8
+145.220.227.23:1081,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,714,Yes,104.0,8/8
+145.220.227.27:1080,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,715,Yes,99.0,8/8
+145.220.227.38:1081,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,718,Yes,105.6,8/8
+145.220.227.18:1081,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,715,Yes,102.2,8/8
+145.220.227.13:1081,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,715,Yes,98.3,8/8
+145.220.227.24:8080,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,721,Yes,101.8,8/8
+145.220.227.2:3128,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,729,Yes,96.9,8/8
+145.220.227.13:1080,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,713,Yes,98.3,8/8
+145.220.227.18:3128,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,720,Yes,102.8,8/8
+145.220.227.14:3128,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,717,Yes,95.5,8/8
+145.220.227.23:1081,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,716,Yes,102.4,8/8
+145.220.227.13:3128,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,1719,Not Checked,,
+145.220.227.28:8080,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,1754,Not Checked,,
+78.40.198.4:8443,SOCKS5,Netherlands,NL,🇳🇱,4,low,No,Servers Tech Fzco,6917,Not Checked,,
+5.255.109.35:1080,SOCKS5,Netherlands,NL,🇳🇱,7,low,No,The Infrastructure Group B.V.,2508,Not Checked,,
+5.255.97.22:1080,SOCKS5,Netherlands,NL,🇳🇱,7,low,No,The Infrastructure Group B.V.,2047,Not Checked,,
+5.255.109.35:1080,SOCKS5,Netherlands,NL,🇳🇱,7,low,No,The Infrastructure Group B.V.,2306,Not Checked,,
+45.150.33.92:1080,SOCKS5,Netherlands,NL,🇳🇱,9,low,No,Aeza Group LLC,936,Not Checked,,
+45.150.33.190:11080,SOCKS5,Netherlands,NL,🇳🇱,9,low,No,Aeza Group LLC,5484,Not Checked,,
+45.150.33.92:1080,SOCKS5,Netherlands,NL,🇳🇱,9,low,No,Aeza Group LLC,1074,Not Checked,,
+213.176.74.119:1080,SOCKS5,Netherlands,NL,🇳🇱,26,medium,No,NetCrafters OU,3996,Not Checked,,
+213.176.74.119:1080,SOCKS5,Netherlands,NL,🇳🇱,26,medium,No,NetCrafters OU,3000,Not Checked,,
+128.199.37.92:1080,SOCKS5,Netherlands,NL,🇳🇱,46,medium,No,"DigitalOcean, LLC",956,Not Checked,,
+128.199.37.92:1080,SOCKS5,Netherlands,NL,🇳🇱,46,medium,No,"DigitalOcean, LLC",7284,Not Checked,,

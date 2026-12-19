@@ -1,8 +1,6 @@
 Proxy,Protocol,Country,Country Code,Flag,Fraud Score,Risk,VPN,ISP,Latency (ms),Iran Reachable,Iran Latency (ms),Iran Nodes OK
-86.122.55.7:1080,SOCKS5,Romania,RO,🇷🇴,0,low,No,RDSNET,2539,Unknown,,
-188.173.84.36:1080,SOCKS5,Romania,RO,🇷🇴,0,low,No,SC NextGen Communications SRL,1279,Unknown,,
-46.97.43.162:1080,SOCKS5,Romania,RO,🇷🇴,0,low,No,Vodafone RO,1262,Unknown,,
-46.97.43.162:1080,SOCKS5,Romania,RO,🇷🇴,0,low,No,Vodafone RO,2263,Unknown,,
-185.247.224.99:39997,SOCKS5,Romania,RO,🇷🇴,0,low,No,FlokiNET ehf,2497,Unknown,,
-109.100.133.66:1080,SOCKS5,Romania,RO,🇷🇴,0,low,No,Romtelecom1,5402,Not Checked,,
-81.196.198.208:1080,SOCKS5,Romania,RO,🇷🇴,1,low,No,Digi Romania S.A.,3473,Not Checked,,
+86.122.55.7:1080,SOCKS5,Romania,RO,🇷🇴,0,low,No,RDSNET,1361,Yes,495.3,8/8
+89.121.205.186:1080,SOCKS5,Romania,RO,🇷🇴,0,low,No,Orange Romania S.A.,1327,Yes,108.0,7/8
+188.173.84.36:1080,SOCKS5,Romania,RO,🇷🇴,0,low,No,SC NextGen Communications SRL,1421,Yes,114.0,7/8
+46.214.152.30:1080,SOCKS5,Romania,RO,🇷🇴,0,low,No,SC NextGen Communications SRL,1307,Yes,115.1,7/8
+109.100.133.66:1080,SOCKS5,Romania,RO,🇷🇴,0,low,No,Romtelecom1,2227,Not Checked,,
