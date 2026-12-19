@@ -1,38 +1,48 @@
 Proxy,Protocol,Country,Country Code,Flag,Fraud Score,Risk,VPN,ISP,Latency (ms),Iran Reachable,Iran Latency (ms),Iran Nodes OK
-145.220.227.34:3128,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,650,Yes,92.1,8/8
-145.220.227.23:8080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,654,Yes,93.3,8/8
-145.220.227.24:8080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,654,Yes,91.0,8/8
-145.220.227.14:3128,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,654,Yes,86.9,8/8
-145.220.227.18:3128,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,657,Yes,91.4,8/8
-145.220.227.13:1080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,657,Yes,91.4,8/8
-145.220.227.13:3128,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,657,Yes,91.5,8/8
-145.220.227.27:1080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,663,Yes,91.2,8/8
-145.220.227.38:1080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,652,Yes,94.9,8/8
-145.220.227.25:1080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,649,Yes,90.8,8/8
-145.220.227.18:1080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,648,Yes,91.4,8/8
-145.220.227.13:1081,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,657,Yes,91.5,8/8
-145.220.227.18:1081,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,654,Yes,91.4,8/8
-145.220.227.38:3128,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,646,Yes,95.0,8/8
-145.220.227.13:8080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,659,Yes,91.8,8/8
-145.220.227.38:1081,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,669,Yes,94.9,8/8
-145.220.227.18:8080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,656,Yes,91.4,8/8
-145.220.227.23:1081,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,651,Yes,93.7,8/8
-145.220.227.67:8080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,648,Yes,94.1,8/8
-145.220.227.24:8080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,652,Yes,90.9,8/8
-145.220.227.23:1081,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,651,Yes,93.3,8/8
-145.220.227.23:3128,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,659,Yes,93.3,8/8
-145.220.227.34:3128,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,653,Yes,92.2,8/8
-145.220.227.36:1080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,653,Yes,92.3,8/8
-145.220.227.2:3128,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,653,Yes,92.2,8/8
-145.220.227.67:8080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,662,Yes,94.1,8/8
-145.220.227.23:1080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,654,Yes,93.3,8/8
-145.220.227.23:8080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,678,Yes,93.3,8/8
-145.220.227.18:8080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,656,Yes,91.4,8/8
-145.220.227.38:1081,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,656,Yes,94.9,8/8
-145.220.227.23:1080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,647,Unknown,,
-145.220.227.36:1080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,651,Unknown,,
-145.220.227.38:8080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,650,Unknown,,
-2.27.154.28:8080,HTTP,Netherlands,NL,🇳🇱,0,low,No,Samuel Dierich,595,Timeout,,
-2.27.154.28:80,HTTP,Netherlands,NL,🇳🇱,0,low,No,Samuel Dierich,613,Timeout,,
-2.27.154.28:3128,HTTP,Netherlands,NL,🇳🇱,0,low,No,Samuel Dierich,626,Timeout,,
-2.27.154.28:8888,HTTP,Netherlands,NL,🇳🇱,0,low,No,Samuel Dierich,635,Timeout,,
+145.220.227.23:8080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,1048,Unknown,,
+145.220.227.24:8080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,1192,Unknown,,
+145.220.227.14:3128,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,1029,Unknown,,
+145.220.227.18:3128,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,1001,Unknown,,
+145.220.227.13:1080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,986,Unknown,,
+145.220.227.27:1080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,982,Unknown,,
+145.220.227.13:3128,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,1032,Unknown,,
+145.220.227.38:8080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,1023,Unknown,,
+145.220.227.38:1080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,999,Unknown,,
+2.27.154.28:8080,HTTP,Netherlands,NL,🇳🇱,0,low,No,Samuel Dierich,911,Unknown,,
+145.220.227.25:1080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,1036,Unknown,,
+145.220.227.18:1080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,1027,Unknown,,
+145.220.227.13:1081,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,989,Unknown,,
+145.220.227.18:1081,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,987,Unknown,,
+145.220.227.38:3128,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,1029,Unknown,,
+145.220.227.13:8080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,1001,Unknown,,
+145.220.227.38:1081,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,1012,Unknown,,
+2.27.154.28:80,HTTP,Netherlands,NL,🇳🇱,0,low,No,Samuel Dierich,911,Unknown,,
+2.27.154.28:3128,HTTP,Netherlands,NL,🇳🇱,0,low,No,Samuel Dierich,949,Unknown,,
+2.27.154.28:8888,HTTP,Netherlands,NL,🇳🇱,0,low,No,Samuel Dierich,943,Unknown,,
+145.220.227.18:8080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,1018,Unknown,,
+145.220.227.23:1081,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,1021,Unknown,,
+145.220.227.67:8080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,999,Unknown,,
+145.220.227.24:8080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,1041,Unknown,,
+145.220.227.23:1081,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,984,Unknown,,
+145.220.227.23:3128,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,1005,Unknown,,
+145.220.227.34:3128,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,1010,Unknown,,
+145.220.227.36:1080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,1009,Unknown,,
+145.220.227.2:3128,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,1020,Unknown,,
+145.220.227.67:8080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,1016,Unknown,,
+145.220.227.23:1080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,1015,Unknown,,
+145.220.227.23:8080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,1011,Unknown,,
+145.220.227.18:8080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,1058,Unknown,,
+145.220.227.27:1080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,1028,Unknown,,
+145.220.227.38:1081,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,1148,Unknown,,
+145.220.227.28:8080,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,994,Unknown,,
+145.220.227.2:3128,HTTP,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,979,Unknown,,
+83.98.145.103:8080,HTTP,Netherlands,NL,🇳🇱,0,low,Yes,High Speed For Internet Services L.L.C,9084,Not Checked,,
+185.196.41.167:3128,HTTP,Netherlands,NL,🇳🇱,0,low,No,Anton Levin,7609,Not Checked,,
+91.132.224.113:6789,HTTP,Netherlands,NL,🇳🇱,0,low,No,Clodo Cloud Service CO. L.L.C,11879,Not Checked,,
+109.172.80.158:443,HTTP,Netherlands,NL,🇳🇱,0,low,No,"RACKTECH CO., LTD.",6602,Not Checked,,
+141.144.206.124:1080,HTTP,Netherlands,NL,🇳🇱,1,low,No,Oracle Corporation,4144,Not Checked,,
+151.244.243.188:3128,HTTP,Netherlands,NL,🇳🇱,8,low,No,Hostkey B.V.,12933,Not Checked,,
+62.105.221.81:8080,HTTP,Netherlands,NL,🇳🇱,17,low,Yes,Matteo Martelloni trading as DELUXHOST,7322,Not Checked,,
+201.58.182.153:3128,HTTP,Netherlands,NL,🇳🇱,20,medium,No,Play2go - Fzco,11048,Not Checked,,
+213.176.74.119:1080,HTTP,Netherlands,NL,🇳🇱,26,medium,No,NetCrafters OU,2142,Not Checked,,
+134.209.92.170:2244,HTTP,Netherlands,NL,🇳🇱,46,medium,No,"DigitalOcean, LLC",1185,Not Checked,,
