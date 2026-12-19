@@ -1,13 +1,41 @@
 Proxy,Protocol,Country,Country Code,Flag,Fraud Score,Risk,VPN,ISP,Latency (ms),Iran Reachable,Iran Latency (ms),Iran Nodes OK
-145.220.227.23:1080,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,767,Unknown,,
-145.220.227.18:1080,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,772,Unknown,,
-145.220.227.23:8080,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,790,Unknown,,
-145.220.227.38:3128,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,808,Unknown,,
-37.49.224.167:1080,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,ESTOXY OU,2162,Not Checked,,
-5.255.117.250:1080,SOCKS5,Netherlands,NL,🇳🇱,7,low,No,The Infrastructure Group B.V.,6569,Not Checked,,
-5.255.109.35:1080,SOCKS5,Netherlands,NL,🇳🇱,7,low,No,The Infrastructure Group B.V.,4708,Not Checked,,
-5.255.109.35:1080,SOCKS5,Netherlands,NL,🇳🇱,7,low,No,The Infrastructure Group B.V.,6718,Not Checked,,
-45.150.33.190:11080,SOCKS5,Netherlands,NL,🇳🇱,9,low,No,Aeza Group LLC,2936,Not Checked,,
-45.150.33.190:10001,SOCKS5,Netherlands,NL,🇳🇱,9,low,No,Aeza Group LLC,1736,Not Checked,,
-45.150.33.190:11075,SOCKS5,Netherlands,NL,🇳🇱,9,low,No,Aeza Group LLC,3438,Not Checked,,
-213.176.74.119:1080,SOCKS5,Netherlands,NL,🇳🇱,26,medium,No,NetCrafters OU,5098,Not Checked,,
+145.220.227.38:1081,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,434,Yes,97.7,8/8
+145.220.227.27:1080,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,449,Yes,91.8,8/8
+145.220.227.23:1081,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,461,Yes,95.8,8/8
+145.220.227.18:1081,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,437,Yes,93.2,8/8
+145.220.227.24:8080,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,442,Yes,92.4,8/8
+145.220.227.13:1081,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,442,Yes,93.2,8/8
+145.220.227.2:3128,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,440,Yes,93.9,8/8
+145.220.227.28:8080,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,442,Yes,93.8,8/8
+145.220.227.13:1080,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,439,Yes,93.3,8/8
+145.220.227.18:3128,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,448,Yes,92.9,8/8
+145.220.227.14:3128,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,434,Yes,88.1,8/8
+145.220.227.23:1081,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,464,Yes,95.8,8/8
+145.220.227.36:1080,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,442,Yes,94.1,8/8
+145.220.227.27:1080,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,448,Yes,91.1,8/8
+145.220.227.18:8080,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,445,Yes,92.9,8/8
+145.220.227.38:1080,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,438,Yes,97.7,8/8
+145.220.227.23:3128,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,445,Yes,95.8,8/8
+145.220.227.38:8080,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,439,Yes,97.7,8/8
+145.220.227.25:1080,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,442,Yes,92.6,8/8
+145.220.227.18:1080,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,437,Yes,92.9,8/8
+145.220.227.13:8080,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,445,Yes,93.2,8/8
+145.220.227.13:3128,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,438,Yes,93.2,8/8
+145.220.227.38:3128,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,440,Yes,97.7,8/8
+145.220.227.38:1081,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,449,Yes,97.7,8/8
+145.220.227.34:3128,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,440,Yes,94.4,8/8
+145.220.227.23:8080,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,445,Yes,95.4,8/8
+145.220.227.18:1081,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,440,Yes,92.9,8/8
+145.220.227.2:3128,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,438,Yes,93.9,8/8
+145.220.227.67:8080,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,442,Yes,95.5,8/8
+194.87.79.243:2333,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,GLB Bulut Teknolojisi Limited Sirketi,1529,Not Checked,,
+194.87.79.243:2333,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,GLB Bulut Teknolojisi Limited Sirketi,3773,Not Checked,,
+109.107.166.207:30385,SOCKS5,Netherlands,NL,🇳🇱,4,low,No,Servers Tech Fzco,4294,Not Checked,,
+109.107.166.207:30385,SOCKS5,Netherlands,NL,🇳🇱,4,low,No,Servers Tech Fzco,5271,Not Checked,,
+5.255.97.22:1080,SOCKS5,Netherlands,NL,🇳🇱,7,low,No,The Infrastructure Group B.V.,2734,Not Checked,,
+5.255.109.35:1080,SOCKS5,Netherlands,NL,🇳🇱,7,low,No,The Infrastructure Group B.V.,2399,Not Checked,,
+5.255.109.35:1080,SOCKS5,Netherlands,NL,🇳🇱,7,low,No,The Infrastructure Group B.V.,1207,Not Checked,,
+45.150.33.190:11075,SOCKS5,Netherlands,NL,🇳🇱,9,low,No,Aeza Group LLC,1024,Not Checked,,
+213.176.74.119:1080,SOCKS5,Netherlands,NL,🇳🇱,26,medium,No,NetCrafters OU,4900,Not Checked,,
+213.176.113.24:50001,SOCKS5,Netherlands,NL,🇳🇱,33,medium,No,Aeza Group LLC,526,Not Checked,,
+213.176.113.24:50001,SOCKS5,Netherlands,NL,🇳🇱,33,medium,No,Aeza Group LLC,649,Not Checked,,
