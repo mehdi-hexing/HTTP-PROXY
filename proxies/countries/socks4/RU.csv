@@ -1,18 +1,24 @@
 Proxy,Protocol,Country,Country Code,Flag,Fraud Score,Risk,VPN,ISP,Latency (ms),Iran Reachable,Iran Latency (ms),Iran Nodes OK
-89.237.35.145:51549,SOCKS4,Russia,RU,🇷🇺,0,low,No,multi-origin SUTTK,1143,Unknown,,
-37.18.73.60:5566,SOCKS4,Russia,RU,🇷🇺,0,low,No,"""Cloud Technologies"" LLC trading as Cloud.ru",1080,Unknown,,
-46.188.2.42:5678,SOCKS4,Russia,RU,🇷🇺,0,low,No,2COM,1002,Unknown,,
-88.87.79.18:3629,SOCKS4,Russia,RU,🇷🇺,0,low,No,"CJSC ""ER-Telecom Holding"" Volgograd branch",1239,Not Checked,,
-85.30.215.48:60541,SOCKS4,Russia,RU,🇷🇺,0,low,No,National Cable Networks,1380,Not Checked,,
-212.103.118.77:5678,SOCKS4,Russia,RU,🇷🇺,0,low,No,"CJSC ""ER-Telecom Holding"" Bryansk branch",3547,Not Checked,,
-185.26.168.17:4153,SOCKS4,Russia,RU,🇷🇺,0,low,No,"OOO PKF ""Delta Telekom""",1533,Not Checked,,
-37.18.73.60:5566,SOCKS4,Russia,RU,🇷🇺,0,low,No,"""Cloud Technologies"" LLC trading as Cloud.ru",1347,Not Checked,,
-85.237.62.189:3629,SOCKS4,Russia,RU,🇷🇺,0,low,No,PJSC Rostelecom,7359,Not Checked,,
-89.237.34.17:51549,SOCKS4,Russia,RU,🇷🇺,0,low,No,multi-origin SUTTK,2295,Not Checked,,
-85.237.62.189:3629,SOCKS4,Russia,RU,🇷🇺,0,low,No,PJSC Rostelecom,1551,Not Checked,,
-79.164.29.51:10808,SOCKS4,Russia,RU,🇷🇺,0,low,No,CNT-network,6416,Not Checked,,
-188.191.18.66:1080,SOCKS4,Russia,RU,🇷🇺,0,low,No,CrimeaCom South LLC,1278,Not Checked,,
-46.188.2.42:5678,SOCKS4,Russia,RU,🇷🇺,0,low,No,2COM,1293,Not Checked,,
-185.30.43.65:60606,SOCKS4,Russia,RU,🇷🇺,0,low,No,SERDI,1337,Not Checked,,
-188.191.18.66:1080,SOCKS4,Russia,RU,🇷🇺,0,low,No,CrimeaCom South LLC,1759,Not Checked,,
-90.188.92.116:36335,SOCKS4,Russia,RU,🇷🇺,1,low,No,Rostelecom networks,2777,Not Checked,,
+37.18.73.60:5566,SOCKS4,Russia,RU,🇷🇺,0,low,No,"""Cloud Technologies"" LLC trading as Cloud.ru",890,Yes,70.8,8/8
+37.18.73.60:5566,SOCKS4,Russia,RU,🇷🇺,0,low,No,"""Cloud Technologies"" LLC trading as Cloud.ru",1443,Yes,70.8,8/8
+94.253.95.241:3629,SOCKS4,Russia,RU,🇷🇺,0,low,Yes,Itkm ISP,773,Yes,83.8,8/8
+46.29.116.3:4145,SOCKS4,Russia,RU,🇷🇺,0,low,No,Stavtelecom LLC,1156,Yes,95.0,8/8
+46.188.2.42:5678,SOCKS4,Russia,RU,🇷🇺,0,low,No,2COM,1963,Yes,78.6,8/8
+45.150.9.155:8443,SOCKS4,Russia,RU,🇷🇺,0,low,No,JSC IOT,886,Yes,75.8,7/8
+45.150.9.155:8443,SOCKS4,Russia,RU,🇷🇺,0,low,No,JSC IOT,629,Yes,75.8,7/8
+94.253.95.241:3629,SOCKS4,Russia,RU,🇷🇺,0,low,Yes,Itkm ISP,4909,Not Checked,,
+213.248.39.166:4153,SOCKS4,Russia,RU,🇷🇺,0,low,No,Digital Network JSC,5920,Not Checked,,
+85.192.62.252:1080,SOCKS4,Russia,RU,🇷🇺,0,low,No,KONEKT Ltd.,3894,Not Checked,,
+5.254.178.160:10801,SOCKS4,Russia,RU,🇷🇺,0,low,No,South-East Transtelecom Joint Stock Co.,6118,Not Checked,,
+93.89.191.158:14080,SOCKS4,Russia,RU,🇷🇺,0,low,No,Digit One LLC,7941,Not Checked,,
+78.136.223.79:10808,SOCKS4,Russia,RU,🇷🇺,0,low,No,"JSC ""ER-Telecom Holding"" Moscow region",4942,Not Checked,,
+85.237.62.189:3629,SOCKS4,Russia,RU,🇷🇺,0,low,No,PJSC Rostelecom,3380,Not Checked,,
+212.46.242.185:1080,SOCKS4,Russia,RU,🇷🇺,0,low,No,SOVINTEL/END broadband internet,6057,Not Checked,,
+185.173.179.184:34567,SOCKS4,Russia,RU,🇷🇺,0,low,No,GalaxyStar LLC,3291,Not Checked,,
+46.8.48.143:1080,SOCKS4,Russia,RU,🇷🇺,0,low,No,ZagorodTelecom LLC,5199,Not Checked,,
+46.39.252.44:1080,SOCKS4,Russia,RU,🇷🇺,0,low,No,Iskratelecom JSC,3411,Not Checked,,
+185.173.179.184:34567,SOCKS4,Russia,RU,🇷🇺,0,low,No,GalaxyStar LLC,6337,Not Checked,,
+213.21.53.119:4153,SOCKS4,Russia,RU,🇷🇺,0,low,Yes,Global Network Management Inc,3904,Not Checked,,
+212.46.242.185:1080,SOCKS4,Russia,RU,🇷🇺,0,low,No,SOVINTEL/END broadband internet,5835,Not Checked,,
+94.247.241.70:51006,SOCKS4,Russia,RU,🇷🇺,0,low,No,"JSC ""ER-Telecom Holding""",3924,Not Checked,,
+90.188.92.116:36335,SOCKS4,Russia,RU,🇷🇺,1,low,No,Rostelecom networks,1437,Not Checked,,
