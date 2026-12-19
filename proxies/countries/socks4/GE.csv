@@ -1,6 +1,7 @@
 Proxy,Protocol,Country,Country Code,Flag,Fraud Score,Risk,VPN,ISP,Latency (ms),Iran Reachable,Iran Latency (ms),Iran Nodes OK
-31.146.32.94:1080,SOCKS4,Georgia,GE,🇬🇪,0,low,No,"JSC ""Silknet""",1143,Not Checked,,
-85.117.56.66:1080,SOCKS4,Georgia,GE,🇬🇪,0,low,No,Caucasus Online Ltd.,5804,Not Checked,,
-31.146.32.94:1080,SOCKS4,Georgia,GE,🇬🇪,0,low,No,"JSC ""Silknet""",1455,Not Checked,,
-149.3.104.46:1080,SOCKS4,Georgia,GE,🇬🇪,1,low,No,"JSC ""Silknet""",1381,Not Checked,,
-149.3.104.46:1080,SOCKS4,Georgia,GE,🇬🇪,1,low,No,"JSC ""Silknet""",1191,Not Checked,,
+31.146.32.94:1080,SOCKS4,Georgia,GE,🇬🇪,0,low,No,"JSC ""Silknet""",985,Yes,123.9,8/8
+185.143.176.180:1080,SOCKS4,Georgia,GE,🇬🇪,0,low,No,LLC Ordunet,901,No,,0/8
+85.117.32.166:4153,SOCKS4,Georgia,GE,🇬🇪,0,low,No,Caucasus Online Ltd.,4816,Not Checked,,
+185.143.176.180:1080,SOCKS4,Georgia,GE,🇬🇪,0,low,No,LLC Ordunet,1975,Not Checked,,
+31.146.32.94:1080,SOCKS4,Georgia,GE,🇬🇪,0,low,No,"JSC ""Silknet""",1112,Not Checked,,
+149.3.104.46:1080,SOCKS4,Georgia,GE,🇬🇪,1,low,No,"JSC ""Silknet""",6209,Not Checked,,
