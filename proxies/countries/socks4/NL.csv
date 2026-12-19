@@ -1,26 +1,25 @@
 Proxy,Protocol,Country,Country Code,Flag,Fraud Score,Risk,VPN,ISP,Latency (ms),Iran Reachable,Iran Latency (ms),Iran Nodes OK
-145.220.227.67:8080,SOCKS4,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,579,Unknown,,
-145.220.227.24:8080,SOCKS4,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,577,Unknown,,
-145.220.227.13:8080,SOCKS4,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,606,Unknown,,
-145.220.227.13:3128,SOCKS4,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,585,Unknown,,
-145.220.227.13:1081,SOCKS4,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,580,Unknown,,
-145.220.227.36:1080,SOCKS4,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,553,Unknown,,
-145.220.227.18:1081,SOCKS4,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,554,Unknown,,
-145.220.227.38:8080,SOCKS4,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,554,Unknown,,
-145.220.227.14:3128,SOCKS4,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,552,Unknown,,
-145.220.227.18:8080,SOCKS4,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,581,Unknown,,
-145.220.227.23:3128,SOCKS4,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,581,Unknown,,
-145.220.227.25:1080,SOCKS4,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,583,Unknown,,
-145.220.227.34:3128,SOCKS4,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,559,Unknown,,
-145.220.227.38:1080,SOCKS4,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,579,Unknown,,
-145.220.227.23:8080,SOCKS4,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,577,Unknown,,
-145.220.227.18:1080,SOCKS4,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,580,Unknown,,
-145.220.227.23:1080,SOCKS4,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,578,Unknown,,
-145.220.227.38:1081,SOCKS4,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,588,Unknown,,
-145.220.227.28:8080,SOCKS4,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,589,Unknown,,
-145.220.227.2:3128,SOCKS4,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,602,Unknown,,
-145.220.227.27:1080,SOCKS4,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,591,Unknown,,
-145.220.227.18:3128,SOCKS4,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,607,Unknown,,
-145.220.227.38:3128,SOCKS4,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,592,Unknown,,
-145.220.227.13:1080,SOCKS4,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,590,Unknown,,
-128.199.37.92:1080,SOCKS4,Netherlands,NL,🇳🇱,46,medium,No,"DigitalOcean, LLC",3814,Not Checked,,
+145.220.227.67:8080,SOCKS4,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,561,Yes,103.1,8/8
+145.220.227.24:8080,SOCKS4,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,557,Yes,98.4,8/8
+145.220.227.13:8080,SOCKS4,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,557,Yes,98.3,8/8
+145.220.227.13:1081,SOCKS4,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,566,Yes,98.3,8/8
+145.220.227.18:1081,SOCKS4,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,560,Yes,100.2,8/8
+145.220.227.36:1080,SOCKS4,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,561,Yes,101.3,8/8
+145.220.227.38:8080,SOCKS4,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,562,Yes,102.7,8/8
+145.220.227.18:8080,SOCKS4,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,562,Yes,99.9,8/8
+145.220.227.14:3128,SOCKS4,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,562,Yes,96.4,8/8
+145.220.227.23:3128,SOCKS4,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,566,Yes,100.4,8/8
+145.220.227.25:1080,SOCKS4,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,563,Yes,100.0,8/8
+145.220.227.23:8080,SOCKS4,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,565,Yes,101.4,8/8
+145.220.227.34:3128,SOCKS4,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,567,Yes,101.1,8/8
+145.220.227.18:1080,SOCKS4,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,565,Yes,100.2,8/8
+145.220.227.38:1081,SOCKS4,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,569,Yes,102.7,8/8
+145.220.227.28:8080,SOCKS4,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,573,Yes,100.9,8/8
+145.220.227.2:3128,SOCKS4,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,572,Yes,102.9,8/8
+145.220.227.38:1080,SOCKS4,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,1005,Yes,107.2,8/8
+145.220.227.27:1080,SOCKS4,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,561,Yes,96.8,8/8
+145.220.227.18:3128,SOCKS4,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,562,Yes,100.2,8/8
+145.220.227.38:3128,SOCKS4,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,575,Yes,102.7,8/8
+145.220.227.13:3128,SOCKS4,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,1263,Not Checked,,
+145.220.227.23:1080,SOCKS4,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,1263,Not Checked,,
+145.220.227.13:1080,SOCKS4,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,1142,Not Checked,,
