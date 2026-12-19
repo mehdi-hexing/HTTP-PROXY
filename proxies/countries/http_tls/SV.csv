@@ -1,9 +1,9 @@
 Proxy,Protocol,Country,Country Code,Flag,Fraud Score,Risk,VPN,ISP,Latency (ms),Iran Reachable,Iran Latency (ms),Iran Nodes OK
-38.165.236.35:9443,HTTP_TLS,El Salvador,SV,🇸🇻,0,low,Yes,IPXON Networks,1141,Unknown,,
-38.165.236.35:443,HTTP_TLS,El Salvador,SV,🇸🇻,0,low,Yes,IPXON Networks,1149,Unknown,,
-38.165.236.35:443,HTTP_TLS,El Salvador,SV,🇸🇻,0,low,Yes,IPXON Networks,1072,Unknown,,
-38.165.236.35:9443,HTTP_TLS,El Salvador,SV,🇸🇻,0,low,Yes,IPXON Networks,1056,Unknown,,
-38.165.236.130:443,HTTP_TLS,El Salvador,SV,🇸🇻,0,low,Yes,IPXON Networks,863,Unknown,,
-38.165.236.130:443,HTTP_TLS,El Salvador,SV,🇸🇻,0,low,Yes,IPXON Networks,903,Unknown,,
-38.165.236.130:9443,HTTP_TLS,El Salvador,SV,🇸🇻,0,low,Yes,IPXON Networks,882,Unknown,,
-38.165.236.130:9443,HTTP_TLS,El Salvador,SV,🇸🇻,0,low,Yes,IPXON Networks,875,Unknown,,
+38.165.236.35:443,HTTP_TLS,El Salvador,SV,🇸🇻,0,low,Yes,IPXON Networks,627,Yes,221.9,8/8
+38.165.236.35:9443,HTTP_TLS,El Salvador,SV,🇸🇻,0,low,Yes,IPXON Networks,555,Yes,221.7,8/8
+38.165.236.35:9443,HTTP_TLS,El Salvador,SV,🇸🇻,0,low,Yes,IPXON Networks,574,Yes,222.0,8/8
+38.165.236.35:443,HTTP_TLS,El Salvador,SV,🇸🇻,0,low,Yes,IPXON Networks,586,Yes,221.9,8/8
+38.165.236.130:443,HTTP_TLS,El Salvador,SV,🇸🇻,0,low,Yes,IPXON Networks,700,Yes,218.7,8/8
+38.165.236.130:443,HTTP_TLS,El Salvador,SV,🇸🇻,0,low,Yes,IPXON Networks,557,Yes,218.1,8/8
+38.165.236.130:9443,HTTP_TLS,El Salvador,SV,🇸🇻,0,low,Yes,IPXON Networks,575,Yes,218.7,8/8
+38.165.236.130:9443,HTTP_TLS,El Salvador,SV,🇸🇻,0,low,Yes,IPXON Networks,554,Yes,219.6,8/8
