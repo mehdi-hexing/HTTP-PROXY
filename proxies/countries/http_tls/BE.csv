@@ -1,5 +1,9 @@
 Proxy,Protocol,Country,Country Code,Flag,Fraud Score,Risk,VPN,ISP,Latency (ms),Iran Reachable,Iran Latency (ms),Iran Nodes OK
-79.127.224.97:9443,HTTP_TLS,Belgium,BE,🇧🇪,0,low,Yes,Datacamp Limited,1384,Yes,89.1,8/8
-79.127.224.97:9443,HTTP_TLS,Belgium,BE,🇧🇪,0,low,Yes,Datacamp Limited,1315,Yes,89.1,8/8
-146.70.176.242:9443,HTTP_TLS,Belgium,BE,🇧🇪,25,medium,Yes,M247 Europe SRL,1520,Not Checked,,
-146.70.176.242:9443,HTTP_TLS,Belgium,BE,🇧🇪,25,medium,Yes,M247 Europe SRL,1325,Not Checked,,
+79.127.224.97:9443,HTTP_TLS,Belgium,BE,🇧🇪,0,low,Yes,Datacamp Limited,1038,Yes,92.7,8/8
+79.127.224.97:9443,HTTP_TLS,Belgium,BE,🇧🇪,0,low,Yes,Datacamp Limited,1020,Yes,92.7,8/8
+146.70.123.98:443,HTTP_TLS,Belgium,BE,🇧🇪,25,medium,Yes,M247 Europe SRL,1206,Not Checked,,
+146.70.123.98:443,HTTP_TLS,Belgium,BE,🇧🇪,25,medium,Yes,M247 Europe SRL,1032,Not Checked,,
+146.70.123.98:9443,HTTP_TLS,Belgium,BE,🇧🇪,25,medium,Yes,M247 Europe SRL,1286,Not Checked,,
+146.70.123.98:9443,HTTP_TLS,Belgium,BE,🇧🇪,25,medium,Yes,M247 Europe SRL,1030,Not Checked,,
+146.70.176.242:9443,HTTP_TLS,Belgium,BE,🇧🇪,25,medium,Yes,M247 Europe SRL,1335,Not Checked,,
+146.70.176.242:9443,HTTP_TLS,Belgium,BE,🇧🇪,25,medium,Yes,M247 Europe SRL,1023,Not Checked,,
