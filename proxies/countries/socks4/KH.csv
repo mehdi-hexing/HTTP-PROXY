@@ -1,11 +1,13 @@
 Proxy,Protocol,Country,Country Code,Flag,Fraud Score,Risk,VPN,ISP,Latency (ms),Iran Reachable,Iran Latency (ms),Iran Nodes OK
-124.248.164.36:1080,SOCKS4,Cambodia,KH,🇰🇭,0,low,No,"COGETEL Co., Ltd",1357,No,,0/8
-124.248.164.36:1080,SOCKS4,Cambodia,KH,🇰🇭,0,low,No,"COGETEL Co., Ltd",1391,No,,0/8
-122.252.183.22:4153,SOCKS4,Cambodia,KH,🇰🇭,0,low,No,Phnom Penh Cable TV,3331,Not Checked,,
-122.252.183.21:4153,SOCKS4,Cambodia,KH,🇰🇭,0,low,No,Phnom Penh Cable TV,5211,Not Checked,,
-103.197.242.106:1080,SOCKS4,Cambodia,KH,🇰🇭,0,low,No,"COGETEL Co., Ltd",2452,Not Checked,,
-96.9.77.71:51080,SOCKS4,Cambodia,KH,🇰🇭,0,low,No,SIGROUPS,2657,Not Checked,,
-122.252.179.66:5678,SOCKS4,Cambodia,KH,🇰🇭,0,low,No,Phnom Penh Cable TV,3353,Not Checked,,
-103.216.50.210:1080,SOCKS4,Cambodia,KH,🇰🇭,0,low,No,Today Communication Co,3512,Not Checked,,
-96.9.77.71:51080,SOCKS4,Cambodia,KH,🇰🇭,0,low,No,SIGROUPS,3820,Not Checked,,
-122.252.179.66:5678,SOCKS4,Cambodia,KH,🇰🇭,0,low,No,Phnom Penh Cable TV,2344,Not Checked,,
+96.9.77.71:51080,SOCKS4,Cambodia,KH,🇰🇭,0,low,No,SIGROUPS,1301,Yes,273.8,8/8
+96.9.77.71:51080,SOCKS4,Cambodia,KH,🇰🇭,0,low,No,SIGROUPS,1370,Yes,273.8,8/8
+122.252.183.18:4153,SOCKS4,Cambodia,KH,🇰🇭,0,low,No,Phnom Penh Cable TV,1104,Yes,261.3,7/8
+122.252.183.18:4153,SOCKS4,Cambodia,KH,🇰🇭,0,low,No,Phnom Penh Cable TV,4143,Not Checked,,
+122.252.183.21:4153,SOCKS4,Cambodia,KH,🇰🇭,0,low,No,Phnom Penh Cable TV,6280,Not Checked,,
+122.252.183.22:4153,SOCKS4,Cambodia,KH,🇰🇭,0,low,No,Phnom Penh Cable TV,6175,Not Checked,,
+124.248.164.36:1080,SOCKS4,Cambodia,KH,🇰🇭,0,low,No,"COGETEL Co., Ltd",2462,Not Checked,,
+103.216.50.210:1080,SOCKS4,Cambodia,KH,🇰🇭,0,low,No,Today Communication Co,3376,Not Checked,,
+122.252.179.66:5678,SOCKS4,Cambodia,KH,🇰🇭,0,low,No,Phnom Penh Cable TV,4223,Not Checked,,
+36.37.203.215:4153,SOCKS4,Cambodia,KH,🇰🇭,3,low,No,"VIETTEL (CAMBODIA) PTE., LTD",2131,Not Checked,,
+175.100.101.110:1080,SOCKS4,Cambodia,KH,🇰🇭,3,low,No,"VIETTEL (CAMBODIA) PTE., LTD",5216,Not Checked,,
+203.189.159.241:1080,SOCKS4,Cambodia,KH,🇰🇭,25,medium,No,ONLINE,3309,Not Checked,,
