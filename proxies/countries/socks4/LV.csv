@@ -1,8 +1,10 @@
 Proxy,Protocol,Country,Country Code,Flag,Fraud Score,Risk,VPN,ISP,Latency (ms),Iran Reachable,Iran Latency (ms),Iran Nodes OK
-159.148.146.65:5678,SOCKS4,Latvia,LV,🇱🇻,0,low,No,"SIA ""BITE Latvija""",1721,Not Checked,,
-195.13.182.211:8080,SOCKS4,Latvia,LV,🇱🇻,0,low,No,SIA Tet,3706,Not Checked,,
-31.170.19.1:4153,SOCKS4,Latvia,LV,🇱🇻,0,low,No,Sia Nano IT,4837,Not Checked,,
-31.170.19.1:4153,SOCKS4,Latvia,LV,🇱🇻,0,low,No,Sia Nano IT,1737,Not Checked,,
-31.170.19.4:4153,SOCKS4,Latvia,LV,🇱🇻,0,low,No,Sia Nano IT,2859,Not Checked,,
-31.170.19.4:4153,SOCKS4,Latvia,LV,🇱🇻,0,low,No,Sia Nano IT,3774,Not Checked,,
-31.170.17.225:4153,SOCKS4,Latvia,LV,🇱🇻,0,low,No,Sia Nano IT,2772,Not Checked,,
+31.170.19.1:4153,SOCKS4,Latvia,LV,🇱🇻,0,low,No,Sia Nano IT,708,Yes,103.9,8/8
+31.170.18.1:4153,SOCKS4,Latvia,LV,🇱🇻,0,low,No,Sia Nano IT,639,Yes,104.5,8/8
+159.148.146.65:5678,SOCKS4,Latvia,LV,🇱🇻,0,low,No,"SIA ""BITE Latvija""",1713,Not Checked,,
+31.170.18.129:4153,SOCKS4,Latvia,LV,🇱🇻,0,low,No,Sia Nano IT,4726,Not Checked,,
+31.170.18.129:4153,SOCKS4,Latvia,LV,🇱🇻,0,low,No,Sia Nano IT,4756,Not Checked,,
+159.148.146.65:5678,SOCKS4,Latvia,LV,🇱🇻,0,low,No,"SIA ""BITE Latvija""",3747,Not Checked,,
+195.13.182.211:8080,SOCKS4,Latvia,LV,🇱🇻,0,low,Yes,SIA Tet,2980,Not Checked,,
+31.170.19.4:4153,SOCKS4,Latvia,LV,🇱🇻,0,low,No,Sia Nano IT,5723,Not Checked,,
+31.170.17.225:4153,SOCKS4,Latvia,LV,🇱🇻,0,low,No,Sia Nano IT,4693,Not Checked,,
