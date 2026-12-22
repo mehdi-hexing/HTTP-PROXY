@@ -1,11 +1,22 @@
 Proxy,Protocol,Country,Country Code,Flag,Fraud Score,Risk,VPN,ISP,Latency (ms),Iran Reachable,Iran Latency (ms),Iran Nodes OK
-15.152.38.117:21492,SOCKS5,Japan,JP,🇯🇵,0,low,No,Amazon Technologies Inc.,861,No,,0/8
-15.152.38.117:34599,SOCKS5,Japan,JP,🇯🇵,0,low,No,Amazon Technologies Inc.,911,No,,0/8
-101.36.104.239:10808,SOCKS5,Japan,JP,🇯🇵,0,low,Yes,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,796,No,,0/8
-15.152.38.117:34411,SOCKS5,Japan,JP,🇯🇵,0,low,No,Amazon Technologies Inc.,999,No,,0/8
-47.91.29.151:8443,SOCKS5,Japan,JP,🇯🇵,0,low,No,Alibaba.com LLC,7520,Not Checked,,
-101.36.104.46:10808,SOCKS5,Japan,JP,🇯🇵,0,low,Yes,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,1956,Not Checked,,
-101.36.104.46:10808,SOCKS5,Japan,JP,🇯🇵,0,low,Yes,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,2061,Not Checked,,
-43.163.219.10:20000,SOCKS5,Japan,JP,🇯🇵,1,low,No,Shenzhen Tencent Computer Systems Company Limited,1731,Not Checked,,
-140.238.43.53:54322,SOCKS5,Japan,JP,🇯🇵,6,low,No,Oracle Corporation,6457,Not Checked,,
-139.162.78.109:1080,SOCKS5,Japan,JP,🇯🇵,54,medium,No,"Akamai Technologies, Inc.",996,Not Checked,,
+43.153.182.11:7777,SOCKS5,Japan,JP,🇯🇵,0,low,No,Shenzhen Tencent Computer Systems Company Limited,2046,Yes,324.2,8/8
+101.36.104.239:10808,SOCKS5,Japan,JP,🇯🇵,0,low,Yes,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,501,No,,0/8
+101.36.104.239:10808,SOCKS5,Japan,JP,🇯🇵,0,low,Yes,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,1953,No,,0/8
+47.74.46.81:45,SOCKS5,Japan,JP,🇯🇵,0,low,No,Alibaba Cloud LLC,7361,Not Checked,,
+47.74.46.81:98,SOCKS5,Japan,JP,🇯🇵,0,low,No,Alibaba Cloud LLC,7315,Not Checked,,
+47.91.29.151:8443,SOCKS5,Japan,JP,🇯🇵,0,low,No,Alibaba.com LLC,7321,Not Checked,,
+47.74.46.81:8085,SOCKS5,Japan,JP,🇯🇵,0,low,No,Alibaba Cloud LLC,7314,Not Checked,,
+101.36.104.46:10808,SOCKS5,Japan,JP,🇯🇵,0,low,Yes,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,2676,Not Checked,,
+43.153.182.11:7777,SOCKS5,Japan,JP,🇯🇵,0,low,No,Shenzhen Tencent Computer Systems Company Limited,5565,Not Checked,,
+101.36.104.46:10808,SOCKS5,Japan,JP,🇯🇵,0,low,Yes,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,4094,Not Checked,,
+8.221.139.222:17,SOCKS5,Japan,JP,🇯🇵,1,low,No,"Alibaba (US) Technology Co., Ltd.",7317,Not Checked,,
+8.221.138.111:8081,SOCKS5,Japan,JP,🇯🇵,1,low,No,"Alibaba (US) Technology Co., Ltd.",7312,Not Checked,,
+8.221.138.111:13,SOCKS5,Japan,JP,🇯🇵,1,low,No,"Alibaba (US) Technology Co., Ltd.",7339,Not Checked,,
+8.221.138.111:111,SOCKS5,Japan,JP,🇯🇵,1,low,No,"Alibaba (US) Technology Co., Ltd.",7309,Not Checked,,
+8.221.141.88:9500,SOCKS5,Japan,JP,🇯🇵,1,low,No,"Alibaba (US) Technology Co., Ltd.",7314,Not Checked,,
+8.221.141.88:3142,SOCKS5,Japan,JP,🇯🇵,1,low,No,"Alibaba (US) Technology Co., Ltd.",7314,Not Checked,,
+129.203.193.157:9999,SOCKS5,Japan,JP,🇯🇵,2,low,No,Oracle Corporation,607,Not Checked,,
+129.203.193.157:8181,SOCKS5,Japan,JP,🇯🇵,2,low,No,Oracle Corporation,1658,Not Checked,,
+129.203.193.157:8082,SOCKS5,Japan,JP,🇯🇵,2,low,No,Oracle Corporation,1094,Not Checked,,
+140.238.43.53:54322,SOCKS5,Japan,JP,🇯🇵,6,low,No,Oracle Corporation,6564,Not Checked,,
+139.162.78.109:1080,SOCKS5,Japan,JP,🇯🇵,54,medium,No,"Akamai Technologies, Inc.",511,Not Checked,,
