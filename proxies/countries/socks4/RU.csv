@@ -1,33 +1,56 @@
 Proxy,Protocol,Country,Country Code,Flag,Fraud Score,Risk,VPN,ISP,Latency (ms),Iran Reachable,Iran Latency (ms),Iran Nodes OK
-77.232.155.2:1080,SOCKS4,Russia,RU,🇷🇺,0,low,No,Zhukovsky.net,832,Yes,72.1,7/8
-185.26.168.17:4153,SOCKS4,Russia,RU,🇷🇺,0,low,No,"OOO PKF ""Delta Telekom""",1120,Yes,101.4,7/8
-109.68.189.22:54643,SOCKS4,Russia,RU,🇷🇺,0,low,No,OOO Suntel,862,Yes,75.7,7/8
-88.87.79.18:3629,SOCKS4,Russia,RU,🇷🇺,0,low,No,"CJSC ""ER-Telecom Holding"" Volgograd branch",1140,Yes,95.1,7/8
-89.250.148.158:1080,SOCKS4,Russia,RU,🇷🇺,0,low,No,"JSC ""ER-Telecom Holding""",925,Yes,94.7,7/8
-5.23.104.251:1080,SOCKS4,Russia,RU,🇷🇺,0,low,No,RU RZN Vidikon,861,Yes,71.1,7/8
-31.148.13.96:1080,SOCKS4,Russia,RU,🇷🇺,0,low,No,AZIMUT TELECOM Ltd.,802,Yes,84.9,7/8
-94.247.241.70:51006,SOCKS4,Russia,RU,🇷🇺,0,low,No,"JSC ""ER-Telecom Holding""",868,Yes,82.0,7/8
-91.195.86.196:1080,SOCKS4,Russia,RU,🇷🇺,0,low,No,subroute of KNET TELECOM,1017,Yes,90.3,7/8
-77.232.163.139:1080,SOCKS4,Russia,RU,🇷🇺,0,low,No,LTD Elektrosvyaz,1065,Yes,107.4,7/8
-77.232.163.139:1080,SOCKS4,Russia,RU,🇷🇺,0,low,No,LTD Elektrosvyaz,1081,Yes,105.9,7/8
-185.216.18.138:44550,SOCKS4,Russia,RU,🇷🇺,0,low,Yes,Mega Tec LLC,3608,Not Checked,,
-85.30.215.48:60541,SOCKS4,Russia,RU,🇷🇺,0,low,No,National Cable Networks,7059,Not Checked,,
-37.18.73.60:5566,SOCKS4,Russia,RU,🇷🇺,0,low,Yes,"""Cloud Technologies"" LLC trading as Cloud.ru",1663,Not Checked,,
-176.215.179.44:1080,SOCKS4,Russia,RU,🇷🇺,0,low,No,"JSC ""ER-Telecom"" Holding""",7353,Not Checked,,
-46.181.243.194:1080,SOCKS4,Russia,RU,🇷🇺,0,low,No,Goodline.info,5697,Not Checked,,
-93.89.191.158:14080,SOCKS4,Russia,RU,🇷🇺,0,low,No,Digit One LLC,2955,Not Checked,,
-89.250.148.154:4145,SOCKS4,Russia,RU,🇷🇺,0,low,No,"JSC ""ER-Telecom Holding""",3288,Not Checked,,
-46.8.104.176:1080,SOCKS4,Russia,RU,🇷🇺,0,low,No,Evro Telecom OOO,3104,Not Checked,,
-89.222.132.31:3629,SOCKS4,Russia,RU,🇷🇺,0,low,No,Netorn LLC,1915,Not Checked,,
-94.253.95.241:3629,SOCKS4,Russia,RU,🇷🇺,0,low,Yes,Itkm ISP,4892,Not Checked,,
-95.46.105.163:4145,SOCKS4,Russia,RU,🇷🇺,0,low,No,Kompleks Media LLC,6307,Not Checked,,
-109.235.188.171:1080,SOCKS4,Russia,RU,🇷🇺,0,low,No,Dmitriy V. Kozmenko,1487,Not Checked,,
-109.235.188.171:1080,SOCKS4,Russia,RU,🇷🇺,0,low,No,Dmitriy V. Kozmenko,1467,Not Checked,,
-185.30.43.65:60606,SOCKS4,Russia,RU,🇷🇺,0,low,No,SERDI,2294,Not Checked,,
-46.188.2.42:5678,SOCKS4,Russia,RU,🇷🇺,0,low,No,2COM,5992,Not Checked,,
-37.193.125.68:1090,SOCKS4,Russia,RU,🇷🇺,0,low,No,Novotelecom Ltd,4275,Not Checked,,
-185.216.18.138:44550,SOCKS4,Russia,RU,🇷🇺,0,low,Yes,Mega Tec LLC,6727,Not Checked,,
-77.91.114.108:1080,SOCKS4,Russia,RU,🇷🇺,0,low,No,Hostkey B.V.,7727,Not Checked,,
-89.237.32.65:51549,SOCKS4,Russia,RU,🇷🇺,0,low,No,multi-origin SUTTK,6116,Not Checked,,
-77.91.114.108:1080,SOCKS4,Russia,RU,🇷🇺,0,low,No,Hostkey B.V.,4987,Not Checked,,
-89.237.32.129:51549,SOCKS4,Russia,RU,🇷🇺,0,low,No,multi-origin SUTTK,5106,Not Checked,,
+77.232.155.2:1080,SOCKS4,Russia,RU,🇷🇺,0,low,No,Zhukovsky.net,744,Yes,101.7,7/7
+88.87.79.18:3629,SOCKS4,Russia,RU,🇷🇺,0,low,No,"CJSC ""ER-Telecom Holding"" Volgograd branch",842,Yes,103.6,7/7
+83.220.46.106:4145,SOCKS4,Russia,RU,🇷🇺,0,low,No,GARS-Block1,763,Yes,80.5,7/7
+212.41.0.183:21080,SOCKS4,Russia,RU,🇷🇺,0,low,No,JSC Selectel,700,Yes,89.5,7/7
+212.41.0.183:21080,SOCKS4,Russia,RU,🇷🇺,0,low,No,JSC Selectel,758,Yes,89.5,7/7
+37.18.73.60:5566,SOCKS4,Russia,RU,🇷🇺,0,low,Yes,"""Cloud Technologies"" LLC trading as Cloud.ru",1070,Yes,67.3,7/7
+85.237.62.189:3629,SOCKS4,Russia,RU,🇷🇺,0,low,No,PJSC Rostelecom,1101,Yes,88.4,7/7
+109.68.189.22:54643,SOCKS4,Russia,RU,🇷🇺,0,low,No,OOO Suntel,770,Yes,83.3,7/7
+89.250.148.154:4145,SOCKS4,Russia,RU,🇷🇺,0,low,No,"JSC ""ER-Telecom Holding""",889,Yes,100.5,7/7
+46.8.104.176:1080,SOCKS4,Russia,RU,🇷🇺,0,low,No,Evro Telecom OOO,710,Yes,81.9,7/7
+109.106.196.250:4145,SOCKS4,Russia,RU,🇷🇺,0,low,No,PJSC MegaFon,847,Yes,100.0,7/7
+94.253.95.241:3629,SOCKS4,Russia,RU,🇷🇺,0,low,Yes,Itkm ISP,739,Yes,75.9,7/7
+83.220.46.106:4145,SOCKS4,Russia,RU,🇷🇺,0,low,No,GARS-Block1,832,Yes,80.5,7/7
+109.106.196.250:4145,SOCKS4,Russia,RU,🇷🇺,0,low,No,PJSC MegaFon,1065,Yes,100.0,7/7
+46.188.2.42:5678,SOCKS4,Russia,RU,🇷🇺,0,low,No,2COM,970,Yes,76.4,7/7
+88.87.79.18:3629,SOCKS4,Russia,RU,🇷🇺,0,low,No,"CJSC ""ER-Telecom Holding"" Volgograd branch",985,Yes,103.6,7/7
+46.188.2.42:5678,SOCKS4,Russia,RU,🇷🇺,0,low,No,2COM,841,Yes,76.4,7/7
+89.250.148.154:4145,SOCKS4,Russia,RU,🇷🇺,0,low,No,"JSC ""ER-Telecom Holding""",938,Yes,100.5,7/7
+92.255.190.64:4153,SOCKS4,Russia,RU,🇷🇺,0,low,No,"CJSC ""ER-Telecom Holding"" Omsk branch",917,Yes,147.4,7/7
+109.68.189.22:54643,SOCKS4,Russia,RU,🇷🇺,0,low,No,OOO Suntel,716,Yes,83.3,7/7
+217.14.192.183:1080,SOCKS4,Russia,RU,🇷🇺,0,low,No,MARK-ITT,759,Yes,92.9,7/7
+217.14.192.183:1080,SOCKS4,Russia,RU,🇷🇺,0,low,No,MARK-ITT,757,Yes,90.0,7/7
+90.188.92.116:36335,SOCKS4,Russia,RU,🇷🇺,0,low,No,Rostelecom networks,1164,Not Checked,,
+185.216.18.138:44550,SOCKS4,Russia,RU,🇷🇺,0,low,Yes,Mega Tec LLC,1449,Not Checked,,
+212.103.118.77:5678,SOCKS4,Russia,RU,🇷🇺,0,low,No,"CJSC ""ER-Telecom Holding"" Bryansk branch",1865,Not Checked,,
+185.26.168.17:4153,SOCKS4,Russia,RU,🇷🇺,0,low,No,"OOO PKF ""Delta Telekom""",1350,Not Checked,,
+92.255.190.64:4153,SOCKS4,Russia,RU,🇷🇺,0,low,No,"CJSC ""ER-Telecom Holding"" Omsk branch",1985,Not Checked,,
+95.46.105.163:4145,SOCKS4,Russia,RU,🇷🇺,0,low,No,Kompleks Media LLC,5049,Not Checked,,
+89.237.33.1:51549,SOCKS4,Russia,RU,🇷🇺,0,low,No,multi-origin SUTTK,1915,Not Checked,,
+37.193.125.68:1090,SOCKS4,Russia,RU,🇷🇺,0,low,No,Novotelecom Ltd,1281,Not Checked,,
+217.17.112.98:1080,SOCKS4,Russia,RU,🇷🇺,0,low,No,OOO Kiss,1850,Not Checked,,
+89.222.132.31:3629,SOCKS4,Russia,RU,🇷🇺,0,low,No,Netorn LLC,3810,Not Checked,,
+94.247.241.70:51006,SOCKS4,Russia,RU,🇷🇺,0,low,No,"JSC ""ER-Telecom Holding""",5798,Not Checked,,
+46.29.116.3:4145,SOCKS4,Russia,RU,🇷🇺,0,low,No,Stavtelecom LLC,1950,Not Checked,,
+109.235.188.171:1080,SOCKS4,Russia,RU,🇷🇺,0,low,No,Dmitriy V. Kozmenko,4614,Not Checked,,
+188.191.18.66:1080,SOCKS4,Russia,RU,🇷🇺,0,low,No,CrimeaCom South LLC,2039,Not Checked,,
+46.8.48.143:1080,SOCKS4,Russia,RU,🇷🇺,0,low,No,ZagorodTelecom LLC,2025,Not Checked,,
+109.235.188.171:1080,SOCKS4,Russia,RU,🇷🇺,0,low,No,Dmitriy V. Kozmenko,5636,Not Checked,,
+89.151.134.157:3629,SOCKS4,Russia,RU,🇷🇺,0,low,No,VolgaTelecom Cheboxary,3156,Not Checked,,
+89.237.35.145:51549,SOCKS4,Russia,RU,🇷🇺,0,low,No,multi-origin SUTTK,1962,Not Checked,,
+5.23.104.251:1080,SOCKS4,Russia,RU,🇷🇺,0,low,No,RU RZN Vidikon,2883,Not Checked,,
+37.193.125.68:1090,SOCKS4,Russia,RU,🇷🇺,0,low,No,Novotelecom Ltd,2105,Not Checked,,
+213.248.39.166:4153,SOCKS4,Russia,RU,🇷🇺,0,low,No,Digital Network JSC,3883,Not Checked,,
+188.191.18.66:1080,SOCKS4,Russia,RU,🇷🇺,0,low,No,CrimeaCom South LLC,4137,Not Checked,,
+31.148.13.96:1080,SOCKS4,Russia,RU,🇷🇺,0,low,No,AZIMUT TELECOM Ltd.,1814,Not Checked,,
+185.216.18.138:44550,SOCKS4,Russia,RU,🇷🇺,0,low,Yes,Mega Tec LLC,3309,Not Checked,,
+46.8.104.176:1080,SOCKS4,Russia,RU,🇷🇺,0,low,No,Evro Telecom OOO,2741,Not Checked,,
+95.163.20.1:4153,SOCKS4,Russia,RU,🇷🇺,0,low,No,Digital Network JSC,5845,Not Checked,,
+94.247.241.70:51006,SOCKS4,Russia,RU,🇷🇺,0,low,No,"JSC ""ER-Telecom Holding""",2785,Not Checked,,
+89.222.132.31:3629,SOCKS4,Russia,RU,🇷🇺,0,low,No,Netorn LLC,7846,Not Checked,,
+212.103.118.77:5678,SOCKS4,Russia,RU,🇷🇺,0,low,No,"CJSC ""ER-Telecom Holding"" Bryansk branch",3834,Not Checked,,
+185.30.43.65:60606,SOCKS4,Russia,RU,🇷🇺,0,low,No,SERDI,1499,Not Checked,,
+77.232.163.139:1080,SOCKS4,Russia,RU,🇷🇺,0,low,No,LTD Elektrosvyaz,2001,Not Checked,,
+90.188.92.116:36335,SOCKS4,Russia,RU,🇷🇺,0,low,No,Rostelecom networks,2149,Not Checked,,
+89.237.32.129:51549,SOCKS4,Russia,RU,🇷🇺,0,low,No,multi-origin SUTTK,5942,Not Checked,,
