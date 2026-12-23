@@ -1,8 +1,6 @@
 Proxy,Protocol,Country,Country Code,Flag,Fraud Score,Risk,VPN,ISP,Latency (ms),Iran Reachable,Iran Latency (ms),Iran Nodes OK
-200.52.72.14:443,HTTP_TLS,Mexico,MX,🇲🇽,0,low,No,"Megacable Comunicaciones de Mexico, S.A. de C.V.",1324,No,,0/8
-200.52.72.14:443,HTTP_TLS,Mexico,MX,🇲🇽,0,low,No,"Megacable Comunicaciones de Mexico, S.A. de C.V.",1409,No,,0/8
-78.12.246.160:29423,HTTP_TLS,Mexico,MX,🇲🇽,2,low,No,"Amazon.com, Inc.",3897,Not Checked,,
-78.12.246.160:29423,HTTP_TLS,Mexico,MX,🇲🇽,2,low,No,"Amazon.com, Inc.",3907,Not Checked,,
-78.14.19.3:37277,HTTP_TLS,Mexico,MX,🇲🇽,6,low,No,Amazon.com,2190,Not Checked,,
-149.88.22.46:9443,HTTP_TLS,Mexico,MX,🇲🇽,46,medium,Yes,Datacamp Limited,618,Not Checked,,
-149.88.22.46:9443,HTTP_TLS,Mexico,MX,🇲🇽,46,medium,Yes,Datacamp Limited,608,Not Checked,,
+200.52.72.14:443,HTTP_TLS,Mexico,MX,🇲🇽,0,low,No,"Megacable Comunicaciones de Mexico, S.A. de C.V.",1048,Not Checked,,
+200.52.72.14:443,HTTP_TLS,Mexico,MX,🇲🇽,0,low,No,"Megacable Comunicaciones de Mexico, S.A. de C.V.",1083,Not Checked,,
+78.14.19.3:1080,HTTP_TLS,Mexico,MX,🇲🇽,6,low,No,Amazon.com,2375,Not Checked,,
+149.88.22.46:9443,HTTP_TLS,Mexico,MX,🇲🇽,46,medium,Yes,Datacamp Limited,573,Not Checked,,
+149.88.22.46:9443,HTTP_TLS,Mexico,MX,🇲🇽,46,medium,Yes,Datacamp Limited,543,Not Checked,,
