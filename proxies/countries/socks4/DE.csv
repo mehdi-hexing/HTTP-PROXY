@@ -1,7 +1,11 @@
 Proxy,Protocol,Country,Country Code,Flag,Fraud Score,Risk,VPN,ISP,Latency (ms),Iran Reachable,Iran Latency (ms),Iran Nodes OK
-179.253.66.78:1080,SOCKS4,Germany,DE,🇩🇪,0,low,No,Chsl ONE LTD,2557,Not Checked,,
-92.205.186.129:1080,SOCKS4,Germany,DE,🇩🇪,0,low,Yes,Host Europe GmbH,7514,Not Checked,,
-193.158.12.140:4153,SOCKS4,Germany,DE,🇩🇪,0,low,No,Deutsche Telekom AG,4719,Not Checked,,
-46.232.249.209:40001,SOCKS4,Germany,DE,🇩🇪,21,medium,Yes,netcup GmbH,2746,Not Checked,,
-46.232.249.209:40001,SOCKS4,Germany,DE,🇩🇪,21,medium,Yes,netcup GmbH,682,Not Checked,,
-51.195.102.120:10084,SOCKS4,Germany,DE,🇩🇪,44,medium,Yes,OVH SAS,455,Not Checked,,
+193.158.12.140:4153,SOCKS4,Germany,DE,🇩🇪,0,low,No,Deutsche Telekom AG,804,Yes,96.4,7/7
+185.110.124.74:1080,SOCKS4,Germany,DE,🇩🇪,0,low,No,Friedrich Kecht & Gerhard Guggenbichler Gbr,846,Yes,106.3,7/7
+92.205.186.129:1080,SOCKS4,Germany,DE,🇩🇪,0,low,Yes,Host Europe GmbH,7401,Not Checked,,
+8.209.96.245:80,SOCKS4,Germany,DE,🇩🇪,0,low,No,Alibaba.com Singapore E-Commerce Private Limited,7290,Not Checked,,
+8.209.96.245:8118,SOCKS4,Germany,DE,🇩🇪,0,low,No,Alibaba.com Singapore E-Commerce Private Limited,7310,Not Checked,,
+8.209.96.245:55443,SOCKS4,Germany,DE,🇩🇪,0,low,No,Alibaba.com Singapore E-Commerce Private Limited,4359,Not Checked,,
+86.53.111.199:1080,SOCKS4,Germany,DE,🇩🇪,0,low,No,GTT Communications Inc.,1536,Not Checked,,
+47.91.89.3:1080,SOCKS4,Germany,DE,🇩🇪,17,low,No,Alibaba.com LLC,5912,Not Checked,,
+47.91.89.3:4153,SOCKS4,Germany,DE,🇩🇪,17,low,No,Alibaba.com LLC,5409,Not Checked,,
+46.232.249.209:40001,SOCKS4,Germany,DE,🇩🇪,21,medium,Yes,netcup GmbH,857,Not Checked,,
