@@ -1,39 +1,23 @@
 Proxy,Protocol,Country,Country Code,Flag,Fraud Score,Risk,VPN,ISP,Latency (ms),Iran Reachable,Iran Latency (ms),Iran Nodes OK
-80.92.227.185:5678,SOCKS4,Ukraine,UA,🇺🇦,0,low,No,WNET TELECOM USA Corp.,1033,Yes,126.2,7/7
-46.160.89.114:1080,SOCKS4,Ukraine,UA,🇺🇦,0,low,No,Maxnet LLC,980,Yes,128.2,7/7
-81.162.249.129:4153,SOCKS4,Ukraine,UA,🇺🇦,0,low,No,"PP ""TRC""City TV center""",1085,Yes,113.3,7/7
-194.44.187.242:1080,SOCKS4,Ukraine,UA,🇺🇦,0,low,No,LLC EKSINTECH,881,Yes,90.1,7/7
-178.210.131.168:1080,SOCKS4,Ukraine,UA,🇺🇦,0,low,No,TELCOM,962,Yes,90.9,7/7
-178.210.129.230:1080,SOCKS4,Ukraine,UA,🇺🇦,0,low,No,TELCOM,928,Yes,90.3,7/7
-178.210.131.168:1080,SOCKS4,Ukraine,UA,🇺🇦,0,low,No,TELCOM,916,Yes,90.9,7/7
-193.200.151.69:32777,SOCKS4,Ukraine,UA,🇺🇦,0,low,No,LIMANET Ltd,1015,Yes,117.4,7/7
-80.92.227.185:5678,SOCKS4,Ukraine,UA,🇺🇦,0,low,No,WNET TELECOM USA Corp.,981,Yes,126.2,7/7
-193.106.57.96:5678,SOCKS4,Ukraine,UA,🇺🇦,0,low,Yes,Magic Line,944,Yes,95.0,7/7
-193.200.151.69:32777,SOCKS4,Ukraine,UA,🇺🇦,0,low,No,LIMANET Ltd,1036,Yes,117.4,7/7
-31.43.33.56:4153,SOCKS4,Ukraine,UA,🇺🇦,0,low,No,Ukrainian Telecommunication Group LLC,941,Yes,109.8,6/7
-31.43.33.55:4153,SOCKS4,Ukraine,UA,🇺🇦,0,low,No,Ukrainian Telecommunication Group LLC,935,Yes,111.8,6/7
-193.105.62.11:58973,SOCKS4,Ukraine,UA,🇺🇦,0,low,No,PE Brunarsky Andrey Romanovich,925,Yes,92.3,6/7
-195.78.100.162:3629,SOCKS4,Ukraine,UA,🇺🇦,0,low,No,"Ukrtranstelecom tc, ltd",3028,Not Checked,,
-46.98.193.59:5678,SOCKS4,Ukraine,UA,🇺🇦,0,low,No,"ISP ""Fregat""",1190,Not Checked,,
-46.160.89.114:1080,SOCKS4,Ukraine,UA,🇺🇦,0,low,No,Maxnet LLC,2287,Not Checked,,
-195.78.100.186:3629,SOCKS4,Ukraine,UA,🇺🇦,0,low,No,"Ukrtranstelecom tc, ltd",2269,Not Checked,,
-31.43.33.55:4153,SOCKS4,Ukraine,UA,🇺🇦,0,low,No,Ukrainian Telecommunication Group LLC,1188,Not Checked,,
-46.98.192.116:5678,SOCKS4,Ukraine,UA,🇺🇦,0,low,No,"ISP ""Fregat""",2067,Not Checked,,
-193.105.62.11:58973,SOCKS4,Ukraine,UA,🇺🇦,0,low,No,PE Brunarsky Andrey Romanovich,6037,Not Checked,,
-31.43.33.56:4153,SOCKS4,Ukraine,UA,🇺🇦,0,low,No,Ukrainian Telecommunication Group LLC,5025,Not Checked,,
-193.106.57.96:5678,SOCKS4,Ukraine,UA,🇺🇦,0,low,Yes,Magic Line,3204,Not Checked,,
-194.44.187.242:1080,SOCKS4,Ukraine,UA,🇺🇦,0,low,No,LLC EKSINTECH,3091,Not Checked,,
-194.44.89.11:1080,SOCKS4,Ukraine,UA,🇺🇦,0,low,No,LLC EKSINTECH,2947,Not Checked,,
-195.78.100.162:3629,SOCKS4,Ukraine,UA,🇺🇦,0,low,No,"Ukrtranstelecom tc, ltd",4081,Not Checked,,
-194.44.139.142:1080,SOCKS4,Ukraine,UA,🇺🇦,0,low,No,LLC EKSINTECH,4001,Not Checked,,
-178.210.129.230:1080,SOCKS4,Ukraine,UA,🇺🇦,0,low,No,TELCOM,1979,Not Checked,,
-31.43.63.70:4145,SOCKS4,Ukraine,UA,🇺🇦,0,low,No,Ukrainian Telecommunication Group LLC,1724,Not Checked,,
-46.98.193.59:5678,SOCKS4,Ukraine,UA,🇺🇦,0,low,No,"ISP ""Fregat""",1219,Not Checked,,
-195.225.49.130:55774,SOCKS4,Ukraine,UA,🇺🇦,0,low,Yes,INETIN,2036,Not Checked,,
-5.58.97.86:41641,SOCKS4,Ukraine,UA,🇺🇦,0,low,No,ISP Columbus,1231,Not Checked,,
-195.78.100.186:3629,SOCKS4,Ukraine,UA,🇺🇦,0,low,No,"Ukrtranstelecom tc, ltd",4049,Not Checked,,
-37.52.13.164:5678,SOCKS4,Ukraine,UA,🇺🇦,1,low,Yes,UKRTELECOM,4682,Not Checked,,
-213.231.5.20:1080,SOCKS4,Ukraine,UA,🇺🇦,5,low,No,"TOV TRK ""Briz""",1039,Not Checked,,
-95.182.78.5:5678,SOCKS4,Ukraine,UA,🇺🇦,20,medium,No,PE UAinet,4086,Not Checked,,
-194.44.211.141:1080,SOCKS4,Ukraine,UA,🇺🇦,20,medium,No,UARNET-LL,3920,Not Checked,,
-95.182.78.13:5678,SOCKS4,Ukraine,UA,🇺🇦,20,medium,No,PE UAinet,1995,Not Checked,,
+46.160.89.114:1080,SOCKS4,Ukraine,UA,🇺🇦,0,low,No,Maxnet LLC,836,Yes,105.1,7/7
+195.78.100.162:3629,SOCKS4,Ukraine,UA,🇺🇦,0,low,No,"Ukrtranstelecom tc, ltd",823,Yes,122.1,7/7
+178.210.131.168:1080,SOCKS4,Ukraine,UA,🇺🇦,0,low,No,TELCOM,779,Yes,87.3,7/7
+193.200.151.69:32777,SOCKS4,Ukraine,UA,🇺🇦,0,low,No,LIMANET Ltd,867,Yes,117.2,7/7
+46.98.193.59:5678,SOCKS4,Ukraine,UA,🇺🇦,0,low,No,"ISP ""Fregat""",991,Yes,163.1,7/7
+193.200.151.69:32777,SOCKS4,Ukraine,UA,🇺🇦,0,low,No,LIMANET Ltd,870,Yes,117.1,7/7
+193.105.62.11:58973,SOCKS4,Ukraine,UA,🇺🇦,0,low,No,PE Brunarsky Andrey Romanovich,739,Yes,94.7,6/7
+80.92.227.185:5678,SOCKS4,Ukraine,UA,🇺🇦,0,low,No,WNET TELECOM USA Corp.,2923,Not Checked,,
+46.98.193.59:5678,SOCKS4,Ukraine,UA,🇺🇦,0,low,No,"ISP ""Fregat""",2223,Not Checked,,
+31.129.253.30:39540,SOCKS4,Ukraine,UA,🇺🇦,0,low,No,FOP Samoilenko Igor Olegovich,1910,Not Checked,,
+46.160.89.114:1080,SOCKS4,Ukraine,UA,🇺🇦,0,low,No,Maxnet LLC,4904,Not Checked,,
+195.78.100.186:3629,SOCKS4,Ukraine,UA,🇺🇦,0,low,No,"Ukrtranstelecom tc, ltd",2082,Not Checked,,
+46.98.192.116:5678,SOCKS4,Ukraine,UA,🇺🇦,0,low,No,"ISP ""Fregat""",3001,Not Checked,,
+194.44.187.242:1080,SOCKS4,Ukraine,UA,🇺🇦,0,low,No,LLC EKSINTECH,3988,Not Checked,,
+195.140.226.32:5678,SOCKS4,Ukraine,UA,🇺🇦,0,low,No,Therecom Ltd,2877,Not Checked,,
+194.44.139.142:1080,SOCKS4,Ukraine,UA,🇺🇦,0,low,No,LLC EKSINTECH,3517,Not Checked,,
+193.105.62.11:58973,SOCKS4,Ukraine,UA,🇺🇦,0,low,No,PE Brunarsky Andrey Romanovich,2829,Not Checked,,
+134.249.128.111:1080,SOCKS4,Ukraine,UA,🇺🇦,3,low,No,Kyivstar GSM,809,Not Checked,,
+95.182.78.30:5678,SOCKS4,Ukraine,UA,🇺🇦,20,medium,No,PE UAinet,3960,Not Checked,,
+194.44.211.141:1080,SOCKS4,Ukraine,UA,🇺🇦,20,medium,No,UARNET-LL,701,Not Checked,,
+95.182.78.31:5678,SOCKS4,Ukraine,UA,🇺🇦,20,medium,No,PE UAinet,1888,Not Checked,,
+95.182.78.4:5678,SOCKS4,Ukraine,UA,🇺🇦,20,medium,No,PE UAinet,2929,Not Checked,,
