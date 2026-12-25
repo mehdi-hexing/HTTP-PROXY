@@ -1,8 +1,4 @@
 Proxy,Protocol,Country,Country Code,Flag,Fraud Score,Risk,VPN,ISP,Latency (ms),Iran Reachable,Iran Latency (ms),Iran Nodes OK
-109.172.80.158:443,HTTP,Netherlands,NL,🇳🇱,0,low,No,"RACKTECH CO., LTD.",4574,Not Checked,,
-109.120.141.72:443,HTTP,Netherlands,NL,🇳🇱,0,low,No,Iron Hosting Centre LTD,4571,Not Checked,,
-141.144.206.124:1080,HTTP,Netherlands,NL,🇳🇱,2,low,No,Oracle Corporation,10999,Not Checked,,
-85.137.59.125:18081,HTTP,Netherlands,NL,🇳🇱,8,low,No,SOLLUTIUM EU Sp z.o.o.,955,Not Checked,,
-134.209.92.170:2244,HTTP,Netherlands,NL,🇳🇱,45,medium,No,"DigitalOcean, LLC",760,Not Checked,,
-134.209.92.170:2244,HTTP,Netherlands,NL,🇳🇱,45,medium,No,"DigitalOcean, LLC",754,Not Checked,,
-191.44.71.249:8080,HTTP,Netherlands,NL,🇳🇱,50,medium,No,High Speed For Internet Services L.L.C,9930,Not Checked,,
+109.172.80.158:443,HTTP,Netherlands,NL,🇳🇱,0,low,No,"RACKTECH CO., LTD.",1461,Yes,95.4,7/7
+185.185.40.118:3128,HTTP,Netherlands,NL,🇳🇱,0,low,No,HOSTUS-AMS01,8601,Not Checked,,
+134.209.92.170:2244,HTTP,Netherlands,NL,🇳🇱,45,medium,No,"DigitalOcean, LLC",963,Not Checked,,
