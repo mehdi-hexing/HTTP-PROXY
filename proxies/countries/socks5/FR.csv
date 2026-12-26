@@ -1,2 +1,6 @@
 Proxy,Protocol,Country,Country Code,Flag,Fraud Score,Risk,VPN,ISP,Latency (ms),Iran Reachable,Iran Latency (ms),Iran Nodes OK
-130.93.44.160:1080,SOCKS5,France,FR,🇫🇷,0,low,No,Alphalink SASU,2884,Not Checked,,
+130.93.44.160:1080,SOCKS5,France,FR,🇫🇷,0,low,No,Alphalink SASU,2822,Yes,111.2,7/7
+170.233.72.43:1080,SOCKS5,France,FR,🇫🇷,0,low,No,Dauphin Telecom,2675,Yes,225.8,7/7
+166.108.136.193:1080,SOCKS5,France,FR,🇫🇷,0,low,No,Netwo SAS,1776,Yes,121.0,7/7
+88.218.76.36:1080,SOCKS5,France,FR,🇫🇷,17,low,No,velia.net Internetdienste GmbH,1694,Not Checked,,
+163.172.80.153:1080,SOCKS5,France,FR,🇫🇷,29,medium,No,Scaleway SAS,6557,Not Checked,,
