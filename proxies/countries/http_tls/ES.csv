@@ -1,12 +1,11 @@
 Proxy,Protocol,Country,Country Code,Flag,Fraud Score,Risk,VPN,ISP,Latency (ms),Iran Reachable,Iran Latency (ms),Iran Nodes OK
-213.96.140.33:443,HTTP_TLS,Spain,ES,🇪🇸,0,low,No,Telefonica De Espana SAU,1222,Not Checked,,
-213.96.140.33:443,HTTP_TLS,Spain,ES,🇪🇸,0,low,No,Telefonica De Espana SAU,1105,Not Checked,,
-88.12.29.14:443,HTTP_TLS,Spain,ES,🇪🇸,1,low,No,Telefonica de Espana SAU,954,Not Checked,,
-88.12.29.14:443,HTTP_TLS,Spain,ES,🇪🇸,1,low,No,Telefonica de Espana SAU,3568,Not Checked,,
-130.195.250.18:9443,HTTP_TLS,Spain,ES,🇪🇸,5,low,Yes,M247 Europe SRL,1265,Not Checked,,
-130.195.250.18:443,HTTP_TLS,Spain,ES,🇪🇸,5,low,Yes,M247 Europe SRL,1314,Not Checked,,
-130.195.250.18:443,HTTP_TLS,Spain,ES,🇪🇸,5,low,Yes,M247 Europe SRL,898,Not Checked,,
-130.195.250.18:9443,HTTP_TLS,Spain,ES,🇪🇸,5,low,Yes,M247 Europe SRL,887,Not Checked,,
-79.127.139.33:9443,HTTP_TLS,Spain,ES,🇪🇸,46,medium,Yes,Datacamp Limited,973,Not Checked,,
-79.127.139.33:9443,HTTP_TLS,Spain,ES,🇪🇸,46,medium,Yes,Datacamp Limited,1075,Not Checked,,
-94.23.84.132:443,HTTP_TLS,Spain,ES,🇪🇸,70,high,No,OVH SAS,909,Not Checked,,
+217.12.21.132:443,HTTP_TLS,Spain,ES,🇪🇸,0,low,No,Secondary Node,1268,No,,0/7
+217.12.21.132:443,HTTP_TLS,Spain,ES,🇪🇸,0,low,No,Secondary Node,1229,No,,0/7
+88.12.29.14:443,HTTP_TLS,Spain,ES,🇪🇸,1,low,No,Telefonica de Espana SAU,10796,Not Checked,,
+130.195.250.18:9443,HTTP_TLS,Spain,ES,🇪🇸,5,low,Yes,M247 Europe SRL,1226,Not Checked,,
+130.195.250.18:443,HTTP_TLS,Spain,ES,🇪🇸,5,low,Yes,M247 Europe SRL,1226,Not Checked,,
+130.195.250.18:443,HTTP_TLS,Spain,ES,🇪🇸,5,low,Yes,M247 Europe SRL,1226,Not Checked,,
+130.195.250.18:9443,HTTP_TLS,Spain,ES,🇪🇸,5,low,Yes,M247 Europe SRL,1234,Not Checked,,
+79.127.139.33:9443,HTTP_TLS,Spain,ES,🇪🇸,46,medium,Yes,Datacamp Limited,1204,Not Checked,,
+94.23.84.132:443,HTTP_TLS,Spain,ES,🇪🇸,70,high,No,OVH SAS,1190,Not Checked,,
+94.23.84.132:443,HTTP_TLS,Spain,ES,🇪🇸,70,high,No,OVH SAS,1259,Not Checked,,
