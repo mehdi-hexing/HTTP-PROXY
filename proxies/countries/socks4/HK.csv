@@ -1,12 +1,4 @@
 Proxy,Protocol,Country,Country Code,Flag,Fraud Score,Risk,VPN,ISP,Latency (ms),Iran Reachable,Iran Latency (ms),Iran Nodes OK
-24.233.0.231:6001,SOCKS4,Hong Kong,HK,🇭🇰,0,low,No,Century Communications - CableHigh Speed Data Division,1633,Not Checked,,
-113.255.106.159:1080,SOCKS4,Hong Kong,HK,🇭🇰,0,low,No,HGC Global Communications Limited,6535,Not Checked,,
-47.238.60.156:8081,SOCKS4,Hong Kong,HK,🇭🇰,0,low,Yes,Alibaba Cloud LLC,6724,Not Checked,,
-47.238.60.156:2526,SOCKS4,Hong Kong,HK,🇭🇰,0,low,Yes,Alibaba Cloud LLC,6916,Not Checked,,
-47.238.60.156:5060,SOCKS4,Hong Kong,HK,🇭🇰,0,low,Yes,Alibaba Cloud LLC,6787,Not Checked,,
-47.238.60.156:3129,SOCKS4,Hong Kong,HK,🇭🇰,0,low,Yes,Alibaba Cloud LLC,6923,Not Checked,,
-47.238.60.156:100,SOCKS4,Hong Kong,HK,🇭🇰,0,low,Yes,Alibaba Cloud LLC,5739,Not Checked,,
-156.238.237.121:1080,SOCKS4,Hong Kong,HK,🇭🇰,0,low,No,cognetcloud INC,6176,Not Checked,,
-154.222.24.111:1080,SOCKS4,Hong Kong,HK,🇭🇰,0,low,No,Ipbuysell LLC,5352,Not Checked,,
-154.222.24.111:1080,SOCKS4,Hong Kong,HK,🇭🇰,0,low,No,Ipbuysell LLC,3462,Not Checked,,
-205.177.85.130:39593,SOCKS4,Hong Kong,HK,🇭🇰,0,low,No,"CDS Global Cloud Co., Ltd",3694,Not Checked,,
+113.255.106.159:1080,SOCKS4,Hong Kong,HK,🇭🇰,0,low,No,HGC Global Communications Limited,1158,Yes,293.9,7/7
+205.177.85.130:39593,SOCKS4,Hong Kong,HK,🇭🇰,0,low,No,"CDS Global Cloud Co., Ltd",2806,Not Checked,,
+43.198.26.236:1080,SOCKS4,Hong Kong,HK,🇭🇰,2,low,No,"Amazon.com, Inc.",851,Not Checked,,
