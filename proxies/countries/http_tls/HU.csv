@@ -1,11 +1,16 @@
 Proxy,Protocol,Country,Country Code,Flag,Fraud Score,Risk,VPN,ISP,Latency (ms),Iran Reachable,Iran Latency (ms),Iran Nodes OK
-146.70.203.18:443,HTTP_TLS,Hungary,HU,🇭🇺,0,low,Yes,M247 Europe Infra,995,Yes,109.1,7/7
-146.70.203.18:9443,HTTP_TLS,Hungary,HU,🇭🇺,0,low,Yes,M247 Europe Infra,985,Yes,109.0,7/7
-193.226.205.54:443,HTTP_TLS,Hungary,HU,🇭🇺,0,low,No,INVITEL Zrt.,1035,No,,0/7
-46.29.140.237:443,HTTP_TLS,Hungary,HU,🇭🇺,0,low,No,Rackforest Zrt.,1029,No,,0/7
-146.70.203.18:9443,HTTP_TLS,Hungary,HU,🇭🇺,0,low,Yes,M247 Europe Infra,1197,Not Checked,,
-146.70.203.18:443,HTTP_TLS,Hungary,HU,🇭🇺,0,low,Yes,M247 Europe Infra,1223,Not Checked,,
-46.29.140.237:443,HTTP_TLS,Hungary,HU,🇭🇺,0,low,No,Rackforest Zrt.,1155,Not Checked,,
-193.226.205.54:443,HTTP_TLS,Hungary,HU,🇭🇺,0,low,No,INVITEL Zrt.,2705,Not Checked,,
-193.201.185.68:443,HTTP_TLS,Hungary,HU,🇭🇺,0,low,No,Rackforest Zrt.,12915,Not Checked,,
-79.127.182.225:9443,HTTP_TLS,Hungary,HU,🇭🇺,46,medium,Yes,Datacamp Limited,1091,Not Checked,,
+146.70.203.18:9443,HTTP_TLS,Hungary,HU,🇭🇺,0,low,Yes,M247 Europe Infra,976,Yes,114.6,7/7
+146.70.203.18:443,HTTP_TLS,Hungary,HU,🇭🇺,0,low,Yes,M247 Europe Infra,990,Yes,114.6,7/7
+193.201.185.68:443,HTTP_TLS,Hungary,HU,🇭🇺,0,low,No,Rackforest Zrt.,1006,No,,0/7
+193.201.185.155:443,HTTP_TLS,Hungary,HU,🇭🇺,0,low,Yes,Rackforest Zrt.,1014,No,,0/7
+193.201.185.63:443,HTTP_TLS,Hungary,HU,🇭🇺,0,low,No,Rackforest Zrt.,1004,No,,0/7
+46.29.140.237:443,HTTP_TLS,Hungary,HU,🇭🇺,0,low,No,Rackforest Zrt.,989,No,,0/7
+193.201.185.68:443,HTTP_TLS,Hungary,HU,🇭🇺,0,low,No,Rackforest Zrt.,987,No,,0/7
+193.201.185.63:443,HTTP_TLS,Hungary,HU,🇭🇺,0,low,No,Rackforest Zrt.,1003,No,,0/7
+146.70.203.18:443,HTTP_TLS,Hungary,HU,🇭🇺,0,low,Yes,M247 Europe Infra,1234,Not Checked,,
+146.70.203.18:9443,HTTP_TLS,Hungary,HU,🇭🇺,0,low,Yes,M247 Europe Infra,1239,Not Checked,,
+193.226.205.54:443,HTTP_TLS,Hungary,HU,🇭🇺,0,low,No,INVITEL Zrt.,1728,Not Checked,,
+193.226.205.54:443,HTTP_TLS,Hungary,HU,🇭🇺,0,low,No,INVITEL Zrt.,4380,Not Checked,,
+193.201.185.155:443,HTTP_TLS,Hungary,HU,🇭🇺,0,low,Yes,Rackforest Zrt.,1090,Not Checked,,
+46.29.140.237:443,HTTP_TLS,Hungary,HU,🇭🇺,0,low,No,Rackforest Zrt.,1095,Not Checked,,
+79.127.182.225:9443,HTTP_TLS,Hungary,HU,🇭🇺,46,medium,Yes,Datacamp Limited,1080,Not Checked,,
