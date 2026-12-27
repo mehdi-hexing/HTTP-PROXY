@@ -1,17 +1,19 @@
 Proxy,Protocol,Country,Country Code,Flag,Fraud Score,Risk,VPN,ISP,Latency (ms),Iran Reachable,Iran Latency (ms),Iran Nodes OK
-46.246.39.246:443,HTTP_TLS,Sweden,SE,🇸🇪,0,low,Yes,GleSYS AB,1248,Yes,88.7,7/7
-74.241.130.174:443,HTTP_TLS,Sweden,SE,🇸🇪,0,low,No,BellSouth.net Inc.,1430,Not Checked,,
-74.241.130.174:443,HTTP_TLS,Sweden,SE,🇸🇪,0,low,No,BellSouth.net Inc.,1440,Not Checked,,
-46.246.39.246:443,HTTP_TLS,Sweden,SE,🇸🇪,0,low,Yes,GleSYS AB,3350,Not Checked,,
-77.221.136.60:8443,HTTP_TLS,Sweden,SE,🇸🇪,8,low,No,Aeza Group LLC,1489,Not Checked,,
-77.221.136.60:8443,HTTP_TLS,Sweden,SE,🇸🇪,8,low,No,Aeza Group LLC,1505,Not Checked,,
-68.67.118.162:9443,HTTP_TLS,Sweden,SE,🇸🇪,31,medium,Yes,"Ryamer, LLC",1867,Not Checked,,
-68.67.118.162:443,HTTP_TLS,Sweden,SE,🇸🇪,31,medium,Yes,"Ryamer, LLC",1482,Not Checked,,
-149.50.216.76:9443,HTTP_TLS,Sweden,SE,🇸🇪,46,medium,Yes,Datacamp Limited,1287,Not Checked,,
-149.50.216.76:9443,HTTP_TLS,Sweden,SE,🇸🇪,46,medium,Yes,Datacamp Limited,1265,Not Checked,,
-149.50.216.65:443,HTTP_TLS,Sweden,SE,🇸🇪,46,medium,Yes,Datacamp Limited,1260,Not Checked,,
-149.50.216.65:9443,HTTP_TLS,Sweden,SE,🇸🇪,46,medium,Yes,Datacamp Limited,1259,Not Checked,,
-149.50.216.65:9443,HTTP_TLS,Sweden,SE,🇸🇪,46,medium,Yes,Datacamp Limited,1246,Not Checked,,
-149.50.216.65:443,HTTP_TLS,Sweden,SE,🇸🇪,46,medium,Yes,Datacamp Limited,1260,Not Checked,,
-146.70.242.146:9443,HTTP_TLS,Sweden,SE,🇸🇪,55,medium,Yes,M247 Europe SRL,1414,Not Checked,,
-146.70.242.130:9443,HTTP_TLS,Sweden,SE,🇸🇪,55,medium,Yes,M247 Europe SRL,1470,Not Checked,,
+46.246.39.246:443,HTTP_TLS,Sweden,SE,🇸🇪,0,low,Yes,GleSYS AB,978,Yes,90.0,7/7
+46.246.39.246:443,HTTP_TLS,Sweden,SE,🇸🇪,0,low,Yes,GleSYS AB,965,Yes,90.0,7/7
+74.241.130.174:443,HTTP_TLS,Sweden,SE,🇸🇪,0,low,No,BellSouth.net Inc.,959,No,,0/7
+74.241.130.174:443,HTTP_TLS,Sweden,SE,🇸🇪,0,low,No,BellSouth.net Inc.,994,No,,0/7
+45.142.141.5:8443,HTTP_TLS,Sweden,SE,🇸🇪,0,low,No,Materialism s.r.l.,1575,Not Checked,,
+77.221.136.60:8443,HTTP_TLS,Sweden,SE,🇸🇪,8,low,No,Aeza Group LLC,1154,Not Checked,,
+77.221.136.60:8443,HTTP_TLS,Sweden,SE,🇸🇪,8,low,No,Aeza Group LLC,1175,Not Checked,,
+68.67.118.162:9443,HTTP_TLS,Sweden,SE,🇸🇪,31,medium,Yes,"Ryamer, LLC",1942,Not Checked,,
+68.67.118.162:443,HTTP_TLS,Sweden,SE,🇸🇪,31,medium,Yes,"Ryamer, LLC",1200,Not Checked,,
+68.67.118.162:443,HTTP_TLS,Sweden,SE,🇸🇪,31,medium,Yes,"Ryamer, LLC",1201,Not Checked,,
+149.50.216.76:9443,HTTP_TLS,Sweden,SE,🇸🇪,46,medium,Yes,Datacamp Limited,1041,Not Checked,,
+149.50.216.76:9443,HTTP_TLS,Sweden,SE,🇸🇪,46,medium,Yes,Datacamp Limited,990,Not Checked,,
+149.50.216.65:9443,HTTP_TLS,Sweden,SE,🇸🇪,46,medium,Yes,Datacamp Limited,1113,Not Checked,,
+149.50.216.65:443,HTTP_TLS,Sweden,SE,🇸🇪,46,medium,Yes,Datacamp Limited,1129,Not Checked,,
+149.50.216.65:443,HTTP_TLS,Sweden,SE,🇸🇪,46,medium,Yes,Datacamp Limited,1125,Not Checked,,
+149.50.216.65:9443,HTTP_TLS,Sweden,SE,🇸🇪,46,medium,Yes,Datacamp Limited,1137,Not Checked,,
+146.70.242.146:9443,HTTP_TLS,Sweden,SE,🇸🇪,55,medium,Yes,M247 Europe SRL,1170,Not Checked,,
+146.70.242.130:9443,HTTP_TLS,Sweden,SE,🇸🇪,55,medium,Yes,M247 Europe SRL,1157,Not Checked,,

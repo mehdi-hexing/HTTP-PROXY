@@ -1,9 +1,9 @@
 Proxy,Protocol,Country,Country Code,Flag,Fraud Score,Risk,VPN,ISP,Latency (ms),Iran Reachable,Iran Latency (ms),Iran Nodes OK
-95.153.31.66:9443,HTTP_TLS,Estonia,EE,🇪🇪,0,low,No,TELE2/SWIPNET,1392,Not Checked,,
-95.153.31.66:9443,HTTP_TLS,Estonia,EE,🇪🇪,0,low,No,TELE2/SWIPNET,1395,Not Checked,,
-95.153.31.66:443,HTTP_TLS,Estonia,EE,🇪🇪,0,low,No,TELE2/SWIPNET,1429,Not Checked,,
-95.153.31.66:443,HTTP_TLS,Estonia,EE,🇪🇪,0,low,No,TELE2/SWIPNET,1590,Not Checked,,
-95.153.32.2:9443,HTTP_TLS,Estonia,EE,🇪🇪,67,high,Yes,Tele2 Sverige AB,1268,Not Checked,,
-95.153.32.2:443,HTTP_TLS,Estonia,EE,🇪🇪,67,high,Yes,Tele2 Sverige AB,1483,Not Checked,,
-95.153.32.2:9443,HTTP_TLS,Estonia,EE,🇪🇪,67,high,Yes,Tele2 Sverige AB,1243,Not Checked,,
-95.153.32.2:443,HTTP_TLS,Estonia,EE,🇪🇪,67,high,Yes,Tele2 Sverige AB,1492,Not Checked,,
+95.153.31.66:443,HTTP_TLS,Estonia,EE,🇪🇪,0,low,No,TELE2/SWIPNET,1037,Yes,124.5,7/7
+95.153.31.66:443,HTTP_TLS,Estonia,EE,🇪🇪,0,low,No,TELE2/SWIPNET,1054,Yes,124.5,7/7
+95.153.31.66:9443,HTTP_TLS,Estonia,EE,🇪🇪,0,low,No,TELE2/SWIPNET,1065,Yes,124.5,7/7
+95.153.31.66:9443,HTTP_TLS,Estonia,EE,🇪🇪,0,low,No,TELE2/SWIPNET,1092,Not Checked,,
+95.153.32.2:9443,HTTP_TLS,Estonia,EE,🇪🇪,67,high,Yes,Tele2 Sverige AB,1052,Not Checked,,
+95.153.32.2:443,HTTP_TLS,Estonia,EE,🇪🇪,67,high,Yes,Tele2 Sverige AB,1060,Not Checked,,
+95.153.32.2:9443,HTTP_TLS,Estonia,EE,🇪🇪,67,high,Yes,Tele2 Sverige AB,1017,Not Checked,,
+95.153.32.2:443,HTTP_TLS,Estonia,EE,🇪🇪,67,high,Yes,Tele2 Sverige AB,1058,Not Checked,,
