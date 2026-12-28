@@ -1,10 +1,6 @@
 Proxy,Protocol,Country,Country Code,Flag,Fraud Score,Risk,VPN,ISP,Latency (ms),Iran Reachable,Iran Latency (ms),Iran Nodes OK
-200.39.139.65:999,HTTP,Chile,CL,🇨🇱,0,low,No,Iconex SPA,5416,Not Checked,,
-45.166.73.129:999,HTTP,Chile,CL,🇨🇱,0,low,No,Makronet Consulting Tecnologia E Informatica Limitada,4727,Not Checked,,
-167.249.29.105:999,HTTP,Chile,CL,🇨🇱,0,low,No,Grupo Metrowan Telecom SPA,9630,Not Checked,,
-152.230.229.69:999,HTTP,Chile,CL,🇨🇱,0,low,No,Gtd Internet S.A.,7438,Not Checked,,
-45.186.151.186:999,HTTP,Chile,CL,🇨🇱,0,low,No,Wi-plus SPA,10321,Not Checked,,
-45.175.137.196:999,HTTP,Chile,CL,🇨🇱,0,low,No,INGENIERÍA EN INFORMÁTICA MADENET SPA,7460,Not Checked,,
-45.162.132.1:999,HTTP,Chile,CL,🇨🇱,0,low,No,Lara Ingenieria EN Tecnologia Y Telecomunicaciones Limitada,11200,Not Checked,,
-186.148.47.254:999,HTTP,Chile,CL,🇨🇱,1,low,No,TELEFÓNICA CHILE S.A.,11529,Not Checked,,
-38.7.195.41:999,HTTP,Chile,CL,🇨🇱,60,high,No,Grupo ZGH SpA,11360,Not Checked,,
+190.93.229.49:18080,HTTP,Chile,CL,🇨🇱,0,low,No,Makronet Consulting Tecnologia E Informatica Limitada,2275,Yes,291.8,7/7
+200.111.104.59:3128,HTTP,Chile,CL,🇨🇱,1,low,No,Entel Chile S.A.,9507,Not Checked,,
+190.121.4.157:999,HTTP,Chile,CL,🇨🇱,2,low,No,Telefonica del Sur S.A.,7052,Not Checked,,
+165.1.125.46:3128,HTTP,Chile,CL,🇨🇱,2,low,No,Oracle Corporation,12905,Not Checked,,
+179.57.172.172:999,HTTP,Chile,CL,🇨🇱,2,low,No,Telefonica del Sur S.A.,8805,Not Checked,,
