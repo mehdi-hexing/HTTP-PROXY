@@ -1,3 +1,5 @@
 Proxy,Protocol,Country,Country Code,Flag,Fraud Score,Risk,VPN,ISP,Latency (ms),Iran Reachable,Iran Latency (ms),Iran Nodes OK
-109.172.80.158:443,HTTP,Netherlands,NL,🇳🇱,0,low,No,"RACKTECH CO., LTD.",1955,Yes,89.4,7/7
-141.144.206.124:1080,HTTP,Netherlands,NL,🇳🇱,2,low,No,Oracle Corporation,8279,Not Checked,,
+109.172.80.158:443,HTTP,Netherlands,NL,🇳🇱,0,low,No,"RACKTECH CO., LTD.",1905,No,,0/7
+77.163.47.213:3128,HTTP,Netherlands,NL,🇳🇱,2,low,No,KPN B.V.,7273,Not Checked,,
+62.105.221.81:8080,HTTP,Netherlands,NL,🇳🇱,20,medium,Yes,Matteo Martelloni trading as DELUXHOST,13485,Not Checked,,
+212.87.220.155:3128,HTTP,Netherlands,NL,🇳🇱,25,medium,No,Ilia Baikov,654,Not Checked,,
