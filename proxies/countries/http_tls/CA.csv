@@ -1,55 +1,40 @@
 Proxy,Protocol,Country,Country Code,Flag,Fraud Score,Risk,VPN,ISP,Latency (ms),Iran Reachable,Iran Latency (ms),Iran Nodes OK
-181.215.52.11:443,HTTP_TLS,Canada,CA,🇨🇦,0,low,No,Windscribe,252,Yes,182.0,8/8
-206.223.183.21:443,HTTP_TLS,Canada,CA,🇨🇦,0,low,Yes,Beanfield Technologies Inc,270,Yes,177.0,8/8
-181.215.52.11:443,HTTP_TLS,Canada,CA,🇨🇦,0,low,No,Windscribe,202,Yes,182.0,8/8
-181.215.52.101:9443,HTTP_TLS,Canada,CA,🇨🇦,0,low,No,Windscribe,225,Yes,176.6,8/8
-181.215.52.101:9443,HTTP_TLS,Canada,CA,🇨🇦,0,low,No,Windscribe,211,Yes,176.9,8/8
-206.223.183.13:443,HTTP_TLS,Canada,CA,🇨🇦,0,low,Yes,Beanfield Technologies Inc,227,Yes,176.2,8/8
-167.88.50.34:9443,HTTP_TLS,Canada,CA,🇨🇦,0,low,Yes,Free Cloud Hosting Inc,709,Yes,219.2,8/8
-206.223.183.13:9443,HTTP_TLS,Canada,CA,🇨🇦,0,low,Yes,Beanfield Technologies Inc,209,Yes,176.2,8/8
-208.66.248.70:443,HTTP_TLS,Canada,CA,🇨🇦,0,low,No,Morewave Communication Inc.,876,Yes,221.8,7/8
-208.66.248.70:443,HTTP_TLS,Canada,CA,🇨🇦,0,low,No,Morewave Communication Inc.,832,Yes,221.8,7/8
-181.215.52.16:9443,HTTP_TLS,Canada,CA,🇨🇦,0,low,No,Windscribe,283,Yes,173.0,7/8
-167.88.50.2:9443,HTTP_TLS,Canada,CA,🇨🇦,0,low,Yes,Free Cloud Hosting Inc,797,Yes,215.9,7/8
-181.215.52.20:9443,HTTP_TLS,Canada,CA,🇨🇦,0,low,No,Windscribe,252,Yes,172.3,7/8
-23.154.80.34:9443,HTTP_TLS,Canada,CA,🇨🇦,0,low,Yes,Free Range Cloud Hosting Inc.,510,Yes,186.5,7/8
-167.88.50.34:9443,HTTP_TLS,Canada,CA,🇨🇦,0,low,Yes,Free Cloud Hosting Inc,742,Yes,219.8,7/8
-181.215.52.20:9443,HTTP_TLS,Canada,CA,🇨🇦,0,low,No,Windscribe,192,Yes,172.3,7/8
-23.154.80.34:9443,HTTP_TLS,Canada,CA,🇨🇦,0,low,Yes,Free Range Cloud Hosting Inc.,523,Yes,186.4,7/8
-206.223.183.13:9443,HTTP_TLS,Canada,CA,🇨🇦,0,low,Yes,Beanfield Technologies Inc,173,Yes,173.3,7/8
-109.204.35.65:9443,HTTP_TLS,Canada,CA,🇨🇦,25,medium,Yes,Datacamp Limited,703,Not Checked,,
-109.204.35.65:9443,HTTP_TLS,Canada,CA,🇨🇦,25,medium,Yes,Datacamp Limited,697,Not Checked,,
-155.138.145.11:443,HTTP_TLS,Canada,CA,🇨🇦,38,medium,No,The Constant Company,171,Not Checked,,
-155.138.145.11:443,HTTP_TLS,Canada,CA,🇨🇦,38,medium,No,The Constant Company,153,Not Checked,,
-198.44.142.43:443,HTTP_TLS,Canada,CA,🇨🇦,40,medium,Yes,"tzulo, inc.",371,Not Checked,,
-198.44.142.43:9443,HTTP_TLS,Canada,CA,🇨🇦,40,medium,Yes,"tzulo, inc.",374,Not Checked,,
-198.44.142.43:9443,HTTP_TLS,Canada,CA,🇨🇦,40,medium,Yes,"tzulo, inc.",379,Not Checked,,
-198.44.142.43:443,HTTP_TLS,Canada,CA,🇨🇦,40,medium,Yes,"tzulo, inc.",381,Not Checked,,
-198.44.142.35:9443,HTTP_TLS,Canada,CA,🇨🇦,40,medium,Yes,"tzulo, inc.",307,Not Checked,,
-198.44.142.35:9443,HTTP_TLS,Canada,CA,🇨🇦,40,medium,Yes,"tzulo, inc.",260,Not Checked,,
-198.44.157.43:9443,HTTP_TLS,Canada,CA,🇨🇦,44,medium,Yes,"tzulo, inc.",210,Not Checked,,
-198.44.157.43:443,HTTP_TLS,Canada,CA,🇨🇦,44,medium,Yes,"tzulo, inc.",254,Not Checked,,
-198.44.157.43:443,HTTP_TLS,Canada,CA,🇨🇦,44,medium,Yes,"tzulo, inc.",198,Not Checked,,
-198.44.157.43:9443,HTTP_TLS,Canada,CA,🇨🇦,44,medium,Yes,"tzulo, inc.",218,Not Checked,,
-149.88.98.81:9443,HTTP_TLS,Canada,CA,🇨🇦,47,medium,Yes,Datacamp Limited,214,Not Checked,,
-84.20.16.97:443,HTTP_TLS,Canada,CA,🇨🇦,47,medium,Yes,Datacamp Limited,211,Not Checked,,
-84.20.16.97:9443,HTTP_TLS,Canada,CA,🇨🇦,47,medium,Yes,Datacamp Limited,166,Not Checked,,
-149.88.98.81:9443,HTTP_TLS,Canada,CA,🇨🇦,47,medium,Yes,Datacamp Limited,227,Not Checked,,
-149.88.98.161:443,HTTP_TLS,Canada,CA,🇨🇦,47,medium,Yes,Datacamp Limited,195,Not Checked,,
-149.88.98.161:443,HTTP_TLS,Canada,CA,🇨🇦,47,medium,Yes,Datacamp Limited,204,Not Checked,,
-149.88.98.161:9443,HTTP_TLS,Canada,CA,🇨🇦,47,medium,Yes,Datacamp Limited,235,Not Checked,,
-149.88.98.161:9443,HTTP_TLS,Canada,CA,🇨🇦,47,medium,Yes,Datacamp Limited,178,Not Checked,,
-159.203.22.247:443,HTTP_TLS,Canada,CA,🇨🇦,48,medium,No,"DigitalOcean, LLC",5339,Not Checked,,
-159.203.22.247:443,HTTP_TLS,Canada,CA,🇨🇦,48,medium,No,"DigitalOcean, LLC",1083,Not Checked,,
-198.100.153.39:443,HTTP_TLS,Canada,CA,🇨🇦,59,medium,No,OVH SAS,195,Not Checked,,
+206.223.183.21:443,HTTP_TLS,Canada,CA,🇨🇦,0,low,Yes,Beanfield Technologies Inc,274,Yes,177.3,8/8
+206.223.183.13:443,HTTP_TLS,Canada,CA,🇨🇦,0,low,Yes,Beanfield Technologies Inc,268,Yes,174.8,8/8
+167.88.50.2:9443,HTTP_TLS,Canada,CA,🇨🇦,0,low,Yes,Free Cloud Hosting Inc,781,Yes,217.4,8/8
+23.154.80.34:9443,HTTP_TLS,Canada,CA,🇨🇦,0,low,Yes,Free Range Cloud Hosting Inc.,618,Yes,186.9,8/8
+23.154.80.34:9443,HTTP_TLS,Canada,CA,🇨🇦,0,low,Yes,Free Range Cloud Hosting Inc.,490,Yes,186.9,8/8
+206.223.183.13:9443,HTTP_TLS,Canada,CA,🇨🇦,0,low,Yes,Beanfield Technologies Inc,256,Yes,174.8,8/8
+206.223.183.13:9443,HTTP_TLS,Canada,CA,🇨🇦,0,low,Yes,Beanfield Technologies Inc,210,Yes,174.8,8/8
+167.88.50.34:9443,HTTP_TLS,Canada,CA,🇨🇦,0,low,Yes,Free Cloud Hosting Inc,793,Yes,217.3,7/8
+167.88.50.34:9443,HTTP_TLS,Canada,CA,🇨🇦,0,low,Yes,Free Cloud Hosting Inc,746,Yes,217.3,7/8
+109.204.35.65:9443,HTTP_TLS,Canada,CA,🇨🇦,25,medium,Yes,Datacamp Limited,733,Not Checked,,
+109.204.35.65:9443,HTTP_TLS,Canada,CA,🇨🇦,25,medium,Yes,Datacamp Limited,738,Not Checked,,
+155.138.145.11:443,HTTP_TLS,Canada,CA,🇨🇦,38,medium,No,The Constant Company,208,Not Checked,,
+155.138.145.11:443,HTTP_TLS,Canada,CA,🇨🇦,38,medium,No,The Constant Company,230,Not Checked,,
+198.44.142.43:9443,HTTP_TLS,Canada,CA,🇨🇦,40,medium,Yes,"tzulo, inc.",403,Not Checked,,
+198.44.142.43:443,HTTP_TLS,Canada,CA,🇨🇦,40,medium,Yes,"tzulo, inc.",410,Not Checked,,
+198.44.142.35:9443,HTTP_TLS,Canada,CA,🇨🇦,40,medium,Yes,"tzulo, inc.",328,Not Checked,,
+198.44.142.35:9443,HTTP_TLS,Canada,CA,🇨🇦,40,medium,Yes,"tzulo, inc.",339,Not Checked,,
+198.44.157.43:9443,HTTP_TLS,Canada,CA,🇨🇦,44,medium,Yes,"tzulo, inc.",302,Not Checked,,
+198.44.157.43:9443,HTTP_TLS,Canada,CA,🇨🇦,44,medium,Yes,"tzulo, inc.",304,Not Checked,,
+198.44.157.43:443,HTTP_TLS,Canada,CA,🇨🇦,44,medium,Yes,"tzulo, inc.",305,Not Checked,,
+198.44.157.43:443,HTTP_TLS,Canada,CA,🇨🇦,44,medium,Yes,"tzulo, inc.",306,Not Checked,,
+84.20.16.97:9443,HTTP_TLS,Canada,CA,🇨🇦,47,medium,Yes,Datacamp Limited,244,Not Checked,,
+84.20.16.97:443,HTTP_TLS,Canada,CA,🇨🇦,47,medium,Yes,Datacamp Limited,249,Not Checked,,
+149.88.98.81:9443,HTTP_TLS,Canada,CA,🇨🇦,47,medium,Yes,Datacamp Limited,297,Not Checked,,
+149.88.98.81:9443,HTTP_TLS,Canada,CA,🇨🇦,47,medium,Yes,Datacamp Limited,303,Not Checked,,
+149.88.98.161:443,HTTP_TLS,Canada,CA,🇨🇦,47,medium,Yes,Datacamp Limited,281,Not Checked,,
+149.88.98.161:9443,HTTP_TLS,Canada,CA,🇨🇦,47,medium,Yes,Datacamp Limited,233,Not Checked,,
+149.88.98.161:443,HTTP_TLS,Canada,CA,🇨🇦,47,medium,Yes,Datacamp Limited,264,Not Checked,,
+149.88.98.161:9443,HTTP_TLS,Canada,CA,🇨🇦,47,medium,Yes,Datacamp Limited,236,Not Checked,,
+159.203.22.247:443,HTTP_TLS,Canada,CA,🇨🇦,48,medium,No,"DigitalOcean, LLC",317,Not Checked,,
+159.203.22.247:443,HTTP_TLS,Canada,CA,🇨🇦,48,medium,No,"DigitalOcean, LLC",307,Not Checked,,
+15.235.104.62:443,HTTP_TLS,Canada,CA,🇨🇦,59,medium,No,OVH SAS,225,Not Checked,,
+15.235.104.61:443,HTTP_TLS,Canada,CA,🇨🇦,59,medium,No,OVH SAS,235,Not Checked,,
 15.235.104.62:443,HTTP_TLS,Canada,CA,🇨🇦,59,medium,No,OVH SAS,227,Not Checked,,
-66.70.170.84:443,HTTP_TLS,Canada,CA,🇨🇦,59,medium,No,OVH SAS,200,Not Checked,,
-15.235.104.61:443,HTTP_TLS,Canada,CA,🇨🇦,59,medium,No,OVH SAS,1907,Not Checked,,
-15.235.104.62:443,HTTP_TLS,Canada,CA,🇨🇦,59,medium,No,OVH SAS,199,Not Checked,,
-15.235.104.61:443,HTTP_TLS,Canada,CA,🇨🇦,59,medium,No,OVH SAS,203,Not Checked,,
-198.100.153.39:443,HTTP_TLS,Canada,CA,🇨🇦,59,medium,No,OVH SAS,195,Not Checked,,
-66.70.170.84:443,HTTP_TLS,Canada,CA,🇨🇦,59,medium,No,OVH SAS,213,Not Checked,,
-95.173.219.14:443,HTTP_TLS,Canada,CA,🇨🇦,59,medium,Yes,Datacamp Limited,777,Not Checked,,
-198.44.142.27:9443,HTTP_TLS,Canada,CA,🇨🇦,60,high,Yes,"tzulo, inc.",305,Not Checked,,
-198.44.142.27:9443,HTTP_TLS,Canada,CA,🇨🇦,60,high,Yes,"tzulo, inc.",266,Not Checked,,
-198.44.142.51:443,HTTP_TLS,Canada,CA,🇨🇦,71,high,Yes,"tzulo, inc.",406,Not Checked,,
+15.235.104.61:443,HTTP_TLS,Canada,CA,🇨🇦,59,medium,No,OVH SAS,245,Not Checked,,
+95.173.219.14:443,HTTP_TLS,Canada,CA,🇨🇦,59,medium,Yes,Datacamp Limited,652,Not Checked,,
+198.44.142.27:9443,HTTP_TLS,Canada,CA,🇨🇦,60,high,Yes,"tzulo, inc.",370,Not Checked,,
+198.44.142.27:9443,HTTP_TLS,Canada,CA,🇨🇦,60,high,Yes,"tzulo, inc.",312,Not Checked,,
+198.44.142.51:443,HTTP_TLS,Canada,CA,🇨🇦,71,high,Yes,"tzulo, inc.",361,Not Checked,,
