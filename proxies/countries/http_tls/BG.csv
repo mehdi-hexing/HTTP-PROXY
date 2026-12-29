@@ -1,11 +1,13 @@
 Proxy,Protocol,Country,Country Code,Flag,Fraud Score,Risk,VPN,ISP,Latency (ms),Iran Reachable,Iran Latency (ms),Iran Nodes OK
-77.85.175.148:443,HTTP_TLS,Bulgaria,BG,🇧🇬,5,low,No,Vivacom Bulgaria EAD,1105,Not Checked,,
-77.85.175.148:443,HTTP_TLS,Bulgaria,BG,🇧🇬,5,low,No,Vivacom Bulgaria EAD,1095,Not Checked,,
-185.216.32.226:9443,HTTP_TLS,Bulgaria,BG,🇧🇬,30,medium,Yes,M247 Europe SRL,1344,Not Checked,,
-185.216.32.226:9443,HTTP_TLS,Bulgaria,BG,🇧🇬,30,medium,Yes,M247 Europe SRL,1208,Not Checked,,
-169.150.237.1:9443,HTTP_TLS,Bulgaria,BG,🇧🇬,47,medium,Yes,Datacamp Limited,1028,Not Checked,,
-169.150.237.1:443,HTTP_TLS,Bulgaria,BG,🇧🇬,47,medium,Yes,Datacamp Limited,1042,Not Checked,,
-169.150.237.1:443,HTTP_TLS,Bulgaria,BG,🇧🇬,47,medium,Yes,Datacamp Limited,1034,Not Checked,,
-109.204.88.17:9443,HTTP_TLS,Bulgaria,BG,🇧🇬,66,high,Yes,Datacamp Limited,1058,Not Checked,,
-185.94.192.210:9443,HTTP_TLS,Bulgaria,BG,🇧🇬,72,high,Yes,M247 Europe SRL,1451,Not Checked,,
-185.94.192.210:443,HTTP_TLS,Bulgaria,BG,🇧🇬,72,high,Yes,M247 Europe SRL,1202,Not Checked,,
+80.72.66.116:443,HTTP_TLS,Bulgaria,BG,🇧🇬,0,low,No,Cores Networks EOOD,1125,Yes,79.9,8/8
+80.72.66.116:443,HTTP_TLS,Bulgaria,BG,🇧🇬,0,low,No,Cores Networks EOOD,1221,Yes,79.9,8/8
+77.85.175.148:443,HTTP_TLS,Bulgaria,BG,🇧🇬,5,low,No,Vivacom Bulgaria EAD,1077,Not Checked,,
+77.85.175.148:443,HTTP_TLS,Bulgaria,BG,🇧🇬,5,low,No,Vivacom Bulgaria EAD,1086,Not Checked,,
+185.216.32.226:9443,HTTP_TLS,Bulgaria,BG,🇧🇬,30,medium,Yes,M247 Europe SRL,1396,Not Checked,,
+185.216.32.226:9443,HTTP_TLS,Bulgaria,BG,🇧🇬,30,medium,Yes,M247 Europe SRL,1224,Not Checked,,
+169.150.237.1:443,HTTP_TLS,Bulgaria,BG,🇧🇬,47,medium,Yes,Datacamp Limited,1027,Not Checked,,
+169.150.237.1:9443,HTTP_TLS,Bulgaria,BG,🇧🇬,47,medium,Yes,Datacamp Limited,1050,Not Checked,,
+169.150.237.1:443,HTTP_TLS,Bulgaria,BG,🇧🇬,47,medium,Yes,Datacamp Limited,1113,Not Checked,,
+109.204.88.17:9443,HTTP_TLS,Bulgaria,BG,🇧🇬,66,high,Yes,Datacamp Limited,1064,Not Checked,,
+185.94.192.210:9443,HTTP_TLS,Bulgaria,BG,🇧🇬,72,high,Yes,M247 Europe SRL,1467,Not Checked,,
+185.94.192.210:443,HTTP_TLS,Bulgaria,BG,🇧🇬,72,high,Yes,M247 Europe SRL,1235,Not Checked,,
