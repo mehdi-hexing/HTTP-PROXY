@@ -1,7 +1,9 @@
 Proxy,Protocol,Country,Country Code,Flag,Fraud Score,Risk,VPN,ISP,Latency (ms),Iran Reachable,Iran Latency (ms),Iran Nodes OK
-66.70.143.16:443,HTTP_TLS,Brazil,BR,🇧🇷,0,low,No,OVH SAS,231,Yes,179.0,8/8
-66.70.143.16:443,HTTP_TLS,Brazil,BR,🇧🇷,0,low,No,OVH SAS,232,Yes,179.2,8/8
-168.205.255.238:443,HTTP_TLS,Brazil,BR,🇧🇷,0,low,No,Gente Telecom do Brasil Eireli ME,1705,Not Checked,,
-18.231.214.206:18108,HTTP_TLS,Brazil,BR,🇧🇷,1,low,No,Amazon Technologies Inc.,10074,Not Checked,,
-149.102.251.193:9443,HTTP_TLS,Brazil,BR,🇧🇷,47,medium,Yes,Datacamp Limited,1151,Not Checked,,
-149.102.251.193:9443,HTTP_TLS,Brazil,BR,🇧🇷,47,medium,Yes,Datacamp Limited,1160,Not Checked,,
+66.70.143.16:443,HTTP_TLS,Brazil,BR,🇧🇷,0,low,No,OVH SAS,404,Yes,176.7,7/8
+66.70.143.16:443,HTTP_TLS,Brazil,BR,🇧🇷,0,low,No,OVH SAS,376,Yes,177.3,7/8
+168.205.255.238:443,HTTP_TLS,Brazil,BR,🇧🇷,0,low,No,Gente Telecom do Brasil Eireli ME,1991,Not Checked,,
+168.205.255.238:443,HTTP_TLS,Brazil,BR,🇧🇷,0,low,No,Gente Telecom do Brasil Eireli ME,1842,Not Checked,,
+129.151.38.112:443,HTTP_TLS,Brazil,BR,🇧🇷,2,low,No,Oracle Corporation,1346,Not Checked,,
+129.151.38.112:443,HTTP_TLS,Brazil,BR,🇧🇷,2,low,No,Oracle Corporation,1303,Not Checked,,
+149.102.251.193:9443,HTTP_TLS,Brazil,BR,🇧🇷,47,medium,Yes,Datacamp Limited,1390,Not Checked,,
+149.102.251.193:9443,HTTP_TLS,Brazil,BR,🇧🇷,47,medium,Yes,Datacamp Limited,1459,Not Checked,,
