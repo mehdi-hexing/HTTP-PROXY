@@ -1,11 +1,10 @@
 Proxy,Protocol,Country,Country Code,Flag,Fraud Score,Risk,VPN,ISP,Latency (ms),Iran Reachable,Iran Latency (ms),Iran Nodes OK
-46.229.114.132:40000,HTTP_TLS,Czechia,CZ,🇨🇿,0,low,No,Alberon rule,1500,Yes,96.7,7/8
-195.181.220.235:443,HTTP_TLS,Czechia,CZ,🇨🇿,0,low,No,CLOUD-SMART,1426,Yes,96.3,7/8
-46.229.114.132:40000,HTTP_TLS,Czechia,CZ,🇨🇿,0,low,No,Alberon rule,1396,Yes,96.7,7/8
-195.181.220.235:443,HTTP_TLS,Czechia,CZ,🇨🇿,0,low,No,CLOUD-SMART,1507,Yes,96.3,7/8
-80.211.213.46:3129,HTTP_TLS,Czechia,CZ,🇨🇿,0,low,No,"INTERNET CZ, a.s.",1214,Yes,98.5,7/8
-80.211.213.46:3129,HTTP_TLS,Czechia,CZ,🇨🇿,0,low,No,"INTERNET CZ, a.s.",1260,Yes,98.4,7/8
-37.205.14.137:443,HTTP_TLS,Czechia,CZ,🇨🇿,0,low,No,MasterDC s.r.o.,1120,Yes,86.9,7/8
-37.205.14.137:443,HTTP_TLS,Czechia,CZ,🇨🇿,0,low,No,MasterDC s.r.o.,1829,Not Checked,,
-152.233.16.161:9443,HTTP_TLS,Czechia,CZ,🇨🇿,47,medium,Yes,Datacamp Limited,1121,Not Checked,,
-185.216.35.66:9443,HTTP_TLS,Czechia,CZ,🇨🇿,72,high,Yes,M247 Europe SRL,1554,Not Checked,,
+195.181.220.235:443,HTTP_TLS,Czechia,CZ,🇨🇿,0,low,No,CLOUD-SMART,1908,Yes,101.9,8/8
+46.229.114.132:40000,HTTP_TLS,Czechia,CZ,🇨🇿,0,low,No,Alberon rule,1944,Yes,97.3,8/8
+37.205.14.137:443,HTTP_TLS,Czechia,CZ,🇨🇿,0,low,No,MasterDC s.r.o.,1532,Yes,86.7,8/8
+37.205.14.137:443,HTTP_TLS,Czechia,CZ,🇨🇿,0,low,No,MasterDC s.r.o.,1678,Yes,86.7,8/8
+80.211.213.46:3129,HTTP_TLS,Czechia,CZ,🇨🇿,0,low,No,"INTERNET CZ, a.s.",1578,Yes,97.6,7/8
+80.211.213.46:3129,HTTP_TLS,Czechia,CZ,🇨🇿,0,low,No,"INTERNET CZ, a.s.",1540,Yes,97.6,7/8
+195.181.220.235:443,HTTP_TLS,Czechia,CZ,🇨🇿,0,low,No,CLOUD-SMART,3158,Not Checked,,
+152.233.16.161:9443,HTTP_TLS,Czechia,CZ,🇨🇿,47,medium,Yes,Datacamp Limited,1505,Not Checked,,
+185.216.35.66:9443,HTTP_TLS,Czechia,CZ,🇨🇿,72,high,Yes,M247 Europe SRL,1920,Not Checked,,

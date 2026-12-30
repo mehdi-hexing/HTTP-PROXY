@@ -1,10 +1,10 @@
 Proxy,Protocol,Country,Country Code,Flag,Fraud Score,Risk,VPN,ISP,Latency (ms),Iran Reachable,Iran Latency (ms),Iran Nodes OK
-47.81.15.95:8800,HTTP_TLS,Thailand,TH,🇹🇭,0,low,No,Alibaba.com LLC,2167,Not Checked,,
-47.81.15.95:8800,HTTP_TLS,Thailand,TH,🇹🇭,0,low,No,Alibaba.com LLC,2159,Not Checked,,
-27.254.162.98:443,HTTP_TLS,Thailand,TH,🇹🇭,0,low,No,CS Loxinfo Public Company Limited,2445,Not Checked,,
-27.254.162.98:443,HTTP_TLS,Thailand,TH,🇹🇭,0,low,No,CS Loxinfo Public Company Limited,2138,Not Checked,,
-103.58.150.11:443,HTTP_TLS,Thailand,TH,🇹🇭,0,low,Yes,"Dot Enterprise Co., Ltd.",2057,Not Checked,,
-141.98.19.221:9443,HTTP_TLS,Thailand,TH,🇹🇭,10,low,Yes,"Siamdata Communication Co., ltd.",2056,Not Checked,,
-141.98.19.221:443,HTTP_TLS,Thailand,TH,🇹🇭,10,low,Yes,"Siamdata Communication Co., ltd.",2067,Not Checked,,
-141.98.19.221:9443,HTTP_TLS,Thailand,TH,🇹🇭,10,low,Yes,"Siamdata Communication Co., ltd.",2107,Not Checked,,
-141.98.19.221:443,HTTP_TLS,Thailand,TH,🇹🇭,10,low,Yes,"Siamdata Communication Co., ltd.",2133,Not Checked,,
+47.81.15.95:8800,HTTP_TLS,Thailand,TH,🇹🇭,0,low,No,Alibaba.com LLC,1949,Yes,271.2,8/8
+47.81.15.95:8800,HTTP_TLS,Thailand,TH,🇹🇭,0,low,No,Alibaba.com LLC,2009,Yes,271.2,8/8
+27.254.162.98:443,HTTP_TLS,Thailand,TH,🇹🇭,0,low,No,CS Loxinfo Public Company Limited,7797,Not Checked,,
+27.254.162.98:443,HTTP_TLS,Thailand,TH,🇹🇭,0,low,No,CS Loxinfo Public Company Limited,8780,Not Checked,,
+103.58.150.11:443,HTTP_TLS,Thailand,TH,🇹🇭,0,low,Yes,"Dot Enterprise Co., Ltd.",2105,Not Checked,,
+141.98.19.221:9443,HTTP_TLS,Thailand,TH,🇹🇭,10,low,Yes,"Siamdata Communication Co., ltd.",1907,Not Checked,,
+141.98.19.221:443,HTTP_TLS,Thailand,TH,🇹🇭,10,low,Yes,"Siamdata Communication Co., ltd.",1931,Not Checked,,
+141.98.19.221:443,HTTP_TLS,Thailand,TH,🇹🇭,10,low,Yes,"Siamdata Communication Co., ltd.",1892,Not Checked,,
+141.98.19.221:9443,HTTP_TLS,Thailand,TH,🇹🇭,10,low,Yes,"Siamdata Communication Co., ltd.",1892,Not Checked,,

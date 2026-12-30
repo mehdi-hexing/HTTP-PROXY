@@ -1,27 +1,17 @@
 Proxy,Protocol,Country,Country Code,Flag,Fraud Score,Risk,VPN,ISP,Latency (ms),Iran Reachable,Iran Latency (ms),Iran Nodes OK
-154.213.178.32:443,HTTP_TLS,Japan,JP,🇯🇵,0,low,No,zillion network limited,1426,Yes,326.2,7/8
-154.213.178.32:443,HTTP_TLS,Japan,JP,🇯🇵,0,low,No,zillion network limited,1341,Yes,326.2,7/8
-14.137.237.91:443,HTTP_TLS,Japan,JP,🇯🇵,0,low,No,ALPHA-JP-SUB,1473,Yes,282.3,7/8
-20.78.34.79:443,HTTP_TLS,Japan,JP,🇯🇵,0,low,No,Microsoft Corporation,1284,No,,0/8
-20.78.34.79:443,HTTP_TLS,Japan,JP,🇯🇵,0,low,No,Microsoft Corporation,1302,No,,0/8
-103.135.244.2:443,HTTP_TLS,Japan,JP,🇯🇵,0,low,Yes,Super Godzilla Communications GK,3643,Not Checked,,
-64.83.34.31:8443,HTTP_TLS,Japan,JP,🇯🇵,0,low,No,NetLab Global,1780,Not Checked,,
-64.83.34.31:8443,HTTP_TLS,Japan,JP,🇯🇵,0,low,No,NetLab Global,1711,Not Checked,,
-14.137.237.91:443,HTTP_TLS,Japan,JP,🇯🇵,0,low,No,ALPHA-JP-SUB,2586,Not Checked,,
-3.113.38.132:443,HTTP_TLS,Japan,JP,🇯🇵,1,low,No,Amazon Technologies Inc.,1416,Not Checked,,
-3.113.38.132:443,HTTP_TLS,Japan,JP,🇯🇵,1,low,No,Amazon Technologies Inc.,1273,Not Checked,,
-64.110.115.217:443,HTTP_TLS,Japan,JP,🇯🇵,2,low,No,Oracle Corporation,1328,Not Checked,,
-64.110.115.217:443,HTTP_TLS,Japan,JP,🇯🇵,2,low,No,Oracle Corporation,1324,Not Checked,,
-134.122.129.254:8443,HTTP_TLS,Japan,JP,🇯🇵,4,low,No,CTG Server Ltd.,4639,Not Checked,,
-134.122.129.254:8443,HTTP_TLS,Japan,JP,🇯🇵,4,low,No,CTG Server Ltd.,3905,Not Checked,,
-140.238.50.134:1234,HTTP_TLS,Japan,JP,🇯🇵,5,low,No,Oracle Corporation,14540,Not Checked,,
-64.176.51.83:8443,HTTP_TLS,Japan,JP,🇯🇵,27,medium,No,"The Constant Company, LLC",1586,Not Checked,,
-64.176.51.83:8443,HTTP_TLS,Japan,JP,🇯🇵,27,medium,No,"The Constant Company, LLC",1454,Not Checked,,
-64.176.55.231:8887,HTTP_TLS,Japan,JP,🇯🇵,27,medium,No,"The Constant Company, LLC",5248,Not Checked,,
-64.176.55.231:8887,HTTP_TLS,Japan,JP,🇯🇵,27,medium,No,"The Constant Company, LLC",5389,Not Checked,,
-138.199.39.129:9443,HTTP_TLS,Japan,JP,🇯🇵,31,medium,Yes,Datacamp Limited,1315,Not Checked,,
-138.199.39.129:9443,HTTP_TLS,Japan,JP,🇯🇵,31,medium,Yes,Datacamp Limited,1254,Not Checked,,
-37.120.210.146:9443,HTTP_TLS,Japan,JP,🇯🇵,72,high,Yes,M247 Europe SRL,1955,Not Checked,,
-37.120.210.66:9443,HTTP_TLS,Japan,JP,🇯🇵,72,high,Yes,M247 Europe SRL,1592,Not Checked,,
-37.120.210.146:9443,HTTP_TLS,Japan,JP,🇯🇵,72,high,Yes,M247 Europe SRL,1595,Not Checked,,
-37.120.210.66:9443,HTTP_TLS,Japan,JP,🇯🇵,72,high,Yes,M247 Europe SRL,2213,Not Checked,,
+154.213.178.32:443,HTTP_TLS,Japan,JP,🇯🇵,0,low,No,zillion network limited,1495,Yes,324.5,8/8
+14.137.237.91:443,HTTP_TLS,Japan,JP,🇯🇵,0,low,No,ALPHA-JP-SUB,1464,Yes,271.9,7/8
+14.137.237.91:443,HTTP_TLS,Japan,JP,🇯🇵,0,low,No,ALPHA-JP-SUB,1557,Yes,271.9,7/8
+103.135.244.2:443,HTTP_TLS,Japan,JP,🇯🇵,0,low,Yes,Super Godzilla Communications GK,2464,Not Checked,,
+3.113.38.132:443,HTTP_TLS,Japan,JP,🇯🇵,1,low,No,Amazon Technologies Inc.,990,Not Checked,,
+3.113.38.132:443,HTTP_TLS,Japan,JP,🇯🇵,1,low,No,Amazon Technologies Inc.,979,Not Checked,,
+134.122.129.254:8443,HTTP_TLS,Japan,JP,🇯🇵,4,low,No,CTG Server Ltd.,1746,Not Checked,,
+134.122.129.254:8443,HTTP_TLS,Japan,JP,🇯🇵,4,low,No,CTG Server Ltd.,1786,Not Checked,,
+140.238.50.134:1234,HTTP_TLS,Japan,JP,🇯🇵,5,low,No,Oracle Corporation,8512,Not Checked,,
+140.238.50.134:1234,HTTP_TLS,Japan,JP,🇯🇵,5,low,No,Oracle Corporation,1224,Not Checked,,
+138.199.39.129:9443,HTTP_TLS,Japan,JP,🇯🇵,31,medium,Yes,Datacamp Limited,1088,Not Checked,,
+138.199.39.129:9443,HTTP_TLS,Japan,JP,🇯🇵,31,medium,Yes,Datacamp Limited,1084,Not Checked,,
+37.120.210.66:9443,HTTP_TLS,Japan,JP,🇯🇵,72,high,Yes,M247 Europe SRL,1841,Not Checked,,
+37.120.210.146:9443,HTTP_TLS,Japan,JP,🇯🇵,72,high,Yes,M247 Europe SRL,2016,Not Checked,,
+37.120.210.66:9443,HTTP_TLS,Japan,JP,🇯🇵,72,high,Yes,M247 Europe SRL,1524,Not Checked,,
+37.120.210.146:9443,HTTP_TLS,Japan,JP,🇯🇵,72,high,Yes,M247 Europe SRL,1717,Not Checked,,
