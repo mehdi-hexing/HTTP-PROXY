@@ -1,4 +1,8 @@
 Proxy,Protocol,Country,Country Code,Flag,Fraud Score,Risk,VPN,ISP,Latency (ms),Iran Reachable,Iran Latency (ms),Iran Nodes OK
-37.44.209.68:1080,SOCKS5,Czechia,CZ,🇨🇿,0,low,No,Edera Group a.s.,5489,Not Checked,,
-185.199.85.91:1080,SOCKS5,Czechia,CZ,🇨🇿,0,low,No,GeneralNet s.r.o.,6528,Not Checked,,
-213.29.3.173:1080,SOCKS5,Czechia,CZ,🇨🇿,0,low,No,T-Mobile Czech Republic a.s.,4756,Not Checked,,
+213.29.3.173:1080,SOCKS5,Czechia,CZ,🇨🇿,0,low,No,T-Mobile Czech Republic a.s.,1217,Yes,104.4,6/8
+176.62.237.51:1080,SOCKS5,Czechia,CZ,🇨🇿,0,low,No,IP4ISP z.s.p.o,1922,Yes,116.2,5/8
+185.94.4.106:1080,SOCKS5,Czechia,CZ,🇨🇿,0,low,No,Luminet2,1820,Yes,100.5,2/8
+176.62.229.17:1080,SOCKS5,Czechia,CZ,🇨🇿,0,low,Yes,IP4ISP z.s.p.o,1944,Yes,105.2,2/8
+185.199.85.91:1080,SOCKS5,Czechia,CZ,🇨🇿,0,low,No,GeneralNet s.r.o.,3977,Not Checked,,
+37.44.209.68:1080,SOCKS5,Czechia,CZ,🇨🇿,0,low,No,Edera Group a.s.,4565,Not Checked,,
+37.44.209.68:1080,SOCKS5,Czechia,CZ,🇨🇿,0,low,No,Edera Group a.s.,6442,Not Checked,,
