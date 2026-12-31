@@ -1,17 +1,26 @@
 Proxy,Protocol,Country,Country Code,Flag,Fraud Score,Risk,VPN,ISP,Latency (ms),Iran Reachable,Iran Latency (ms),Iran Nodes OK
-154.213.178.32:443,HTTP_TLS,Japan,JP,🇯🇵,0,low,No,zillion network limited,1495,Yes,324.5,8/8
-14.137.237.91:443,HTTP_TLS,Japan,JP,🇯🇵,0,low,No,ALPHA-JP-SUB,1464,Yes,271.9,7/8
-14.137.237.91:443,HTTP_TLS,Japan,JP,🇯🇵,0,low,No,ALPHA-JP-SUB,1557,Yes,271.9,7/8
-103.135.244.2:443,HTTP_TLS,Japan,JP,🇯🇵,0,low,Yes,Super Godzilla Communications GK,2464,Not Checked,,
-3.113.38.132:443,HTTP_TLS,Japan,JP,🇯🇵,1,low,No,Amazon Technologies Inc.,990,Not Checked,,
+14.137.237.91:443,HTTP_TLS,Japan,JP,🇯🇵,0,low,No,ALPHA-JP-SUB,1415,Yes,265.1,8/8
+154.213.178.32:443,HTTP_TLS,Japan,JP,🇯🇵,0,low,No,zillion network limited,1492,Yes,327.3,8/8
+154.213.178.32:443,HTTP_TLS,Japan,JP,🇯🇵,0,low,No,zillion network limited,1329,Yes,327.3,8/8
+20.78.34.79:443,HTTP_TLS,Japan,JP,🇯🇵,0,low,No,Microsoft Corporation,1103,No,,0/8
+20.78.34.79:443,HTTP_TLS,Japan,JP,🇯🇵,0,low,No,Microsoft Corporation,1104,No,,0/8
+103.135.244.2:443,HTTP_TLS,Japan,JP,🇯🇵,0,low,Yes,Super Godzilla Communications GK,2211,Not Checked,,
+14.137.237.91:443,HTTP_TLS,Japan,JP,🇯🇵,0,low,No,ALPHA-JP-SUB,2036,Not Checked,,
+3.113.38.132:443,HTTP_TLS,Japan,JP,🇯🇵,1,low,No,Amazon Technologies Inc.,984,Not Checked,,
 3.113.38.132:443,HTTP_TLS,Japan,JP,🇯🇵,1,low,No,Amazon Technologies Inc.,979,Not Checked,,
-134.122.129.254:8443,HTTP_TLS,Japan,JP,🇯🇵,4,low,No,CTG Server Ltd.,1746,Not Checked,,
-134.122.129.254:8443,HTTP_TLS,Japan,JP,🇯🇵,4,low,No,CTG Server Ltd.,1786,Not Checked,,
-140.238.50.134:1234,HTTP_TLS,Japan,JP,🇯🇵,5,low,No,Oracle Corporation,8512,Not Checked,,
-140.238.50.134:1234,HTTP_TLS,Japan,JP,🇯🇵,5,low,No,Oracle Corporation,1224,Not Checked,,
-138.199.39.129:9443,HTTP_TLS,Japan,JP,🇯🇵,31,medium,Yes,Datacamp Limited,1088,Not Checked,,
-138.199.39.129:9443,HTTP_TLS,Japan,JP,🇯🇵,31,medium,Yes,Datacamp Limited,1084,Not Checked,,
-37.120.210.66:9443,HTTP_TLS,Japan,JP,🇯🇵,72,high,Yes,M247 Europe SRL,1841,Not Checked,,
-37.120.210.146:9443,HTTP_TLS,Japan,JP,🇯🇵,72,high,Yes,M247 Europe SRL,2016,Not Checked,,
-37.120.210.66:9443,HTTP_TLS,Japan,JP,🇯🇵,72,high,Yes,M247 Europe SRL,1524,Not Checked,,
-37.120.210.146:9443,HTTP_TLS,Japan,JP,🇯🇵,72,high,Yes,M247 Europe SRL,1717,Not Checked,,
+64.110.115.217:443,HTTP_TLS,Japan,JP,🇯🇵,2,low,No,Oracle Corporation,1095,Not Checked,,
+64.110.115.217:443,HTTP_TLS,Japan,JP,🇯🇵,2,low,No,Oracle Corporation,1055,Not Checked,,
+134.122.129.254:8443,HTTP_TLS,Japan,JP,🇯🇵,4,low,No,CTG Server Ltd.,4995,Not Checked,,
+134.122.129.254:8443,HTTP_TLS,Japan,JP,🇯🇵,4,low,No,CTG Server Ltd.,7731,Not Checked,,
+140.238.50.134:1234,HTTP_TLS,Japan,JP,🇯🇵,5,low,No,Oracle Corporation,6565,Not Checked,,
+140.238.50.134:1234,HTTP_TLS,Japan,JP,🇯🇵,5,low,No,Oracle Corporation,3211,Not Checked,,
+64.176.51.83:8443,HTTP_TLS,Japan,JP,🇯🇵,27,medium,No,"The Constant Company, LLC",1475,Not Checked,,
+64.176.51.83:8443,HTTP_TLS,Japan,JP,🇯🇵,27,medium,No,"The Constant Company, LLC",1329,Not Checked,,
+64.176.55.231:8887,HTTP_TLS,Japan,JP,🇯🇵,27,medium,No,"The Constant Company, LLC",1396,Not Checked,,
+64.176.55.231:8887,HTTP_TLS,Japan,JP,🇯🇵,27,medium,No,"The Constant Company, LLC",1293,Not Checked,,
+138.199.39.129:9443,HTTP_TLS,Japan,JP,🇯🇵,31,medium,Yes,Datacamp Limited,1113,Not Checked,,
+138.199.39.129:9443,HTTP_TLS,Japan,JP,🇯🇵,31,medium,Yes,Datacamp Limited,1074,Not Checked,,
+37.120.210.146:9443,HTTP_TLS,Japan,JP,🇯🇵,72,high,Yes,M247 Europe SRL,1813,Not Checked,,
+37.120.210.66:9443,HTTP_TLS,Japan,JP,🇯🇵,72,high,Yes,M247 Europe SRL,1849,Not Checked,,
+37.120.210.66:9443,HTTP_TLS,Japan,JP,🇯🇵,72,high,Yes,M247 Europe SRL,1485,Not Checked,,
+37.120.210.146:9443,HTTP_TLS,Japan,JP,🇯🇵,72,high,Yes,M247 Europe SRL,1496,Not Checked,,

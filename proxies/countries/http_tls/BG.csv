@@ -1,11 +1,12 @@
 Proxy,Protocol,Country,Country Code,Flag,Fraud Score,Risk,VPN,ISP,Latency (ms),Iran Reachable,Iran Latency (ms),Iran Nodes OK
-80.72.66.116:443,HTTP_TLS,Bulgaria,BG,🇧🇬,0,low,No,Cores Networks EOOD,1659,Yes,82.5,8/8
-80.72.66.116:443,HTTP_TLS,Bulgaria,BG,🇧🇬,0,low,No,Cores Networks EOOD,1677,Yes,82.5,8/8
-185.216.32.226:9443,HTTP_TLS,Bulgaria,BG,🇧🇬,30,medium,Yes,M247 Europe SRL,1787,Not Checked,,
-185.216.32.226:9443,HTTP_TLS,Bulgaria,BG,🇧🇬,30,medium,Yes,M247 Europe SRL,1740,Not Checked,,
-169.150.237.1:9443,HTTP_TLS,Bulgaria,BG,🇧🇬,47,medium,Yes,Datacamp Limited,1693,Not Checked,,
-169.150.237.1:443,HTTP_TLS,Bulgaria,BG,🇧🇬,47,medium,Yes,Datacamp Limited,1827,Not Checked,,
+80.72.66.116:443,HTTP_TLS,Bulgaria,BG,🇧🇬,0,low,No,Cores Networks EOOD,3273,Not Checked,,
+80.72.66.116:443,HTTP_TLS,Bulgaria,BG,🇧🇬,0,low,No,Cores Networks EOOD,3510,Not Checked,,
+77.85.175.148:443,HTTP_TLS,Bulgaria,BG,🇧🇬,5,low,No,Vivacom Bulgaria EAD,1599,Not Checked,,
+77.85.175.148:443,HTTP_TLS,Bulgaria,BG,🇧🇬,5,low,No,Vivacom Bulgaria EAD,1442,Not Checked,,
+185.216.32.226:9443,HTTP_TLS,Bulgaria,BG,🇧🇬,30,medium,Yes,M247 Europe SRL,1807,Not Checked,,
+169.150.237.1:9443,HTTP_TLS,Bulgaria,BG,🇧🇬,47,medium,Yes,Datacamp Limited,1634,Not Checked,,
 169.150.237.1:443,HTTP_TLS,Bulgaria,BG,🇧🇬,47,medium,Yes,Datacamp Limited,1641,Not Checked,,
-109.204.88.17:9443,HTTP_TLS,Bulgaria,BG,🇧🇬,66,high,Yes,Datacamp Limited,1708,Not Checked,,
-185.94.192.210:9443,HTTP_TLS,Bulgaria,BG,🇧🇬,72,high,Yes,M247 Europe SRL,2016,Not Checked,,
-185.94.192.210:443,HTTP_TLS,Bulgaria,BG,🇧🇬,72,high,Yes,M247 Europe SRL,1713,Not Checked,,
+169.150.237.1:443,HTTP_TLS,Bulgaria,BG,🇧🇬,47,medium,Yes,Datacamp Limited,1689,Not Checked,,
+109.204.88.17:9443,HTTP_TLS,Bulgaria,BG,🇧🇬,66,high,Yes,Datacamp Limited,2032,Not Checked,,
+185.94.192.210:9443,HTTP_TLS,Bulgaria,BG,🇧🇬,72,high,Yes,M247 Europe SRL,1934,Not Checked,,
+185.94.192.210:443,HTTP_TLS,Bulgaria,BG,🇧🇬,72,high,Yes,M247 Europe SRL,1712,Not Checked,,
