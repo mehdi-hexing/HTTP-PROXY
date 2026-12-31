@@ -1,8 +1,12 @@
 Proxy,Protocol,Country,Country Code,Flag,Fraud Score,Risk,VPN,ISP,Latency (ms),Iran Reachable,Iran Latency (ms),Iran Nodes OK
-91.92.250.33:443,HTTP_TLS,Albania,AL,🇦🇱,0,low,No,Albanian Hosting SH.P.K.,1571,Yes,110.3,8/8
-91.92.250.33:443,HTTP_TLS,Albania,AL,🇦🇱,0,low,No,Albanian Hosting SH.P.K.,1723,Yes,111.0,8/8
-134.0.63.185:443,HTTP_TLS,Albania,AL,🇦🇱,0,low,No,Agjencia Kombetare Shoqerise se Informacionit,1670,No,,0/8
-134.0.63.185:443,HTTP_TLS,Albania,AL,🇦🇱,0,low,No,Agjencia Kombetare Shoqerise se Informacionit,1706,No,,0/8
-31.171.155.210:443,HTTP_TLS,Albania,AL,🇦🇱,82,high,Yes,Keminet Ltd,1563,Not Checked,,
-31.171.155.210:9443,HTTP_TLS,Albania,AL,🇦🇱,82,high,Yes,Keminet Ltd,1591,Not Checked,,
-31.171.155.210:443,HTTP_TLS,Albania,AL,🇦🇱,82,high,Yes,Keminet Ltd,1496,Not Checked,,
+91.92.250.33:443,HTTP_TLS,Albania,AL,🇦🇱,0,low,No,Albanian Hosting SH.P.K.,1251,Yes,116.0,2/8
+91.92.250.33:443,HTTP_TLS,Albania,AL,🇦🇱,0,low,No,Albanian Hosting SH.P.K.,1089,Yes,115.9,2/8
+134.0.63.185:443,HTTP_TLS,Albania,AL,🇦🇱,0,low,No,Agjencia Kombetare Shoqerise se Informacionit,1408,No,,0/8
+134.0.63.185:443,HTTP_TLS,Albania,AL,🇦🇱,0,low,No,Agjencia Kombetare Shoqerise se Informacionit,1468,Not Checked,,
+87.120.103.226:9443,HTTP_TLS,Albania,AL,🇦🇱,0,low,Yes,Albanian Fiber Telecommunications SHPK,3590,Not Checked,,
+87.120.103.226:9443,HTTP_TLS,Albania,AL,🇦🇱,0,low,Yes,Albanian Fiber Telecommunications SHPK,2989,Not Checked,,
+87.120.103.242:443,HTTP_TLS,Albania,AL,🇦🇱,0,low,Yes,Albanian Fiber Telecommunications SHPK,5735,Not Checked,,
+31.171.154.66:443,HTTP_TLS,Albania,AL,🇦🇱,29,medium,Yes,Keminet SHPK,1474,Not Checked,,
+31.171.154.66:443,HTTP_TLS,Albania,AL,🇦🇱,29,medium,Yes,Keminet SHPK,1394,Not Checked,,
+31.171.155.210:443,HTTP_TLS,Albania,AL,🇦🇱,82,high,Yes,Keminet Ltd,1434,Not Checked,,
+31.171.155.210:443,HTTP_TLS,Albania,AL,🇦🇱,82,high,Yes,Keminet Ltd,1443,Not Checked,,

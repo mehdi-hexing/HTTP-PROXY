@@ -1,3 +1,5 @@
 Proxy,Protocol,Country,Country Code,Flag,Fraud Score,Risk,VPN,ISP,Latency (ms),Iran Reachable,Iran Latency (ms),Iran Nodes OK
-185.225.28.50:443,HTTP_TLS,North Macedonia,MK,🇲🇰,0,low,Yes,TELEKS DOOEL Skopje,7102,Not Checked,,
-185.225.28.50:443,HTTP_TLS,North Macedonia,MK,🇲🇰,0,low,Yes,TELEKS DOOEL Skopje,1778,Not Checked,,
+185.225.28.50:443,HTTP_TLS,North Macedonia,MK,🇲🇰,0,low,Yes,TELEKS DOOEL Skopje,1348,Yes,109.3,3/8
+185.225.28.50:443,HTTP_TLS,North Macedonia,MK,🇲🇰,0,low,Yes,TELEKS DOOEL Skopje,1296,Yes,109.3,3/8
+203.12.28.18:9443,HTTP_TLS,North Macedonia,MK,🇲🇰,0,low,Yes,Host.AL Shpk,1312,Yes,112.2,2/8
+203.12.28.18:9443,HTTP_TLS,North Macedonia,MK,🇲🇰,0,low,Yes,Host.AL Shpk,1372,Yes,112.2,2/8
