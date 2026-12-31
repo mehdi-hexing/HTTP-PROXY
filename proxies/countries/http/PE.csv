@@ -1,4 +1,5 @@
 Proxy,Protocol,Country,Country Code,Flag,Fraud Score,Risk,VPN,ISP,Latency (ms),Iran Reachable,Iran Latency (ms),Iran Nodes OK
-200.49.241.146:999,HTTP,Peru,PE,🇵🇪,0,low,No,Nocperu-latin Technologies,7819,Not Checked,,
-38.158.83.241:999,HTTP,Peru,PE,🇵🇪,0,low,No,Fiberred SAC,9452,Not Checked,,
-200.62.236.156:999,HTTP,Peru,PE,🇵🇪,1,low,No,America Movil Peru S.A.C.,4613,Not Checked,,
+200.60.102.51:8080,HTTP,Peru,PE,🇵🇪,0,low,Yes,Telefonica del Peru S.A.A.,3681,Yes,257.3,6/8
+209.61.77.147:999,HTTP,Peru,PE,🇵🇪,0,low,No,Nextnet S.A.C,2882,Yes,261.2,2/8
+64.76.204.9:999,HTTP,Peru,PE,🇵🇪,0,low,No,CTL Peru,3217,No,,0/8
+64.76.204.9:999,HTTP,Peru,PE,🇵🇪,0,low,No,CTL Peru,8192,Not Checked,,
