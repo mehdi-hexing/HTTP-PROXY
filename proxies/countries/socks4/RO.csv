@@ -1,6 +1,8 @@
 Proxy,Protocol,Country,Country Code,Flag,Fraud Score,Risk,VPN,ISP,Latency (ms),Iran Reachable,Iran Latency (ms),Iran Nodes OK
-82.152.132.48:40000,SOCKS4,Romania,RO,🇷🇴,0,low,No,ECLIPSE-6NMC2KN1AX7MI3DZ,1783,Not Checked,,
-82.152.132.48:40000,SOCKS4,Romania,RO,🇷🇴,0,low,No,ECLIPSE-6NMC2KN1AX7MI3DZ,1336,Not Checked,,
-92.86.92.126:42740,SOCKS4,Romania,RO,🇷🇴,0,low,No,Romtelecom,3849,Not Checked,,
-82.152.132.170:40000,SOCKS4,Romania,RO,🇷🇴,0,low,No,ECLIPSE-H2ZGX9LUF47ZUMBA,4546,Not Checked,,
-81.18.90.43:4153,SOCKS4,Romania,RO,🇷🇴,1,low,No,RDSNET,902,Not Checked,,
+194.50.50.100:1080,SOCKS4,Romania,RO,🇷🇴,0,low,No,Alter-NET SRL,805,Yes,81.6,3/8
+92.86.92.126:42740,SOCKS4,Romania,RO,🇷🇴,0,low,No,Romtelecom,1084,Yes,118.3,2/8
+194.50.50.100:1080,SOCKS4,Romania,RO,🇷🇴,0,low,No,Alter-NET SRL,1896,Not Checked,,
+93.115.174.1:1080,SOCKS4,Romania,RO,🇷🇴,0,low,No,Alter-NET SRL,3069,Not Checked,,
+92.86.92.126:42740,SOCKS4,Romania,RO,🇷🇴,0,low,No,Romtelecom,1974,Not Checked,,
+89.33.93.134:30000,SOCKS4,Romania,RO,🇷🇴,0,low,Yes,Orasul Navodari - Primarie,2951,Not Checked,,
+81.18.90.43:4153,SOCKS4,Romania,RO,🇷🇴,1,low,No,RDSNET,4900,Not Checked,,
