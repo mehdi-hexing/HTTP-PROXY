@@ -1,12 +1,14 @@
 Proxy,Protocol,Country,Country Code,Flag,Fraud Score,Risk,VPN,ISP,Latency (ms),Iran Reachable,Iran Latency (ms),Iran Nodes OK
-77.73.68.24:8088,HTTP_TLS,Russia,RU,🇷🇺,0,low,No,Veesp datacenter,1328,Yes,84.8,3/8
-82.137.178.74:443,HTTP_TLS,Russia,RU,🇷🇺,0,low,No,SSTU,2378,Not Checked,,
-170.168.1.39:443,HTTP_TLS,Russia,RU,🇷🇺,0,low,No,MT FINANCE LLC,1813,Not Checked,,
-170.168.1.39:443,HTTP_TLS,Russia,RU,🇷🇺,0,low,No,MT FINANCE LLC,1718,Not Checked,,
-82.202.156.180:443,HTTP_TLS,Russia,RU,🇷🇺,0,low,No,"""Cloud Technologies"" LLC trading as Cloud.ru",3217,Not Checked,,
-82.202.156.180:443,HTTP_TLS,Russia,RU,🇷🇺,0,low,No,"""Cloud Technologies"" LLC trading as Cloud.ru",2940,Not Checked,,
-82.137.178.74:443,HTTP_TLS,Russia,RU,🇷🇺,0,low,No,SSTU,2441,Not Checked,,
-77.73.68.24:8088,HTTP_TLS,Russia,RU,🇷🇺,0,low,No,Veesp datacenter,1429,Not Checked,,
-192.159.101.174:9443,HTTP_TLS,Russia,RU,🇷🇺,70,high,Yes,Realcloud OU,1262,Not Checked,,
-192.159.101.174:443,HTTP_TLS,Russia,RU,🇷🇺,70,high,Yes,Realcloud OU,1311,Not Checked,,
-192.159.101.174:443,HTTP_TLS,Russia,RU,🇷🇺,70,high,Yes,Realcloud OU,1274,Not Checked,,
+77.73.68.24:8088,HTTP_TLS,Russia,RU,🇷🇺,0,low,No,Veesp datacenter,1425,Yes,109.0,2/8
+77.73.68.24:8088,HTTP_TLS,Russia,RU,🇷🇺,0,low,No,Veesp datacenter,1375,Yes,109.7,2/8
+82.137.178.74:443,HTTP_TLS,Russia,RU,🇷🇺,0,low,No,SSTU,5185,Not Checked,,
+84.237.50.68:8444,HTTP_TLS,Russia,RU,🇷🇺,0,low,No,NSU,3366,Not Checked,,
+84.237.50.68:8444,HTTP_TLS,Russia,RU,🇷🇺,0,low,No,NSU,3657,Not Checked,,
+170.168.1.39:443,HTTP_TLS,Russia,RU,🇷🇺,0,low,No,MT FINANCE LLC,5314,Not Checked,,
+170.168.1.39:443,HTTP_TLS,Russia,RU,🇷🇺,0,low,No,MT FINANCE LLC,5161,Not Checked,,
+84.237.50.68:444,HTTP_TLS,Russia,RU,🇷🇺,0,low,No,NSU,6932,Not Checked,,
+84.237.50.68:444,HTTP_TLS,Russia,RU,🇷🇺,0,low,No,NSU,6180,Not Checked,,
+82.137.178.74:443,HTTP_TLS,Russia,RU,🇷🇺,0,low,No,SSTU,4945,Not Checked,,
+192.159.101.174:9443,HTTP_TLS,Russia,RU,🇷🇺,70,high,Yes,Realcloud OU,1100,Not Checked,,
+192.159.101.174:443,HTTP_TLS,Russia,RU,🇷🇺,70,high,Yes,Realcloud OU,1319,Not Checked,,
+192.159.101.174:443,HTTP_TLS,Russia,RU,🇷🇺,70,high,Yes,Realcloud OU,1068,Not Checked,,

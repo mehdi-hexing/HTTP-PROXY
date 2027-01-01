@@ -1,11 +1,10 @@
 Proxy,Protocol,Country,Country Code,Flag,Fraud Score,Risk,VPN,ISP,Latency (ms),Iran Reachable,Iran Latency (ms),Iran Nodes OK
-193.226.205.54:443,HTTP_TLS,Hungary,HU,🇭🇺,0,low,No,INVITEL Zrt.,1232,No,,0/8
-193.201.185.68:443,HTTP_TLS,Hungary,HU,🇭🇺,0,low,No,Rackforest Zrt.,1191,No,,0/8
-193.201.185.63:443,HTTP_TLS,Hungary,HU,🇭🇺,0,low,No,Rackforest Zrt.,1157,No,,0/8
-193.226.205.54:443,HTTP_TLS,Hungary,HU,🇭🇺,0,low,No,INVITEL Zrt.,1166,No,,0/8
-46.29.140.237:443,HTTP_TLS,Hungary,HU,🇭🇺,0,low,No,Rackforest Zrt.,1185,No,,0/8
-193.201.185.68:443,HTTP_TLS,Hungary,HU,🇭🇺,0,low,No,Rackforest Zrt.,1191,No,,0/8
-46.29.140.237:443,HTTP_TLS,Hungary,HU,🇭🇺,0,low,No,Rackforest Zrt.,1173,No,,0/8
-193.201.185.63:443,HTTP_TLS,Hungary,HU,🇭🇺,0,low,No,Rackforest Zrt.,1205,No,,0/8
-79.127.182.225:9443,HTTP_TLS,Hungary,HU,🇭🇺,47,medium,Yes,Datacamp Limited,1301,Not Checked,,
-79.127.182.225:9443,HTTP_TLS,Hungary,HU,🇭🇺,47,medium,Yes,Datacamp Limited,1258,Not Checked,,
+193.226.205.54:443,HTTP_TLS,Hungary,HU,🇭🇺,0,low,No,INVITEL Zrt.,6723,Not Checked,,
+193.201.185.63:443,HTTP_TLS,Hungary,HU,🇭🇺,0,low,No,Rackforest Zrt.,5005,Not Checked,,
+193.226.205.54:443,HTTP_TLS,Hungary,HU,🇭🇺,0,low,No,INVITEL Zrt.,4679,Not Checked,,
+46.29.140.237:443,HTTP_TLS,Hungary,HU,🇭🇺,0,low,No,Rackforest Zrt.,5429,Not Checked,,
+193.201.185.68:443,HTTP_TLS,Hungary,HU,🇭🇺,0,low,No,Rackforest Zrt.,4757,Not Checked,,
+46.29.140.237:443,HTTP_TLS,Hungary,HU,🇭🇺,0,low,No,Rackforest Zrt.,4936,Not Checked,,
+193.201.185.63:443,HTTP_TLS,Hungary,HU,🇭🇺,0,low,No,Rackforest Zrt.,5072,Not Checked,,
+79.127.182.225:9443,HTTP_TLS,Hungary,HU,🇭🇺,47,medium,Yes,Datacamp Limited,1074,Not Checked,,
+79.127.182.225:9443,HTTP_TLS,Hungary,HU,🇭🇺,47,medium,Yes,Datacamp Limited,1014,Not Checked,,
