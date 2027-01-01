@@ -1,27 +1,32 @@
 Proxy,Protocol,Country,Country Code,Flag,Fraud Score,Risk,VPN,ISP,Latency (ms),Iran Reachable,Iran Latency (ms),Iran Nodes OK
-138.66.66.225:443,HTTP_TLS,Italy,IT,🇮🇹,0,low,No,InnovaPuglia SpA,1419,Yes,119.4,2/8
-83.103.36.213:443,HTTP_TLS,Italy,IT,🇮🇹,0,low,No,Fastweb Networks,1343,Yes,100.0,2/8
-83.103.36.213:443,HTTP_TLS,Italy,IT,🇮🇹,0,low,No,Fastweb Networks,1300,Yes,100.0,2/8
-138.66.65.52:443,HTTP_TLS,Italy,IT,🇮🇹,0,low,No,InnovaPuglia SpA,1307,Yes,127.5,2/8
-138.66.65.52:443,HTTP_TLS,Italy,IT,🇮🇹,0,low,No,InnovaPuglia SpA,1319,Yes,127.5,2/8
-194.243.172.243:443,HTTP_TLS,Italy,IT,🇮🇹,0,low,No,Telecom Italia S.p.A,1388,No,,0/8
-185.68.191.63:443,HTTP_TLS,Italy,IT,🇮🇹,0,low,No,Elogic Srl,1226,No,,0/8
-18.102.167.172:443,HTTP_TLS,Italy,IT,🇮🇹,0,low,No,Amazon Technologies Inc.,1325,No,,0/8
-185.68.191.63:443,HTTP_TLS,Italy,IT,🇮🇹,0,low,No,Elogic Srl,1228,No,,0/8
-138.66.66.225:443,HTTP_TLS,Italy,IT,🇮🇹,0,low,No,InnovaPuglia SpA,1506,Not Checked,,
-93.63.43.131:443,HTTP_TLS,Italy,IT,🇮🇹,0,low,No,Fastweb SpA,1813,Not Checked,,
-18.102.167.172:443,HTTP_TLS,Italy,IT,🇮🇹,0,low,No,Amazon Technologies Inc.,1555,Not Checked,,
-93.63.43.131:443,HTTP_TLS,Italy,IT,🇮🇹,0,low,No,Fastweb SpA,1624,Not Checked,,
-194.243.172.243:443,HTTP_TLS,Italy,IT,🇮🇹,0,low,No,Telecom Italia S.p.A,1447,Not Checked,,
-138.66.66.136:443,HTTP_TLS,Italy,IT,🇮🇹,0,low,No,InnovaPuglia SpA,1590,Not Checked,,
-138.66.66.136:443,HTTP_TLS,Italy,IT,🇮🇹,0,low,No,InnovaPuglia SpA,1635,Not Checked,,
-2.228.224.4:443,HTTP_TLS,Italy,IT,🇮🇹,1,low,No,Fastweb Networks,1682,Not Checked,,
-2.228.224.4:443,HTTP_TLS,Italy,IT,🇮🇹,1,low,No,Fastweb Networks,1626,Not Checked,,
-15.160.108.18:443,HTTP_TLS,Italy,IT,🇮🇹,2,low,No,"Amazon.com, Inc.",1463,Not Checked,,
-15.160.108.18:443,HTTP_TLS,Italy,IT,🇮🇹,2,low,No,"Amazon.com, Inc.",1405,Not Checked,,
-195.231.110.164:8448,HTTP_TLS,Italy,IT,🇮🇹,6,low,No,Aruba S.p.A.,1272,Not Checked,,
-195.231.110.164:8448,HTTP_TLS,Italy,IT,🇮🇹,6,low,No,Aruba S.p.A.,1285,Not Checked,,
-149.22.91.129:443,HTTP_TLS,Italy,IT,🇮🇹,47,medium,Yes,Datacamp Limited,1333,Not Checked,,
-149.22.91.129:443,HTTP_TLS,Italy,IT,🇮🇹,47,medium,Yes,Datacamp Limited,1284,Not Checked,,
-185.183.105.146:443,HTTP_TLS,Italy,IT,🇮🇹,72,high,Yes,M247 Europe SRL,1377,Not Checked,,
-185.183.105.146:443,HTTP_TLS,Italy,IT,🇮🇹,72,high,Yes,M247 Europe SRL,1192,Not Checked,,
+138.66.66.225:443,HTTP_TLS,Italy,IT,🇮🇹,0,low,No,InnovaPuglia SpA,1414,Yes,114.6,6/8
+83.103.36.213:443,HTTP_TLS,Italy,IT,🇮🇹,0,low,No,Fastweb Networks,1284,Yes,103.4,3/8
+83.103.36.213:443,HTTP_TLS,Italy,IT,🇮🇹,0,low,No,Fastweb Networks,1341,Yes,103.4,3/8
+138.66.65.52:443,HTTP_TLS,Italy,IT,🇮🇹,0,low,No,InnovaPuglia SpA,1298,Yes,115.6,3/8
+185.68.191.63:443,HTTP_TLS,Italy,IT,🇮🇹,0,low,No,Elogic Srl,1105,No,,0/8
+18.102.167.172:443,HTTP_TLS,Italy,IT,🇮🇹,0,low,No,Amazon Technologies Inc.,1229,No,,0/8
+185.68.191.63:443,HTTP_TLS,Italy,IT,🇮🇹,0,low,No,Elogic Srl,1153,No,,0/8
+138.66.66.225:443,HTTP_TLS,Italy,IT,🇮🇹,0,low,No,InnovaPuglia SpA,2457,Not Checked,,
+18.102.167.172:443,HTTP_TLS,Italy,IT,🇮🇹,0,low,No,Amazon Technologies Inc.,1510,Not Checked,,
+93.63.43.131:443,HTTP_TLS,Italy,IT,🇮🇹,0,low,No,Fastweb SpA,1766,Not Checked,,
+194.243.172.243:443,HTTP_TLS,Italy,IT,🇮🇹,0,low,No,Telecom Italia S.p.A,1459,Not Checked,,
+93.63.43.131:443,HTTP_TLS,Italy,IT,🇮🇹,0,low,No,Fastweb SpA,1453,Not Checked,,
+194.243.172.243:443,HTTP_TLS,Italy,IT,🇮🇹,0,low,No,Telecom Italia S.p.A,1437,Not Checked,,
+138.66.66.136:443,HTTP_TLS,Italy,IT,🇮🇹,0,low,No,InnovaPuglia SpA,1553,Not Checked,,
+138.66.65.52:443,HTTP_TLS,Italy,IT,🇮🇹,0,low,No,InnovaPuglia SpA,1442,Not Checked,,
+138.66.66.136:443,HTTP_TLS,Italy,IT,🇮🇹,0,low,No,InnovaPuglia SpA,1580,Not Checked,,
+2.228.224.4:443,HTTP_TLS,Italy,IT,🇮🇹,1,low,No,Fastweb Networks,1683,Not Checked,,
+2.228.224.4:443,HTTP_TLS,Italy,IT,🇮🇹,1,low,No,Fastweb Networks,1606,Not Checked,,
+15.160.108.18:443,HTTP_TLS,Italy,IT,🇮🇹,2,low,No,"Amazon.com, Inc.",1426,Not Checked,,
+15.160.108.18:443,HTTP_TLS,Italy,IT,🇮🇹,2,low,No,"Amazon.com, Inc.",1307,Not Checked,,
+195.231.110.164:8448,HTTP_TLS,Italy,IT,🇮🇹,6,low,No,Aruba S.p.A.,1263,Not Checked,,
+195.231.110.164:8448,HTTP_TLS,Italy,IT,🇮🇹,6,low,No,Aruba S.p.A.,1222,Not Checked,,
+195.231.110.164:443,HTTP_TLS,Italy,IT,🇮🇹,6,low,No,Aruba S.p.A.,1198,Not Checked,,
+149.22.91.129:443,HTTP_TLS,Italy,IT,🇮🇹,47,medium,Yes,Datacamp Limited,1291,Not Checked,,
+149.22.91.129:443,HTTP_TLS,Italy,IT,🇮🇹,47,medium,Yes,Datacamp Limited,1355,Not Checked,,
+149.50.215.193:9443,HTTP_TLS,Italy,IT,🇮🇹,47,medium,Yes,Datacamp Limited,1156,Not Checked,,
+149.102.237.44:443,HTTP_TLS,Italy,IT,🇮🇹,47,medium,Yes,Datacamp Limited,1149,Not Checked,,
+149.50.215.193:9443,HTTP_TLS,Italy,IT,🇮🇹,47,medium,Yes,Datacamp Limited,1133,Not Checked,,
+149.102.237.44:443,HTTP_TLS,Italy,IT,🇮🇹,47,medium,Yes,Datacamp Limited,1144,Not Checked,,
+185.183.105.146:443,HTTP_TLS,Italy,IT,🇮🇹,72,high,Yes,M247 Europe SRL,1400,Not Checked,,
+185.183.105.146:443,HTTP_TLS,Italy,IT,🇮🇹,72,high,Yes,M247 Europe SRL,1196,Not Checked,,

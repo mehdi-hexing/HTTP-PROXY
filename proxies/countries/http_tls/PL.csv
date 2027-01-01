@@ -1,31 +1,34 @@
 Proxy,Protocol,Country,Country Code,Flag,Fraud Score,Risk,VPN,ISP,Latency (ms),Iran Reachable,Iran Latency (ms),Iran Nodes OK
-31.186.85.171:7890,HTTP_TLS,Poland,PL,🇵🇱,0,low,No,ECO-ATMAN,1111,Yes,103.8,2/8
-31.186.85.171:7890,HTTP_TLS,Poland,PL,🇵🇱,0,low,No,ECO-ATMAN,1248,Yes,103.5,2/8
-77.90.188.185:443,HTTP_TLS,Poland,PL,🇵🇱,0,low,No,Mevspace SP Z O O,1265,No,,0/8
-77.90.188.176:443,HTTP_TLS,Poland,PL,🇵🇱,0,low,No,Mevspace SP Z O O,1310,No,,0/8
-77.90.188.176:443,HTTP_TLS,Poland,PL,🇵🇱,0,low,No,Mevspace SP Z O O,1125,No,,0/8
-77.90.188.185:443,HTTP_TLS,Poland,PL,🇵🇱,0,low,No,Mevspace SP Z O O,1388,No,,0/8
-77.90.188.149:443,HTTP_TLS,Poland,PL,🇵🇱,0,low,No,Mevspace SP Z O O,1217,No,,0/8
-77.90.188.149:443,HTTP_TLS,Poland,PL,🇵🇱,0,low,No,Mevspace SP Z O O,1224,No,,0/8
-77.90.188.177:443,HTTP_TLS,Poland,PL,🇵🇱,0,low,No,Mevspace SP Z O O,1264,No,,0/8
-77.90.188.177:443,HTTP_TLS,Poland,PL,🇵🇱,0,low,No,Mevspace SP Z O O,1360,No,,0/8
-185.125.125.156:443,HTTP_TLS,Poland,PL,🇵🇱,0,low,No,Data Techno Park Sp. z o. o.,1484,Not Checked,,
-185.125.125.156:443,HTTP_TLS,Poland,PL,🇵🇱,0,low,No,Data Techno Park Sp. z o. o.,1483,Not Checked,,
-94.246.130.82:5443,HTTP_TLS,Poland,PL,🇵🇱,0,low,No,ART-COM Sp. z o.o. LIR,7363,Not Checked,,
-94.246.130.82:443,HTTP_TLS,Poland,PL,🇵🇱,0,low,No,ART-COM Sp. z o.o. LIR,7429,Not Checked,,
-193.25.2.239:443,HTTP_TLS,Poland,PL,🇵🇱,0,low,No,Gemini Internet,12172,Not Checked,,
-83.13.36.250:443,HTTP_TLS,Poland,PL,🇵🇱,0,low,No,Orange Polska Spolka Akcyjna,6670,Not Checked,,
-193.25.2.239:443,HTTP_TLS,Poland,PL,🇵🇱,0,low,No,Gemini Internet,12764,Not Checked,,
-94.246.130.82:5443,HTTP_TLS,Poland,PL,🇵🇱,0,low,No,ART-COM Sp. z o.o. LIR,8125,Not Checked,,
-94.246.130.82:443,HTTP_TLS,Poland,PL,🇵🇱,0,low,No,ART-COM Sp. z o.o. LIR,8149,Not Checked,,
-77.90.188.60:443,HTTP_TLS,Poland,PL,🇵🇱,0,low,No,Mevspace SP Z O O,1841,Not Checked,,
-77.90.188.60:443,HTTP_TLS,Poland,PL,🇵🇱,0,low,No,Mevspace SP Z O O,2946,Not Checked,,
-83.13.36.250:443,HTTP_TLS,Poland,PL,🇵🇱,0,low,No,Orange Polska Spolka Akcyjna,5729,Not Checked,,
-151.115.78.51:443,HTTP_TLS,Poland,PL,🇵🇱,20,medium,No,SCALEWAY,1181,Not Checked,,
-151.115.78.51:443,HTTP_TLS,Poland,PL,🇵🇱,20,medium,No,SCALEWAY,1175,Not Checked,,
-151.115.54.133:443,HTTP_TLS,Poland,PL,🇵🇱,34,medium,No,Scaleway SAS,1306,Not Checked,,
-151.115.54.133:443,HTTP_TLS,Poland,PL,🇵🇱,34,medium,No,Scaleway SAS,1273,Not Checked,,
-37.120.156.18:9443,HTTP_TLS,Poland,PL,🇵🇱,72,high,Yes,M247 Europe SRL,1578,Not Checked,,
-37.120.156.18:9443,HTTP_TLS,Poland,PL,🇵🇱,72,high,Yes,M247 Europe SRL,1134,Not Checked,,
-37.120.156.34:443,HTTP_TLS,Poland,PL,🇵🇱,72,high,Yes,M247 Europe SRL,1877,Not Checked,,
-37.120.156.34:443,HTTP_TLS,Poland,PL,🇵🇱,72,high,Yes,M247 Europe SRL,1160,Not Checked,,
+193.25.2.239:443,HTTP_TLS,Poland,PL,🇵🇱,0,low,No,Gemini Internet,1401,Yes,106.9,7/8
+193.25.2.239:443,HTTP_TLS,Poland,PL,🇵🇱,0,low,No,Gemini Internet,1419,Yes,107.6,6/8
+31.186.85.171:7890,HTTP_TLS,Poland,PL,🇵🇱,0,low,No,ECO-ATMAN,1219,Yes,102.3,3/8
+31.186.85.171:7890,HTTP_TLS,Poland,PL,🇵🇱,0,low,No,ECO-ATMAN,1245,Yes,102.5,1/8
+185.125.125.156:443,HTTP_TLS,Poland,PL,🇵🇱,0,low,No,Data Techno Park Sp. z o. o.,1471,Not Checked,,
+185.125.125.156:443,HTTP_TLS,Poland,PL,🇵🇱,0,low,No,Data Techno Park Sp. z o. o.,1470,Not Checked,,
+94.246.130.82:443,HTTP_TLS,Poland,PL,🇵🇱,0,low,No,ART-COM Sp. z o.o. LIR,8922,Not Checked,,
+94.246.130.82:5443,HTTP_TLS,Poland,PL,🇵🇱,0,low,No,ART-COM Sp. z o.o. LIR,8998,Not Checked,,
+83.13.36.250:443,HTTP_TLS,Poland,PL,🇵🇱,0,low,No,Orange Polska Spolka Akcyjna,3492,Not Checked,,
+77.90.188.185:443,HTTP_TLS,Poland,PL,🇵🇱,0,low,No,Mevspace SP Z O O,2042,Not Checked,,
+77.90.188.176:443,HTTP_TLS,Poland,PL,🇵🇱,0,low,No,Mevspace SP Z O O,3028,Not Checked,,
+77.90.188.176:443,HTTP_TLS,Poland,PL,🇵🇱,0,low,No,Mevspace SP Z O O,5351,Not Checked,,
+94.246.130.82:5443,HTTP_TLS,Poland,PL,🇵🇱,0,low,No,ART-COM Sp. z o.o. LIR,9546,Not Checked,,
+94.246.130.82:443,HTTP_TLS,Poland,PL,🇵🇱,0,low,No,ART-COM Sp. z o.o. LIR,10161,Not Checked,,
+77.90.188.185:443,HTTP_TLS,Poland,PL,🇵🇱,0,low,No,Mevspace SP Z O O,4457,Not Checked,,
+77.90.188.149:443,HTTP_TLS,Poland,PL,🇵🇱,0,low,No,Mevspace SP Z O O,2147,Not Checked,,
+77.90.188.60:443,HTTP_TLS,Poland,PL,🇵🇱,0,low,No,Mevspace SP Z O O,3255,Not Checked,,
+77.90.188.149:443,HTTP_TLS,Poland,PL,🇵🇱,0,low,No,Mevspace SP Z O O,3276,Not Checked,,
+77.90.188.60:443,HTTP_TLS,Poland,PL,🇵🇱,0,low,No,Mevspace SP Z O O,6052,Not Checked,,
+83.13.36.250:443,HTTP_TLS,Poland,PL,🇵🇱,0,low,No,Orange Polska Spolka Akcyjna,3373,Not Checked,,
+77.90.188.177:443,HTTP_TLS,Poland,PL,🇵🇱,0,low,No,Mevspace SP Z O O,3102,Not Checked,,
+77.90.188.177:443,HTTP_TLS,Poland,PL,🇵🇱,0,low,No,Mevspace SP Z O O,7353,Not Checked,,
+46.170.93.122:443,HTTP_TLS,Poland,PL,🇵🇱,1,low,No,Orange Polska Spolka Akcyjna,3268,Not Checked,,
+151.115.78.51:443,HTTP_TLS,Poland,PL,🇵🇱,20,medium,No,SCALEWAY,1182,Not Checked,,
+151.115.78.51:443,HTTP_TLS,Poland,PL,🇵🇱,20,medium,No,SCALEWAY,1174,Not Checked,,
+146.70.85.162:9443,HTTP_TLS,Poland,PL,🇵🇱,20,medium,Yes,M247 Europe Infra,1271,Not Checked,,
+146.70.85.162:9443,HTTP_TLS,Poland,PL,🇵🇱,20,medium,Yes,M247 Europe Infra,1316,Not Checked,,
+151.115.54.133:443,HTTP_TLS,Poland,PL,🇵🇱,34,medium,No,Scaleway SAS,1167,Not Checked,,
+151.115.54.133:443,HTTP_TLS,Poland,PL,🇵🇱,34,medium,No,Scaleway SAS,1152,Not Checked,,
+37.120.156.18:9443,HTTP_TLS,Poland,PL,🇵🇱,72,high,Yes,M247 Europe SRL,1483,Not Checked,,
+37.120.156.18:9443,HTTP_TLS,Poland,PL,🇵🇱,72,high,Yes,M247 Europe SRL,1175,Not Checked,,
+37.120.156.34:443,HTTP_TLS,Poland,PL,🇵🇱,72,high,Yes,M247 Europe SRL,1419,Not Checked,,
+37.120.156.34:443,HTTP_TLS,Poland,PL,🇵🇱,72,high,Yes,M247 Europe SRL,1155,Not Checked,,
