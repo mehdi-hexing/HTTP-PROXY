@@ -1,19 +1,17 @@
 Proxy,Protocol,Country,Country Code,Flag,Fraud Score,Risk,VPN,ISP,Latency (ms),Iran Reachable,Iran Latency (ms),Iran Nodes OK
-46.229.114.132:40000,HTTP_TLS,Czechia,CZ,🇨🇿,0,low,No,Alberon rule,5684,Not Checked,,
-195.181.220.235:443,HTTP_TLS,Czechia,CZ,🇨🇿,0,low,No,CLOUD-SMART,4862,Not Checked,,
-195.181.220.235:443,HTTP_TLS,Czechia,CZ,🇨🇿,0,low,No,CLOUD-SMART,4724,Not Checked,,
-46.229.114.132:40000,HTTP_TLS,Czechia,CZ,🇨🇿,0,low,No,Alberon rule,4963,Not Checked,,
-80.211.213.46:3129,HTTP_TLS,Czechia,CZ,🇨🇿,0,low,No,"INTERNET CZ, a.s.",5713,Not Checked,,
-80.211.213.46:3129,HTTP_TLS,Czechia,CZ,🇨🇿,0,low,No,"INTERNET CZ, a.s.",5490,Not Checked,,
-37.205.14.137:443,HTTP_TLS,Czechia,CZ,🇨🇿,0,low,No,MasterDC s.r.o.,5077,Not Checked,,
-37.205.14.137:443,HTTP_TLS,Czechia,CZ,🇨🇿,0,low,No,MasterDC s.r.o.,5098,Not Checked,,
-152.233.16.161:9443,HTTP_TLS,Czechia,CZ,🇨🇿,47,medium,Yes,Datacamp Limited,923,Not Checked,,
-152.233.16.174:9443,HTTP_TLS,Czechia,CZ,🇨🇿,47,medium,Yes,Datacamp Limited,1021,Not Checked,,
-152.233.16.174:9443,HTTP_TLS,Czechia,CZ,🇨🇿,47,medium,Yes,Datacamp Limited,928,Not Checked,,
-185.216.35.66:9443,HTTP_TLS,Czechia,CZ,🇨🇿,72,high,Yes,M247 Europe SRL,1241,Not Checked,,
-185.216.35.130:443,HTTP_TLS,Czechia,CZ,🇨🇿,72,high,Yes,M247 Europe SRL,1524,Not Checked,,
-185.216.35.130:443,HTTP_TLS,Czechia,CZ,🇨🇿,72,high,Yes,M247 Europe SRL,971,Not Checked,,
-185.216.35.130:9443,HTTP_TLS,Czechia,CZ,🇨🇿,72,high,Yes,M247 Europe SRL,996,Not Checked,,
-185.216.35.66:443,HTTP_TLS,Czechia,CZ,🇨🇿,72,high,Yes,M247 Europe SRL,964,Not Checked,,
-185.216.35.130:9443,HTTP_TLS,Czechia,CZ,🇨🇿,72,high,Yes,M247 Europe SRL,1073,Not Checked,,
-185.216.35.66:443,HTTP_TLS,Czechia,CZ,🇨🇿,72,high,Yes,M247 Europe SRL,960,Not Checked,,
+46.229.114.132:40000,HTTP_TLS,Czechia,CZ,🇨🇿,0,low,No,Alberon rule,1242,No,,0/8
+195.181.220.235:443,HTTP_TLS,Czechia,CZ,🇨🇿,0,low,No,CLOUD-SMART,1113,No,,0/8
+46.229.114.132:40000,HTTP_TLS,Czechia,CZ,🇨🇿,0,low,No,Alberon rule,1138,No,,0/8
+195.181.220.235:443,HTTP_TLS,Czechia,CZ,🇨🇿,0,low,No,CLOUD-SMART,1246,No,,0/8
+80.211.213.46:3129,HTTP_TLS,Czechia,CZ,🇨🇿,0,low,No,"INTERNET CZ, a.s.",999,No,,0/8
+80.211.213.46:3129,HTTP_TLS,Czechia,CZ,🇨🇿,0,low,No,"INTERNET CZ, a.s.",1097,No,,0/8
+152.233.16.161:9443,HTTP_TLS,Czechia,CZ,🇨🇿,47,medium,Yes,Datacamp Limited,933,Not Checked,,
+152.233.16.174:9443,HTTP_TLS,Czechia,CZ,🇨🇿,47,medium,Yes,Datacamp Limited,1017,Not Checked,,
+152.233.16.174:9443,HTTP_TLS,Czechia,CZ,🇨🇿,47,medium,Yes,Datacamp Limited,940,Not Checked,,
+185.216.35.66:9443,HTTP_TLS,Czechia,CZ,🇨🇿,72,high,Yes,M247 Europe SRL,1191,Not Checked,,
+185.216.35.130:443,HTTP_TLS,Czechia,CZ,🇨🇿,72,high,Yes,M247 Europe SRL,1164,Not Checked,,
+185.216.35.130:443,HTTP_TLS,Czechia,CZ,🇨🇿,72,high,Yes,M247 Europe SRL,978,Not Checked,,
+185.216.35.130:9443,HTTP_TLS,Czechia,CZ,🇨🇿,72,high,Yes,M247 Europe SRL,944,Not Checked,,
+185.216.35.66:443,HTTP_TLS,Czechia,CZ,🇨🇿,72,high,Yes,M247 Europe SRL,986,Not Checked,,
+185.216.35.130:9443,HTTP_TLS,Czechia,CZ,🇨🇿,72,high,Yes,M247 Europe SRL,941,Not Checked,,
+185.216.35.66:443,HTTP_TLS,Czechia,CZ,🇨🇿,72,high,Yes,M247 Europe SRL,946,Not Checked,,
