@@ -1,38 +1,25 @@
 Proxy,Protocol,Country,Country Code,Flag,Fraud Score,Risk,VPN,ISP,Latency (ms),Iran Reachable,Iran Latency (ms),Iran Nodes OK
-145.220.227.18:3128,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,436,Yes,94.3,6/8
-145.220.227.18:1080,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,450,Yes,94.3,6/8
-145.220.227.18:3128,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,444,Yes,94.3,6/8
-145.220.227.18:1081,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,449,Yes,94.3,6/8
-145.220.227.18:8080,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,449,Yes,94.3,6/8
-145.220.227.2:3128,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,455,Yes,99.6,5/8
-145.220.227.13:1080,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,445,Yes,99.5,2/8
-145.220.227.67:8080,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,439,Yes,94.7,2/8
-145.220.227.13:3128,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,442,Yes,99.5,2/8
-145.220.227.34:3128,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,445,Yes,99.0,2/8
-145.220.227.13:3128,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,440,Yes,102.8,2/8
-145.220.227.36:1080,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,444,Yes,91.7,2/8
-145.220.227.23:1081,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,442,Yes,98.3,2/8
-145.220.227.14:3128,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,445,Yes,99.0,2/8
-145.220.227.25:1080,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,436,Yes,96.7,2/8
-145.220.227.23:1080,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,446,Yes,98.3,2/8
-145.220.227.13:8080,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,460,Yes,99.5,2/8
-145.220.227.34:3128,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,445,Yes,97.9,2/8
-145.220.227.13:1081,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,444,Yes,102.8,2/8
-145.220.227.18:1080,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,443,Yes,99.0,2/8
-145.220.227.38:1081,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,442,Yes,98.6,2/8
-145.220.227.23:3128,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,439,Yes,100.7,2/8
-145.220.227.38:1080,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,445,Yes,98.6,2/8
-145.220.227.23:8080,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,449,Yes,98.3,2/8
-145.220.227.27:1080,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,452,Yes,90.4,2/8
-145.220.227.38:8080,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,448,Yes,104.0,1/8
-145.220.227.38:3128,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,443,Yes,104.0,1/8
-178.18.147.109:9050,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,TAKEHOST OU,4883,Not Checked,,
-5.255.109.35:1080,SOCKS5,Netherlands,NL,🇳🇱,5,low,No,The Infrastructure Group B.V.,3700,Not Checked,,
-5.255.117.250:1080,SOCKS5,Netherlands,NL,🇳🇱,5,low,Yes,The Infrastructure Group B.V.,461,Not Checked,,
-5.255.97.22:1080,SOCKS5,Netherlands,NL,🇳🇱,5,low,Yes,The Infrastructure Group B.V.,1941,Not Checked,,
-5.255.109.35:1080,SOCKS5,Netherlands,NL,🇳🇱,5,low,No,The Infrastructure Group B.V.,3894,Not Checked,,
-5.255.117.250:1080,SOCKS5,Netherlands,NL,🇳🇱,5,low,Yes,The Infrastructure Group B.V.,443,Not Checked,,
-37.49.224.243:1080,SOCKS5,Netherlands,NL,🇳🇱,8,low,No,ESTOXY OU,2580,Not Checked,,
-37.49.224.19:1080,SOCKS5,Netherlands,NL,🇳🇱,8,low,No,ESTOXY OU,5646,Not Checked,,
-128.199.37.92:1080,SOCKS5,Netherlands,NL,🇳🇱,46,medium,No,"DigitalOcean, LLC",4695,Not Checked,,
-68.183.7.53:9100,SOCKS5,Netherlands,NL,🇳🇱,46,medium,No,"DigitalOcean, LLC",7716,Not Checked,,
+145.220.227.23:8080,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,421,No,,0/8
+145.220.227.27:1080,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,448,No,,0/8
+145.220.227.18:8080,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,1446,No,,0/8
+145.220.227.28:8080,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,1459,No,,0/8
+145.220.227.24:8080,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,1487,No,,0/8
+145.220.227.2:3128,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,1425,No,,0/8
+145.220.227.38:1081,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,420,No,,0/8
+145.220.227.18:1081,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,450,No,,0/8
+145.220.227.24:8080,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,465,No,,0/8
+145.220.227.67:8080,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,1439,No,,0/8
+145.220.227.14:3128,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,1434,No,,0/8
+145.220.227.38:8080,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,5541,Not Checked,,
+145.220.227.38:3128,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,7583,Not Checked,,
+145.220.227.38:8080,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,4515,Not Checked,,
+145.220.227.36:1080,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,5551,Not Checked,,
+145.220.227.23:1080,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,5553,Not Checked,,
+145.220.227.25:1080,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,5601,Not Checked,,
+145.220.227.27:1080,SOCKS5,Netherlands,NL,🇳🇱,0,low,No,SURFnet III d,7622,Not Checked,,
+5.255.109.35:1080,SOCKS5,Netherlands,NL,🇳🇱,5,low,No,The Infrastructure Group B.V.,2147,Not Checked,,
+5.255.109.35:1080,SOCKS5,Netherlands,NL,🇳🇱,5,low,No,The Infrastructure Group B.V.,1305,Not Checked,,
+5.255.117.250:1080,SOCKS5,Netherlands,NL,🇳🇱,5,low,Yes,The Infrastructure Group B.V.,1465,Not Checked,,
+5.255.97.22:1080,SOCKS5,Netherlands,NL,🇳🇱,5,low,Yes,The Infrastructure Group B.V.,4193,Not Checked,,
+37.49.224.19:1080,SOCKS5,Netherlands,NL,🇳🇱,8,low,No,ESTOXY OU,2465,Not Checked,,
+217.12.209.4:1080,SOCKS5,Netherlands,NL,🇳🇱,53,medium,No,Route 95 LLC,7758,Not Checked,,

@@ -1,4 +1,16 @@
 Proxy,Protocol,Country,Country Code,Flag,Fraud Score,Risk,VPN,ISP,Latency (ms),Iran Reachable,Iran Latency (ms),Iran Nodes OK
-192.252.210.233:4145,SOCKS5,United Kingdom,GB,🇬🇧,0,low,No,Performive LLC,483,Yes,236.4,4/8
-192.252.210.233:4145,SOCKS5,United Kingdom,GB,🇬🇧,0,low,No,Performive LLC,490,Yes,236.4,4/8
-134.209.29.120:1080,SOCKS5,United Kingdom,GB,🇬🇧,46,medium,Yes,"DigitalOcean, LLC",498,Not Checked,,
+192.252.210.233:4145,SOCKS5,United Kingdom,GB,🇬🇧,0,low,No,Performive LLC,501,No,,0/8
+192.252.210.233:4145,SOCKS5,United Kingdom,GB,🇬🇧,0,low,No,Performive LLC,500,No,,0/8
+8.211.195.173:9080,SOCKS5,United Kingdom,GB,🇬🇧,1,low,No,"Alibaba (US) Technology Co., Ltd.",7251,Not Checked,,
+8.211.195.173:9080,SOCKS5,United Kingdom,GB,🇬🇧,1,low,No,"Alibaba (US) Technology Co., Ltd.",7247,Not Checked,,
+8.211.200.183:8080,SOCKS5,United Kingdom,GB,🇬🇧,1,low,No,"Alibaba (US) Technology Co., Ltd.",7244,Not Checked,,
+8.211.200.183:85,SOCKS5,United Kingdom,GB,🇬🇧,1,low,No,"Alibaba (US) Technology Co., Ltd.",7247,Not Checked,,
+8.211.195.173:28737,SOCKS5,United Kingdom,GB,🇬🇧,1,low,No,"Alibaba (US) Technology Co., Ltd.",7241,Not Checked,,
+8.211.194.78:5800,SOCKS5,United Kingdom,GB,🇬🇧,1,low,No,"Alibaba (US) Technology Co., Ltd.",7241,Not Checked,,
+8.211.194.85:45,SOCKS5,United Kingdom,GB,🇬🇧,1,low,No,"Alibaba (US) Technology Co., Ltd.",7241,Not Checked,,
+8.211.195.139:4145,SOCKS5,United Kingdom,GB,🇬🇧,1,low,No,"Alibaba (US) Technology Co., Ltd.",7239,Not Checked,,
+8.211.195.139:1080,SOCKS5,United Kingdom,GB,🇬🇧,1,low,No,"Alibaba (US) Technology Co., Ltd.",7251,Not Checked,,
+132.145.50.180:80,SOCKS5,United Kingdom,GB,🇬🇧,5,low,No,Oracle Corporation,7797,Not Checked,,
+206.245.166.167:8443,SOCKS5,United Kingdom,GB,🇬🇧,6,low,No,YottaSrc,3436,Not Checked,,
+206.245.166.167:8443,SOCKS5,United Kingdom,GB,🇬🇧,6,low,No,YottaSrc,405,Not Checked,,
+134.209.29.120:1080,SOCKS5,United Kingdom,GB,🇬🇧,46,medium,Yes,"DigitalOcean, LLC",487,Not Checked,,
